@@ -1,0 +1,118 @@
+{
+  "passed": true,
+  "referenceVersion": "3.18.0",
+  "referenceSQLAlchemy": "2.1.9",
+  "schemaSha256": "04fd7f9c63165b75ed81ecb3bf159b347105fab390aaabcd7bffdfd91c502aee",
+  "compared": "HTTP method/status, experiment and run IDs through substitution, metric points, immutable params, registry state, versions, aliases, descriptions and native error categories",
+  "excluded": "generated IDs, timestamps, configured artifact root and optional empty protobuf fields",
+  "cases": [
+    {
+      "route": "experiments/create",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "runs/create",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "experiments/create",
+      "method": "POST",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "route": "runs/log-parameter",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "runs/log-parameter",
+      "method": "POST",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "route": "runs/log-metric",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "runs/log-metric",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "metrics/get-history",
+      "method": "GET",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "registered-models/create",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "model-versions/create",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "registered-models/alias",
+      "method": "POST",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "route": "model-versions/update",
+      "method": "POST",
+      "status": 405,
+      "passed": true
+    },
+    {
+      "route": "registered-models/alias",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "registered-models/get",
+      "method": "GET",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "model-versions/update",
+      "method": "PATCH",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "model-versions/get",
+      "method": "GET",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "runs/update",
+      "method": "POST",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "runs/get",
+      "method": "GET",
+      "status": 200,
+      "passed": true
+    }
+  ]
+}

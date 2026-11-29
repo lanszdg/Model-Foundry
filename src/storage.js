@@ -10,7 +10,8 @@ api.open=async()=>{let legacy=null;try{legacy=JSON.parse(localStorage.getItem('m
 };
 api.write=state=>{const mine=epoch;pending={state,mine};if(!pump)pump=(async()=>{while(pending){const item=pending;pending=null;if(item.mine!==epoch)continue;if(db){const updatedAt=Date.now(),payload=await FoundryArchive.encode(item.state);if(item.mine===epoch)await transaction({format:'model-foundry-storage-v2',payload,updatedAt});}else localStorage.setItem('model-foundry-v1',JSON.stringify(item.state));}})().finally(()=>{pump=null;});return pump;};
 api.replace=async state=>{epoch++;pending=null;if(pump)await pump.catch(()=>{});if(db){if(state===null)await transaction(null,true);else await transaction({format:'model-foundry-storage-v2',payload:await FoundryArchive.encode(state),updatedAt:Date.now()},false,true);try{localStorage.removeItem('model-foundry-v1');}catch{}}else if(state===null)localStorage.removeItem('model-foundry-v1');else localStorage.setItem('model-foundry-v1',JSON.stringify(state));};
-api.preserveOnClose=state=>{if(!db)return;try{const tx=db.transaction('projects','readwrite');tx.objectStore('projects').put({format:'model-foundry-recovery-v1',updatedAt:Date.now(),state},'active-recovery');}catch{}};
+api.checkpoint=state=>{if(!db){try{localStorage.setItem('model-foundry-v1',JSON.stringify(state));return Promise.resolve();}catch(error){return Promise.reject(error);}}return new Promise((resolve,reject)=>{const tx=db.transaction('projects','readwrite');tx.objectStore('projects').put({format:'model-foundry-recovery-v1',updatedAt:Date.now(),state},'active-recovery');tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error||Error('Recovery transaction failed'));tx.onabort=()=>reject(tx.error||Error('Recovery transaction aborted'));});};
+api.preserveOnClose=state=>{if(db)api.checkpoint(state).catch(()=>{});};
 api.flush=()=>pump||Promise.resolve();
 root.FoundryStorage=api;
 })(globalThis);
