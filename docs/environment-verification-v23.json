@@ -1,0 +1,190 @@
+{
+  "passed": true,
+  "partitionPolicy": {
+    "UP": "admit and start",
+    "DOWN": "admit and queue",
+    "DRAIN": "reject new, start queued",
+    "INACTIVE": "reject new and block queued"
+  },
+  "checks": [
+    "project allocation obeys partition membership",
+    "native batch rejection before mutation",
+    "active job blocks fault injection",
+    "file and process evidence required",
+    "saved differs from applied",
+    "daemon-reload is not application reload",
+    "real reconfigure verified",
+    "restore preserves prior successful evidence",
+    "different GRES fault executed",
+    "save alone cannot repair active GRES",
+    "restart repairs node registration",
+    "practice state restored with World",
+    "control-host editor shares daemon config"
+  ],
+  "cases": [
+    "pending-partition",
+    "gres-mismatch"
+  ],
+  "repairEvidence": [
+    {
+      "kind": "repaired-live-environment",
+      "before": {
+        "fileDigest": "e2d129dd",
+        "activeGeneration": 28,
+        "active": "active",
+        "dirty": true,
+        "partition": "UP",
+        "nodeRegistered": true,
+        "nodeState": "IDLE",
+        "nodeReason": "",
+        "detectedGpus": 8,
+        "hardwareGpus": 8
+      },
+      "after": {
+        "fileDigest": "e2d129dd",
+        "activeGeneration": 29,
+        "active": "active",
+        "dirty": false,
+        "partition": "DOWN",
+        "nodeRegistered": true,
+        "nodeState": "IDLE",
+        "nodeReason": "",
+        "detectedGpus": 8,
+        "hardwareGpus": 8
+      },
+      "commands": [
+        {
+          "host": "control-01",
+          "command": "systemctl daemon-reload",
+          "ok": true,
+          "time": 70045.59999999174
+        },
+        {
+          "host": "control-01",
+          "command": "scontrol reconfigure",
+          "ok": true,
+          "time": 70055.59999999174
+        }
+      ],
+      "observations": [
+        {
+          "kind": "file",
+          "host": "control-01",
+          "command": "cat /etc/slurm/slurm.conf",
+          "ok": true,
+          "output": "ClusterName=atlas\nSlurmctldHost=control-01\nAuthType=auth/munge\nGresTypes=gpu\nNodeName=gpu-[01-04] Gres=gpu:h100:8 RealMemory=1000000 State=UNKNOWN\nPartitionName=compute Nodes=gpu-[01-04] Default=YES MaxTime=48:00:00 State=DOWN",
+          "resolved": false,
+          "state": {
+            "fileDigest": "e2d129dd",
+            "activeGeneration": 28,
+            "active": "active",
+            "dirty": true,
+            "partition": "UP",
+            "nodeRegistered": true,
+            "nodeState": "IDLE",
+            "nodeReason": "",
+            "detectedGpus": 8,
+            "hardwareGpus": 8
+          }
+        },
+        {
+          "kind": "process",
+          "host": "control-01",
+          "command": "systemctl status slurmctld",
+          "ok": true,
+          "output": "slurmctld.service @ control-01\n  Active: active\n  Main PID: 2210\n  Applied generation: 28\n  Config: saved changes pending reload / restart",
+          "resolved": false,
+          "state": {
+            "fileDigest": "e2d129dd",
+            "activeGeneration": 28,
+            "active": "active",
+            "dirty": true,
+            "partition": "UP",
+            "nodeRegistered": true,
+            "nodeState": "IDLE",
+            "nodeReason": "",
+            "detectedGpus": 8,
+            "hardwareGpus": 8
+          }
+        }
+      ]
+    },
+    {
+      "kind": "repaired-live-environment",
+      "before": {
+        "fileDigest": "8c71768a",
+        "activeGeneration": 31,
+        "active": "active",
+        "dirty": false,
+        "partition": "UP",
+        "nodeRegistered": false,
+        "nodeState": "INVALID",
+        "nodeReason": "GRES mismatch: hardware=8 configured=8 detected=4",
+        "detectedGpus": 4,
+        "hardwareGpus": 8
+      },
+      "after": {
+        "fileDigest": "f693955e",
+        "activeGeneration": 32,
+        "active": "active",
+        "dirty": false,
+        "partition": "UP",
+        "nodeRegistered": true,
+        "nodeState": "IDLE",
+        "nodeReason": "",
+        "detectedGpus": 8,
+        "hardwareGpus": 8
+      },
+      "commands": [
+        {
+          "host": "gpu-02",
+          "command": "systemctl restart slurmd",
+          "ok": true,
+          "time": 70095.59999999174
+        }
+      ],
+      "observations": [
+        {
+          "kind": "file",
+          "host": "gpu-02",
+          "command": "cat /etc/slurm/gres.conf",
+          "ok": true,
+          "output": "Name=gpu Type=h100 File=/dev/nvidia[0-3]",
+          "resolved": false,
+          "state": {
+            "fileDigest": "8c71768a",
+            "activeGeneration": 31,
+            "active": "active",
+            "dirty": false,
+            "partition": "UP",
+            "nodeRegistered": false,
+            "nodeState": "INVALID",
+            "nodeReason": "GRES mismatch: hardware=8 configured=8 detected=4",
+            "detectedGpus": 4,
+            "hardwareGpus": 8
+          }
+        },
+        {
+          "kind": "scheduler",
+          "host": "gpu-02",
+          "command": "scontrol show nodes",
+          "ok": true,
+          "output": "NodeName=gpu-01 State=IDLE Gres=gpu:h100:8 AllocTRES=gres/gpu=0\n  Reason=\nNodeName=gpu-02 State=INVALID Gres=gpu:h100:8 AllocTRES=gres/gpu=0\n  Reason=GRES mismatch: hardware=8 configured=8 detected=4\nNodeName=gpu-03 State=IDLE Gres=gpu:h100:8 AllocTRES=gres/gpu=0\n  Reason=\nNodeName=gpu-04 State=IDLE Gres=gpu:h100:8 AllocTRES=gres/gpu=0\n  Reason=",
+          "resolved": false,
+          "state": {
+            "fileDigest": "8c71768a",
+            "activeGeneration": 31,
+            "active": "active",
+            "dirty": false,
+            "partition": "UP",
+            "nodeRegistered": false,
+            "nodeState": "INVALID",
+            "nodeReason": "GRES mismatch: hardware=8 configured=8 detected=4",
+            "detectedGpus": 4,
+            "hardwareGpus": 8
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -63,7 +63,7 @@ function render(force=false){hud();if(!$('desktop').classList.contains('open'))r
  if(active==='jobs'&&$('trainLog'))$('trainLog').scrollTop=$('trainLog').scrollHeight;
  if(active==='serve'&&$('chatHistory'))$('chatHistory').scrollTop=$('chatHistory').scrollHeight;
 }
-function openDesktop(app='workspace'){if(Scene.canUseDesk&&!Scene.canUseDesk()){Scene.guide('station');return;}Scene.sit?.(true);active=views[app]?app:'overview';$('desktop').classList.add('open');$('mission').style.visibility='hidden';Scene.state.keys={};window.CampusUI?.openProgram(app);render(true);}window.openDesktop=openDesktop;
+function openDesktop(app='workspace'){if(!saveEditor())return;if(Scene.canUseDesk&&!Scene.canUseDesk()){Scene.guide('station');return;}Scene.sit?.(true);active=views[app]?app:'overview';$('desktop').classList.add('open');$('mission').style.visibility='hidden';Scene.state.keys={};window.CampusUI?.openProgram(app);render(true);}window.openDesktop=openDesktop;
 function closeDesk(){if(!saveEditor())return;$('desktop').classList.remove('open');$('mission').style.visibility='visible';Scene.sit?.(false);Scene.state.keys={};document.activeElement?.blur();}
 function saveEditor(){if(!$('codeEditor'))return true;clearTimeout(editingTimer);const text=$('codeEditor').value,drafts=(engine.state.studio??={}).drafts??={};if(engine.state.files[editorFile]!==text){const result=engine.action('savefile',{path:editorFile,content:text});if(!result.ok){drafts[editorFile]=text;if($('editorStatus'))$('editorStatus').textContent='保存失败 · 草稿保留';showToast(result.text,true);saveSoon();return false;}}delete drafts[editorFile];if($('editorStatus'))$('editorStatus').textContent='已保存';return true;}
 function runAction(action,args={}){

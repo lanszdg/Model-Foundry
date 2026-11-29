@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "before": {
+    "dirty": true,
+    "applied": "UP",
+    "evidence": 2,
+    "predicted": true
+  },
+  "after": {
+    "passed": true,
+    "state": {
+      "fileDigest": "f693955e",
+      "activeGeneration": 15,
+      "active": "active",
+      "dirty": false,
+      "partition": "UP",
+      "nodeRegistered": true,
+      "nodeState": "IDLE",
+      "nodeReason": "",
+      "detectedGpus": 8,
+      "hardwareGpus": 8
+    },
+    "progress": true
+  },
+  "checks": [
+    "actual native commands and original terminal output",
+    "prediction before repair",
+    "reconfigure loads saved partition",
+    "restore before transfer",
+    "actual GRES file edited in Code",
+    "save does not update active slurmd",
+    "restart repairs registration",
+    "per-topic evidence progress visible"
+  ],
+  "exceptions": []
+}
