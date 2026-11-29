@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+  "subsets": 15,
+  "compared": 27915,
+  "checks": [
+    "all official optimizer key subsets",
+    "source checkpoint names mapped by the official exporter",
+    "native numerical names independently checked against the upstream selection method"
+  ],
+  "scope": "unmodified upstream optimizer selection function on named CPU parameter fixtures; inverse official exporter renames; not full model output or checkpoint loading reference"
+}

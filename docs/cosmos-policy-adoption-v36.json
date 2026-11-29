@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "old profile is retained until explicit adoption",
+    "invalid geometry leaves capacity file untouched",
+    "adoption changes real architecture and invalidates data/upstream completion",
+    "historical artifacts stay present",
+    "empty selection, unsupported adapter route and mixed arbitrary freeze prefixes reject"
+  ],
+  "scope": "real project action and configuration behavior"
+}
