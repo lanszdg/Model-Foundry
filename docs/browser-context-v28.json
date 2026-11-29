@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "evidence": {
+    "context": {
+      "software": "mlflow",
+      "hash": "#/experiments/1/runs/modela04f87dd0000000000000000000/artifacts",
+      "tab": "Artifacts",
+      "kind": "run",
+      "project": "project-3",
+      "run": "run-3",
+      "trackingRun": "modela04f87dd0000000000000000000",
+      "version": null,
+      "topic": "reproducibility"
+    },
+    "selected": "project-3",
+    "latest": "run-6",
+    "drawer": "工程推演 · 理论与证据\n×\n当前工程问题\n跟随当前操作\n任务、模型与训练目标\n环境与生效配置\n数据分割与泄漏\nToken 与监督掩码\n并行组与全局 Batch\n显存、分片与重计算\n学习率、梯度与优化器\n混合精度与溢出\nSFT 与偏好对齐\n表示预测与世界目标\n示教、时间对齐与分布偏移\n物理控制、单位与时间步\n动作、噪声与时间\n检查点与恰好一次恢复\n对照实验与泛化\n推理、缓存与版本\n复现、解释与交付\n复现、解释与交付\n\n另一位工程师如何验证你的结果？\n\n正在查看的冻结运行\n\nr",
+    "mission": "WORK ORDER / GR00T N1.7 · 3BPolicy Server正在核对 run-3 / sft；先解释证据，再决定下一次操作。4 / 5 ENGINEERING STAGES进入当前模型工程 ↗",
+    "project": "/ GR00T N1.7 · 3B"
+  },
+  "switchProject": {
+    "context": {
+      "software": "mlflow",
+      "hash": "#/experiments/3/runs?workflowType=machine_learning&searchFilter=&orderByKey=attributes.start_time&orderByAsc=false&startTime=ALL&lifecycleFilter=Active&modelVersionFilter=All+Runs&datasetsFilter=W10%3D",
+      "tab": "",
+      "kind": "experiment",
+      "project": "project-1",
+      "run": null,
+      "trackingRun": null,
+      "version": null,
+      "topic": "route"
+    },
+    "label": "/ GLM-5.3",
+    "mission": "WORK ORDER / GLM-5.3指令 SFT建设本模型所需的环境、数据、训练与服务；在工程推演中预测并核对结果。2 / 7 ENGINEERING STAGES进入当前模型工程 ↗"
+  },
+  "unbound": {
+    "software": "mlflow",
+    "hash": "#/experiments/0/runs?workflowType=machine_learning&searchFilter=&orderByKey=attributes.start_time&orderByAsc=false&startTime=ALL&lifecycleFilter=Active&modelVersionFilter=All+Runs&datasetsFilter=W10%3D",
+    "tab": "",
+    "kind": "experiment",
+    "project": null,
+    "run": null,
+    "trackingRun": null,
+    "version": null,
+    "topic": "route"
+  },
+  "exceptions": [],
+  "timing": {
+    "status": "COMPLETED",
+    "run": "run-7",
+    "timeline": {
+      "schema": 1,
+      "submitted": 716995.5999999917,
+      "events": [
+        {
+          "status": "PENDING",
+          "clock": 716995.5999999917
+        },
+        {
+          "status": "RUNNING",
+          "clock": 717055.5999999917
+        },
+        {
+          "status": "COMPLETED",
+          "clock": 718555.5999999917
+        }
+      ],
+      "started": 717055.5999999917,
+      "ended": 718555.5999999917
+    },
+    "metrics": [
+      {
+        "step": 1,
+        "loggedClock": 718555.5999999917,
+        "loss": 1.009844837094186
+      }
+    ],
+    "tracking": {
+      "run_id": "model9c4f81910000000000000000000",
+      "run_uuid": "model9c4f81910000000000000000000",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "artifact_uri": "mlflow-artifacts:/1/model9c4f81910000000000000000000/artifacts",
+      "start_time": 1795989630000,
+      "status": "FINISHED",
+      "run_name": "run-7 / sft",
+      "end_time": 1795991130000
+    },
+    "artifactTimeline": {
+      "schema": 1,
+      "submitted": 716995.5999999917,
+      "events": [
+        {
+          "status": "PENDING",
+          "clock": 716995.5999999917
+        },
+        {
+          "status": "RUNNING",
+          "clock": 717055.5999999917
+        },
+        {
+          "status": "COMPLETED",
+          "clock": 718555.5999999917
+        }
+      ],
+      "started": 717055.5999999917,
+      "ended": 718555.5999999917
+    },
+    "artifactMetricClock": [
+      718555.5999999917
+    ]
+  }
+}
