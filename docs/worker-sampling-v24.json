@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "tokenizer": "byte",
+      "loss": 6.02354869903656,
+      "supervisedTokens": 16,
+      "maxGradientError": 0
+    },
+    {
+      "tokenizer": "native",
+      "loss": 6.091095727319684,
+      "supervisedTokens": 11,
+      "maxGradientError": 0
+    }
+  ]
+}

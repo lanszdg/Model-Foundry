@@ -10,9 +10,9 @@ function prepare(j,parent){if(!numericModel(j))throw Error('Numerical checkpoint
   if(j.transformer?.execution&&parent.transformer?.execution)j.transformer.execution.lossScale=parent.transformer.execution.lossScale||128;
   j.optimizerTransition={policy:'continue',from:previous.parameters};
  }else{
-  j.optimizer={};if(j.transformer?.execution){j.transformer.execution.lossScale=j.recipe.dtype==='fp16'?128:1;j.transformer.execution.foundInf=false;}if(j.network?.optimizer){j.network.optimizer={m:j.network.parameters.map(()=>0),v:j.network.parameters.map(()=>0),t:0};}if(j.network?.master){delete j.network.master;j.network.moments=j.network.weights.map(w=>({m:w.map(()=>0),v:w.map(()=>0)}));j.network.step=0;}
+  j.optimizer={};if(j.transformer?.execution){j.transformer.execution.lossScale=j.recipe.dtype==='fp16'?(j.recipe.initialLossScale??128):1;j.transformer.execution.foundInf=false;}if(j.network?.optimizer){j.network.optimizer={m:j.network.parameters.map(()=>0),v:j.network.parameters.map(()=>0),t:0};}if(j.network?.master){delete j.network.master;j.network.moments=j.network.weights.map(w=>({m:w.map(()=>0),v:w.map(()=>0)}));j.network.step=0;}
   if(j.transformer?.adapter)for(const p of j.transformer.adapter.tensors){p.mA=p.A.map(()=>0);p.vA=p.A.map(()=>0);p.mB=p.B.map(()=>0);p.vB=p.B.map(()=>0);}if(j.transformer?.adapter)j.transformer.adapter.step=0;
-  if(j.transformer?.adapter)j.transformer.adapter.amp={scale:j.recipe.dtype==='fp16'?128:1,good:0,skipped:0};
+  if(j.transformer?.adapter)j.transformer.adapter.amp={scale:j.recipe.dtype==='fp16'?(j.recipe.initialLossScale??128):1,good:0,skipped:0};
   j.optimizerTransition={policy:'reset',reason:previous&&JSON.stringify(previous)!==JSON.stringify(current)?'weights / method / precision changed':'new stage optimizer'};
  }
  j.optimizerBinding=current;return j;

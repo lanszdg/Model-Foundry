@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "recovery": {
+    "run": "run-1",
+    "attempts": 18,
+    "consumed": 18,
+    "updates": 2,
+    "restoredCheckpoint": "/projects/project-1/checkpoints/run-1/u0-a16-s0.json",
+    "initialScale": 281474976710656,
+    "interventions": [
+      {
+        "kind": "amp-scale",
+        "before": 4294967296,
+        "after": 128,
+        "step": 0,
+        "consumed": 16,
+        "time": 69805.59999999174
+      }
+    ]
+  },
+  "transfer": {
+    "run": "run-2",
+    "accumulation": 2,
+    "attempts": 16,
+    "consumed": 32,
+    "updates": 2
+  },
+  "checks": [
+    "real FP16 overflow and skipped optimizer steps",
+    "consumed data continues after overflow",
+    "first-step and prior-step counters distinguished",
+    "complete checkpoint retains scaler and sampler",
+    "restore held before adjustment",
+    "safe boundary scaler adjustment",
+    "resume keeps prior consumed data",
+    "interventions and restores included in artifact",
+    "wrong prediction rejected by actual metrics",
+    "new accumulation run verified",
+    "scaler below one supported",
+    "invalid initial scaler rejected",
+    "corrupted recovery rejected",
+    "forward and backward permit scale below one"
+  ]
+}
