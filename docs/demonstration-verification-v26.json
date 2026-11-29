@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "model": "groot-n1.7",
+      "episodes": 2,
+      "rows": 3,
+      "horizon": 40,
+      "frames": 2,
+      "replayError": 0,
+      "stages": [
+        "data",
+        "sft",
+        "evaluate",
+        "export",
+        "deploy"
+      ],
+      "consumedSamples": 1,
+      "servingPhysics": "MuJoCo 4.0.1"
+    },
+    {
+      "model": "vla-jepa",
+      "episodes": 2,
+      "rows": 3,
+      "horizon": 7,
+      "frames": 8,
+      "replayError": 0,
+      "stages": [
+        "data",
+        "pretrain",
+        "sft",
+        "evaluate",
+        "export",
+        "deploy"
+      ],
+      "consumedSamples": 1,
+      "servingPhysics": "MuJoCo 4.0.1"
+    }
+  ],
+  "checks": [
+    "actual control vectors and pre-action observations aligned",
+    "reset and commit blocked during recording",
+    "complete episodes assigned before chunking",
+    "identical trajectory across splits rejected",
+    "raw-file and scene digest enforced",
+    "native full integration replay verified",
+    "previous dataset backed up",
+    "all later completion flags invalidated",
+    "recorded data reaches training, evaluation, export, deploy and physical inference",
+    "World restores episode lineage"
+  ]
+}

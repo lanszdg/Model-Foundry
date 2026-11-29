@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "data": {
+    "keyframe": {
+      "name": "foundry_studio_2",
+      "index": 1,
+      "kind": "initial-condition",
+      "warmStart": false
+    },
+    "rows": 2,
+    "episodes": [
+      {
+        "id": "demonstration-4",
+        "split": "validation"
+      },
+      {
+        "id": "demonstration-3",
+        "split": "train"
+      }
+    ],
+    "dataGate": true,
+    "replay": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "training": {
+    "status": "COMPLETED",
+    "id": "run-3",
+    "samples": 2,
+    "dataRows": [
+      "demonstration-4",
+      "demonstration-3"
+    ],
+    "consumed": [
+      {
+        "id": "demonstration-3-chunk-0",
+        "rowIndex": 1,
+        "episode": "demonstration-3",
+        "split": "train",
+        "sourceDigest": "54d2ecec",
+        "samples": 2
+      }
+    ]
+  },
+  "layout": {
+    "contentRight": 985,
+    "drawerLeft": 985,
+    "overlap": false
+  },
+  "realBrowserWorker": true,
+  "exceptions": []
+}
