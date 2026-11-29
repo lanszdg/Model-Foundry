@@ -1,0 +1,164 @@
+{
+  "passed": true,
+  "revision": "449b1768410104d3ed79d3bcfe4ba1d65c7f22c0",
+  "inventoryDigest": "646cd734504f523ac0b208f10720efc0c4cb2dc6304eee6e3d03669c0aac02f8",
+  "scope": "Full source tensor shapes using unmodified pinned chunk helper on CPU meta tensors, FP32 padded parameter/EMA backing and unpadded optimizer views; no GPU timing claim",
+  "cases": [
+    {
+      "world": 2,
+      "ranks": [
+        {
+          "rank": 0,
+          "weights": 31629938584,
+          "gradients": 1573248,
+          "optimizer": 3146496,
+          "ema": 30220561248,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 1,
+          "weights": 31629938584,
+          "gradients": 1573248,
+          "optimizer": 3146496,
+          "ema": 30220561248,
+          "paddingBytes": 0
+        }
+      ]
+    },
+    {
+      "world": 3,
+      "ranks": [
+        {
+          "rank": 0,
+          "weights": 21562037492,
+          "gradients": 1048832,
+          "optimizer": 2097664,
+          "ema": 20152660156,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 1,
+          "weights": 21562037492,
+          "gradients": 1048832,
+          "optimizer": 2097664,
+          "ema": 20152660156,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 2,
+          "weights": 21562037492,
+          "gradients": 1048832,
+          "optimizer": 2097664,
+          "ema": 20152660156,
+          "paddingBytes": 16857972
+        }
+      ]
+    },
+    {
+      "world": 4,
+      "ranks": [
+        {
+          "rank": 0,
+          "weights": 16519657960,
+          "gradients": 786624,
+          "optimizer": 1573248,
+          "ema": 15110280624,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 1,
+          "weights": 16519657960,
+          "gradients": 786624,
+          "optimizer": 1573248,
+          "ema": 15110280624,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 2,
+          "weights": 16519657960,
+          "gradients": 786624,
+          "optimizer": 1573248,
+          "ema": 15110280624,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 3,
+          "weights": 16519657960,
+          "gradients": 786624,
+          "optimizer": 1573248,
+          "ema": 15110280624,
+          "paddingBytes": 0
+        }
+      ]
+    },
+    {
+      "world": 8,
+      "ranks": [
+        {
+          "rank": 0,
+          "weights": 8964517648,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7555140312,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 1,
+          "weights": 8964517648,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7555140312,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 2,
+          "weights": 8964517648,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7555140312,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 3,
+          "weights": 8964517648,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7555140312,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 4,
+          "weights": 8964517648,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7555140312,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 5,
+          "weights": 8964517648,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7555140312,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 6,
+          "weights": 8964517648,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7555140312,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 7,
+          "weights": 8964517648,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7555140312,
+          "paddingBytes": 0
+        }
+      ]
+    }
+  ]
+}

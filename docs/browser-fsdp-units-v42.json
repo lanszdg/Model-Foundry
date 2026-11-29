@@ -1,0 +1,1811 @@
+{
+  "phase": "complete",
+  "before": {
+    "runs": 28,
+    "retained": 28,
+    "service": "project-1/service-8",
+    "version": "4",
+    "request": "request-11"
+  },
+  "legacyRequest": {
+    "id": "request-12",
+    "status": "COMPLETED",
+    "type": "video-frame",
+    "version": "4",
+    "service": "project-1/service-8",
+    "selected": "ema"
+  },
+  "prediction": {
+    "weights": 29.457675836980343,
+    "moments": 0.0029304027557373047,
+    "peak": 64.31703191250563,
+    "back": 0
+  },
+  "first": {
+    "id": "run-29",
+    "status": "COMPLETED",
+    "stage": "sft",
+    "steps": 2,
+    "selected": null,
+    "modelDigest": "ed5db1e6",
+    "host": {
+      "operatorMs": 28727.399999946356,
+      "preparationMs": 1044.2999999821186,
+      "roundtripMs": 96985.5,
+      "roundtripCalls": 8,
+      "calls": 8,
+      "errors": 0,
+      "kinds": {
+        "project-sample": {
+          "operatorMs": 28727.399999946356,
+          "calls": 8
+        }
+      }
+    },
+    "audit": {
+      "protocol": "cosmos-power-ema-v1",
+      "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "config": {
+        "protocol": "cosmos-power-ema-v1",
+        "rate": 0.05,
+        "iterationShift": 7
+      },
+      "step": 2,
+      "lastBeta": 0.12041392353699253,
+      "netLength": 737424,
+      "regularDigest": "a594a4c2",
+      "emaDigest": "83557724",
+      "frozenEMADiffersFromRegular": 164764,
+      "regularFrozenUnchanged": true,
+      "ranks": [
+        {
+          "rank": 0,
+          "elements": 368712,
+          "bytes": 1474848,
+          "paddingElements": 0
+        },
+        {
+          "rank": 1,
+          "elements": 368712,
+          "bytes": 1474848,
+          "paddingElements": 0
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "step": 1,
+        "rate": 0,
+        "ema": {
+          "protocol": "cosmos-power-ema-v1",
+          "position": 0,
+          "beta": 0.09073131631227,
+          "changed": true
+        }
+      },
+      {
+        "step": 2,
+        "rate": 0.000004000000000000001,
+        "ema": {
+          "protocol": "cosmos-power-ema-v1",
+          "position": 1,
+          "beta": 0.12041392353699253,
+          "changed": true
+        }
+      }
+    ]
+  },
+  "firstPractice": {
+    "id": "practice-12",
+    "gates": {
+      "prediction": true,
+      "execution": true
+    },
+    "review": "not-submitted"
+  },
+  "firstAudit": {
+    "protocol": "cosmos-native-fsdp-units-v1",
+    "stats": {
+      "fsdp.root": {
+        "name": "fsdp.root",
+        "unit": "root",
+        "elements": 15408,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.0": {
+        "name": "mot.layers.0",
+        "unit": "layer.0",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.1": {
+        "name": "mot.layers.1",
+        "unit": "layer.1",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.2": {
+        "name": "mot.layers.2",
+        "unit": "layer.2",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.3": {
+        "name": "mot.layers.3",
+        "unit": "layer.3",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.4": {
+        "name": "mot.layers.4",
+        "unit": "layer.4",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.5": {
+        "name": "mot.layers.5",
+        "unit": "layer.5",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.6": {
+        "name": "mot.layers.6",
+        "unit": "layer.6",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.7": {
+        "name": "mot.layers.7",
+        "unit": "layer.7",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.8": {
+        "name": "mot.layers.8",
+        "unit": "layer.8",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.9": {
+        "name": "mot.layers.9",
+        "unit": "layer.9",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.10": {
+        "name": "mot.layers.10",
+        "unit": "layer.10",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.11": {
+        "name": "mot.layers.11",
+        "unit": "layer.11",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.12": {
+        "name": "mot.layers.12",
+        "unit": "layer.12",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.13": {
+        "name": "mot.layers.13",
+        "unit": "layer.13",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.14": {
+        "name": "mot.layers.14",
+        "unit": "layer.14",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.15": {
+        "name": "mot.layers.15",
+        "unit": "layer.15",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.16": {
+        "name": "mot.layers.16",
+        "unit": "layer.16",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.17": {
+        "name": "mot.layers.17",
+        "unit": "layer.17",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.18": {
+        "name": "mot.layers.18",
+        "unit": "layer.18",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.19": {
+        "name": "mot.layers.19",
+        "unit": "layer.19",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.20": {
+        "name": "mot.layers.20",
+        "unit": "layer.20",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.21": {
+        "name": "mot.layers.21",
+        "unit": "layer.21",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.22": {
+        "name": "mot.layers.22",
+        "unit": "layer.22",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.23": {
+        "name": "mot.layers.23",
+        "unit": "layer.23",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.24": {
+        "name": "mot.layers.24",
+        "unit": "layer.24",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.25": {
+        "name": "mot.layers.25",
+        "unit": "layer.25",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.26": {
+        "name": "mot.layers.26",
+        "unit": "layer.26",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.27": {
+        "name": "mot.layers.27",
+        "unit": "layer.27",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.28": {
+        "name": "mot.layers.28",
+        "unit": "layer.28",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.29": {
+        "name": "mot.layers.29",
+        "unit": "layer.29",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.30": {
+        "name": "mot.layers.30",
+        "unit": "layer.30",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.31": {
+        "name": "mot.layers.31",
+        "unit": "layer.31",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.32": {
+        "name": "mot.layers.32",
+        "unit": "layer.32",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.33": {
+        "name": "mot.layers.33",
+        "unit": "layer.33",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.34": {
+        "name": "mot.layers.34",
+        "unit": "layer.34",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      },
+      "mot.layers.35": {
+        "name": "mot.layers.35",
+        "unit": "layer.35",
+        "elements": 20056,
+        "forwardGathers": 8,
+        "backwardGathers": 0,
+        "releases": 8
+      }
+    },
+    "active": 0,
+    "peak": 55520,
+    "padding": [
+      0,
+      0
+    ],
+    "parameterBytes": [
+      1678512,
+      1678512
+    ],
+    "capacityGiB": 64.31703191250563,
+    "transport": {
+      "phase": "prefetch",
+      "elapsed": 0.033583401386666656,
+      "events": [
+        {
+          "kind": "ParameterAllGather",
+          "unit": "root",
+          "gathers": 1,
+          "rootRetained": true,
+          "link": "NVLink",
+          "bytesPerRank": 1218137520,
+          "participants": 2,
+          "elapsed": 0.033583401386666656
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.0",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.1",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.2",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.3",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.4",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.5",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.6",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.7",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.8",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.9",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.10",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.11",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.12",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.13",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.14",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.15",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.16",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.17",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.18",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.19",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.20",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.21",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.22",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.23",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.24",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.25",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.26",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.27",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.28",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.29",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.30",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.31",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.32",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.33",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.34",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.35",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 385892864,
+          "participants": 2,
+          "elapsed": 0.03173396881777777
+        }
+      ]
+    }
+  },
+  "transferPrediction": {
+    "weights": 20.081212271004915,
+    "moments": 0.001953601837158203,
+    "peak": 45.44365891441703,
+    "back": 0
+  },
+  "transfer": {
+    "id": "run-30",
+    "status": "COMPLETED",
+    "stage": "sft",
+    "steps": 2,
+    "selected": null,
+    "modelDigest": "1548680c",
+    "host": {
+      "operatorMs": 33176.79999998212,
+      "preparationMs": 0.4999999701976776,
+      "roundtripMs": 123788.09999990463,
+      "roundtripCalls": 12,
+      "calls": 12,
+      "errors": 0,
+      "kinds": {
+        "project-sample": {
+          "operatorMs": 33176.79999998212,
+          "calls": 12
+        }
+      }
+    },
+    "audit": {
+      "protocol": "cosmos-power-ema-v1",
+      "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "config": {
+        "protocol": "cosmos-power-ema-v1",
+        "rate": 0.05,
+        "iterationShift": 7
+      },
+      "step": 2,
+      "lastBeta": 0.12041392353699253,
+      "netLength": 737424,
+      "regularDigest": "11e628c5",
+      "emaDigest": "28e538e3",
+      "frozenEMADiffersFromRegular": 164764,
+      "regularFrozenUnchanged": true,
+      "ranks": [
+        {
+          "rank": 0,
+          "elements": 257742,
+          "bytes": 1030968,
+          "paddingElements": 0
+        },
+        {
+          "rank": 1,
+          "elements": 257742,
+          "bytes": 1030968,
+          "paddingElements": 0
+        },
+        {
+          "rank": 2,
+          "elements": 221940,
+          "bytes": 1030968,
+          "paddingElements": 35802
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "step": 1,
+        "rate": 0,
+        "ema": {
+          "protocol": "cosmos-power-ema-v1",
+          "position": 0,
+          "beta": 0.09073131631227,
+          "changed": true
+        }
+      },
+      {
+        "step": 2,
+        "rate": 0.000004000000000000001,
+        "ema": {
+          "protocol": "cosmos-power-ema-v1",
+          "position": 1,
+          "beta": 0.12041392353699253,
+          "changed": true
+        }
+      }
+    ]
+  },
+  "transferPractice": {
+    "id": "practice-13",
+    "gates": {
+      "prediction": true,
+      "execution": true
+    },
+    "review": "not-submitted"
+  },
+  "transferAudit": {
+    "protocol": "cosmos-native-fsdp-units-v1",
+    "stats": {
+      "fsdp.root": {
+        "name": "fsdp.root",
+        "unit": "root",
+        "elements": 15408,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.0": {
+        "name": "mot.layers.0",
+        "unit": "layer.0",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.1": {
+        "name": "mot.layers.1",
+        "unit": "layer.1",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.2": {
+        "name": "mot.layers.2",
+        "unit": "layer.2",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.3": {
+        "name": "mot.layers.3",
+        "unit": "layer.3",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.4": {
+        "name": "mot.layers.4",
+        "unit": "layer.4",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.5": {
+        "name": "mot.layers.5",
+        "unit": "layer.5",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.6": {
+        "name": "mot.layers.6",
+        "unit": "layer.6",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.7": {
+        "name": "mot.layers.7",
+        "unit": "layer.7",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.8": {
+        "name": "mot.layers.8",
+        "unit": "layer.8",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.9": {
+        "name": "mot.layers.9",
+        "unit": "layer.9",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.10": {
+        "name": "mot.layers.10",
+        "unit": "layer.10",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.11": {
+        "name": "mot.layers.11",
+        "unit": "layer.11",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.12": {
+        "name": "mot.layers.12",
+        "unit": "layer.12",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.13": {
+        "name": "mot.layers.13",
+        "unit": "layer.13",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.14": {
+        "name": "mot.layers.14",
+        "unit": "layer.14",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.15": {
+        "name": "mot.layers.15",
+        "unit": "layer.15",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.16": {
+        "name": "mot.layers.16",
+        "unit": "layer.16",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.17": {
+        "name": "mot.layers.17",
+        "unit": "layer.17",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.18": {
+        "name": "mot.layers.18",
+        "unit": "layer.18",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.19": {
+        "name": "mot.layers.19",
+        "unit": "layer.19",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.20": {
+        "name": "mot.layers.20",
+        "unit": "layer.20",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.21": {
+        "name": "mot.layers.21",
+        "unit": "layer.21",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.22": {
+        "name": "mot.layers.22",
+        "unit": "layer.22",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.23": {
+        "name": "mot.layers.23",
+        "unit": "layer.23",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.24": {
+        "name": "mot.layers.24",
+        "unit": "layer.24",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.25": {
+        "name": "mot.layers.25",
+        "unit": "layer.25",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.26": {
+        "name": "mot.layers.26",
+        "unit": "layer.26",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.27": {
+        "name": "mot.layers.27",
+        "unit": "layer.27",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.28": {
+        "name": "mot.layers.28",
+        "unit": "layer.28",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.29": {
+        "name": "mot.layers.29",
+        "unit": "layer.29",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.30": {
+        "name": "mot.layers.30",
+        "unit": "layer.30",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.31": {
+        "name": "mot.layers.31",
+        "unit": "layer.31",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.32": {
+        "name": "mot.layers.32",
+        "unit": "layer.32",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.33": {
+        "name": "mot.layers.33",
+        "unit": "layer.33",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.34": {
+        "name": "mot.layers.34",
+        "unit": "layer.34",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      },
+      "mot.layers.35": {
+        "name": "mot.layers.35",
+        "unit": "layer.35",
+        "elements": 20056,
+        "forwardGathers": 12,
+        "backwardGathers": 0,
+        "releases": 12
+      }
+    },
+    "active": 0,
+    "peak": 55520,
+    "padding": [
+      0,
+      0,
+      35802
+    ],
+    "parameterBytes": [
+      1234632,
+      1234632,
+      1234632
+    ],
+    "capacityGiB": 45.44365891441703,
+    "transport": {
+      "phase": "prefetch",
+      "elapsed": 0.04479368923555556,
+      "events": [
+        {
+          "kind": "ParameterAllGather",
+          "unit": "root",
+          "gathers": 1,
+          "rootRetained": true,
+          "link": "NVLink",
+          "bytesPerRank": 1624297084,
+          "participants": 3,
+          "elapsed": 0.04479368923555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.0",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.1",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.2",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.3",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.4",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.5",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.6",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.7",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.8",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.9",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.10",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.11",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.12",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.13",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.14",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.15",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.16",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.17",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.18",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.19",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.20",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.21",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.22",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.23",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.24",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.25",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.26",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.27",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.28",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.29",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.30",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.31",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.32",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.33",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.34",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        },
+        {
+          "kind": "ParameterAllGather",
+          "unit": "layer.35",
+          "gathers": 1,
+          "rootRetained": false,
+          "link": "NVLink",
+          "bytesPerRank": 514676752,
+          "participants": 3,
+          "elapsed": 0.042327866275555556
+        }
+      ]
+    }
+  },
+  "evaluate": {
+    "id": "run-31",
+    "status": "COMPLETED",
+    "stage": "evaluate",
+    "steps": 1,
+    "selected": {
+      "protocol": "cosmos-power-ema-v1",
+      "selectedWeights": "ema",
+      "step": 2,
+      "config": {
+        "protocol": "cosmos-power-ema-v1",
+        "rate": 0.05,
+        "iterationShift": 7
+      }
+    },
+    "modelDigest": "f00a0563",
+    "host": {
+      "operatorMs": 18059.40000000596,
+      "preparationMs": 39.69999998807907,
+      "roundtripMs": 19765.399999976158,
+      "roundtripCalls": 1,
+      "calls": 1,
+      "errors": 0,
+      "kinds": {
+        "project-evaluate": {
+          "operatorMs": 18059.40000000596,
+          "calls": 1
+        }
+      }
+    }
+  },
+  "export": {
+    "id": "run-32",
+    "status": "COMPLETED",
+    "stage": "export",
+    "steps": 1,
+    "selected": {
+      "protocol": "cosmos-power-ema-v1",
+      "selectedWeights": "ema",
+      "step": 2,
+      "config": {
+        "protocol": "cosmos-power-ema-v1",
+        "rate": 0.05,
+        "iterationShift": 7
+      }
+    },
+    "modelDigest": "f00a0563"
+  },
+  "release": {
+    "id": "run-33",
+    "status": "COMPLETED",
+    "service": "project-1/service-9",
+    "version": "6",
+    "exportRun": "run-32",
+    "selection": {
+      "protocol": "cosmos-power-ema-v1",
+      "selectedWeights": "ema",
+      "step": 2,
+      "config": {
+        "protocol": "cosmos-power-ema-v1",
+        "rate": 0.05,
+        "iterationShift": 7
+      }
+    }
+  },
+  "request": {
+    "id": "request-13",
+    "status": "COMPLETED",
+    "type": "video-frame",
+    "version": "6",
+    "service": "project-1/service-9",
+    "selected": "ema"
+  },
+  "reopened": {
+    "runs": 33,
+    "retained": 33,
+    "service": "project-1/service-9",
+    "version": "6",
+    "lastRequest": "request-13",
+    "attempts": [
+      {
+        "id": "practice-13",
+        "gates": {
+          "prediction": true,
+          "execution": true
+        },
+        "review": "not-submitted"
+      },
+      {
+        "id": "practice-12",
+        "gates": {
+          "prediction": true,
+          "execution": true
+        },
+        "review": "not-submitted"
+      },
+      {
+        "id": "practice-9",
+        "gates": {
+          "prediction": true,
+          "execution": true
+        },
+        "review": "not-submitted"
+      },
+      {
+        "id": "practice-8",
+        "gates": {
+          "prediction": true,
+          "execution": true
+        },
+        "review": "not-submitted"
+      }
+    ]
+  },
+  "firstAttemptFailure": "QA timeout Runtime.evaluate",
+  "retry": {
+    "phase": "complete",
+    "crash": {
+      "exceptionCode": "0xe0000008",
+      "at": "2026-11-30T05:25:47+08:00",
+      "scope": "Own isolated QA Chrome; decoded minidump exception only; original failed round preserved"
+    },
+    "beforeSharing": {
+      "compressedBlocks": 11011,
+      "totalCompressedCharacters": 746464444,
+      "duplicateCompressedCharacters": 646694980
+    },
+    "bootHeap": {
+      "usedSize": 1394474240,
+      "totalSize": 1623855104,
+      "embedderHeapUsedSize": 1967712,
+      "backingStorageSize": 548297595
+    },
+    "restored": {
+      "runs": 33,
+      "retained": 33,
+      "service": "project-1/service-9",
+      "version": "6",
+      "lastRequest": "request-13",
+      "sharing": {
+        "cacheBytes": 0,
+        "cacheLimit": 67108864,
+        "coalescedBlocks": 9630,
+        "reusedCompressedCharacters": 646694980,
+        "weakChunkPool": true
+      }
+    },
+    "history": {
+      "protectedGetters": 42,
+      "numericalHistoryReads": 0,
+      "renderMs": [
+        43.099999994039536,
+        8.400000005960464,
+        8.199999988079071,
+        9.700000017881393
+      ]
+    },
+    "requests": [
+      {
+        "id": "request-14",
+        "status": "COMPLETED",
+        "type": "video-frame",
+        "version": "6",
+        "service": "project-1/service-9",
+        "selected": "ema",
+        "heap": {
+          "usedSize": 1389909892,
+          "totalSize": 1632296960,
+          "embedderHeapUsedSize": 1831121936,
+          "backingStorageSize": 88781905
+        }
+      },
+      {
+        "id": "request-15",
+        "status": "COMPLETED",
+        "type": "video-frame",
+        "version": "6",
+        "service": "project-1/service-9",
+        "selected": "ema",
+        "heap": {
+          "usedSize": 1502214044,
+          "totalSize": 1714733056,
+          "embedderHeapUsedSize": 802499416,
+          "backingStorageSize": 397698807
+        }
+      }
+    ],
+    "secondReopen": {
+      "runs": 33,
+      "retained": 33,
+      "version": "6",
+      "lastRequest": "request-15",
+      "sharing": {
+        "cacheBytes": 0,
+        "cacheLimit": 67108864,
+        "coalescedBlocks": 9630,
+        "reusedCompressedCharacters": 646694980,
+        "weakChunkPool": true
+      }
+    },
+    "afterRequestsHeap": {
+      "usedSize": 1491357792,
+      "totalSize": 1590476800,
+      "embedderHeapUsedSize": 621983256,
+      "backingStorageSize": 385670789
+    },
+    "passed": true,
+    "heapScope": "Natural heap observations only; no forced GC and no increase to browser memory limits"
+  },
+  "reopenedRequest": {
+    "id": "request-16",
+    "status": "COMPLETED",
+    "type": "video-frame",
+    "version": "6",
+    "service": "project-1/service-9",
+    "selected": "ema"
+  },
+  "layout": [
+    {
+      "width": 1280,
+      "overflow": false,
+      "panel": true,
+      "fields": true
+    },
+    {
+      "width": 1600,
+      "overflow": false,
+      "panel": true,
+      "fields": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
