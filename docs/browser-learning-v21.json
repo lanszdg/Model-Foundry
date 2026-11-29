@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "operations": [
+    "contextual drawer",
+    "wrong prediction feedback",
+    "planner result does not certify execution",
+    "open actual case file",
+    "edit actual JSONL",
+    "verify repaired provenance and split",
+    "project data unchanged before explicit commit"
+  ],
+  "result": {
+    "attempt": "practice-6",
+    "data": true,
+    "projectDigest": "7b437587",
+    "explanationReviewed": false
+  },
+  "exceptions": []
+}
