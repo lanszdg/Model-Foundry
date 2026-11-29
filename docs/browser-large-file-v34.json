@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "fixture": {
+    "bytes": 545281028,
+    "parts": 66,
+    "largestPart": 8388731,
+    "purpose": "valid >512 MiB container with repetitive gzip comments; boundary and segmented file transport, not representative training content or performance"
+  },
+  "elapsedMs": 8509,
+  "after": {
+    "clock": 34,
+    "files": 65,
+    "first": "A",
+    "last": "A",
+    "readOnly": false
+  },
+  "scope": "actual 545281028-byte File through the actual HTML import input, archive Worker, validation, IndexedDB replacement and reload; padded boundary fixture, not a training benchmark"
+}

@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "limits": {
+    "containerBytes": 2147483648,
+    "manifestBytes": 16777216
+  },
+  "fileBytes": 4133,
+  "reads": [
+    [
+      0,
+      16
+    ],
+    [
+      16,
+      417
+    ],
+    [
+      0,
+      16
+    ],
+    [
+      16,
+      417
+    ],
+    [
+      417,
+      595
+    ],
+    [
+      595,
+      4133
+    ]
+  ],
+  "checks": [
+    "Blob export and byte export match exactly",
+    "Blob and byte container decode match exactly",
+    "container avoids whole-file arrayBuffer",
+    "metadata and individual parts read by bounded slices",
+    "lazy payload remains compressed",
+    "plain and gzip legacy Blob files decode",
+    "corruption, truncation and trailing bytes reject without source mutation",
+    "2 GiB shared boundary enforced",
+    "600 MiB declared size reaches layout validation rather than legacy 512 MiB rejection"
+  ],
+  "scope": "small actual files; oversized declared Blob size probes validate boundaries, not successful large-file restoration"
+}
