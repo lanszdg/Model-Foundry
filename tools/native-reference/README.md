@@ -56,3 +56,7 @@ python tools/native-reference/reference-jepa-v17.py
 ## v40 存储与计算视图
 
 运行 `python tools/native-reference/reference-fsdp-storage-v40.py`，需要 CPU PyTorch。输出 `docs/fsdp-storage-reference-v40.json`，以 CPU 参数、BF16 转换与 AdamW 展示主参数变化但计算视图不变；不等同于 CUDA FSDP/NCCL 测试。HTML 无需这些研发依赖。
+
+## v41 EMA 更新与偏移
+
+运行 `python tools/native-reference/reference-cosmos-ema-v41.py`，需要 CPU PyTorch 和 NumPy。工具核对原始源码 SHA256、提取未修改的官方 beta／更新器，输出 6 组 rate／偏移及 48 次普通、EMA、冻结参数更新；不代表完整 CUDA/FSDP 模型的逐位等价。输出见 `docs/cosmos-ema-reference-v41.json`。

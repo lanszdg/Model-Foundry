@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "legacyCompletedRuns": 200,
+  "numericalHistoryGetterReads": 0,
+  "scope": "Actual optimization and EMA UI views executed with 200 faulting historical numerical getters; source selection and default profiles included"
+}

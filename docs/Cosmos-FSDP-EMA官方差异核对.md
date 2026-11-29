@@ -1,6 +1,6 @@
 # Cosmos FSDP 与 EMA 官方差异核对 · 2026-11-30
 
-这份记录保留 v0.39 的官方审查依据。v0.40 已接入版本化 FSDP 参数存储与计算视图、独立 VAE、资源账本、恢复身份和理论实操，详见 [本轮验收](FSDP存储与理论实操验收.md)。EMA、官方逐块聚合与完整原生启动仍继续实施。
+这份记录保留 v0.39 的官方审查依据。v0.40 已接入版本化 FSDP 参数存储与计算视图、独立 VAE、资源账本、恢复身份和理论实操，详见 [本轮验收](FSDP存储与理论实操验收.md)。v0.41 继续接入了独立 FP32 EMA、恢复与普通／EMA 评测和交付，见 [EMA 全链路验收](EMA训练评测与服务验收.md)。官方逐张量／逐块聚合与完整原生启动继续实施。
 
 固定官方 [Nano 模型配置](https://github.com/NVIDIA/cosmos-framework/blob/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/base/experiment/sft/models/nano_model_config.py) 明确采用 BF16 计算与 FP32 持久主参数。实际 [模型构造和精度策略](https://github.com/NVIDIA/cosmos-framework/blob/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/model/generator/omni_mot_model.py) 在训练中保留 FP32 参数，在前后向和聚合时按计算精度转换；默认梯度归约也使用 FP32。推理模式则可以直接保留 BF16 参数。
 
