@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "model": "cosmos3-nano",
+      "servingParameters": 227544,
+      "gradientStateRemoved": true,
+      "exactParity": true
+    },
+    {
+      "model": "groot-n1.7",
+      "servingParameters": 858888,
+      "gradientStateRemoved": true,
+      "exactParity": true
+    },
+    {
+      "model": "vla-jepa",
+      "servingParameters": 395527,
+      "gradientStateRemoved": true,
+      "exactParity": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": "0.18.0",
+  "checks": 615,
+  "cases": [
+    {
+      "model": "cosmos3-nano",
+      "loss": 1.235727227649213,
+      "parameters": 542472
+    },
+    {
+      "model": "groot-n1.7",
+      "loss": 0.12256730769348571,
+      "parameters": 858888
+    },
+    {
+      "model": "vla-jepa",
+      "loss": 1.8833471435531737,
+      "parameters": 697927
+    }
+  ]
+}
