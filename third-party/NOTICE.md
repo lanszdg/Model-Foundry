@@ -8,6 +8,7 @@ Model Foundry is independent of the projects listed below. Their names identify 
 | Hugging Face Jinja | 0.5.13 | MIT; [license](hf-jinja-LICENSE), [source](https://github.com/huggingface/huggingface.js/tree/main/packages/jinja) |
 | GraphQL.js | 17.0.2 | MIT; [license](graphql-LICENSE), [source](https://github.com/graphql/graphql-js) |
 | MLflow frontend and GraphQL schema | 3.0.1 | Apache-2.0; [license](mlflow-LICENSE), [source](https://github.com/mlflow/mlflow/tree/v3.0.1/mlflow/server/js) |
+| MuJoCo JavaScript bindings and single-thread WASM kernel | 4.0.1 | Apache-2.0; [license](mujoco-LICENSE), [source](https://github.com/google-deepmind/mujoco) |
 
 The MLflow distribution assets are unchanged after decompression. Its distributed JavaScript license notices remain in the asset bundle. The transport adapter, local service implementation, iframe bootstrap and vocabulary projection are Model Foundry code. The Jinja interpreter has one documented extension for `unique(case_sensitive=..., attribute=...)`; upstream chat template text is not rewritten.
 

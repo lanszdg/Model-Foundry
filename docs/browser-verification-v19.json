@@ -1,0 +1,36 @@
+{
+  "browser": "Google Chrome headless / isolated profile",
+  "checks": [
+    "main HTML bootstrap",
+    "native physics module present",
+    "project creation",
+    "collect ten physical records",
+    "eight dimensional record inspector",
+    "deployed native scene canvas",
+    "reset and async Worker inference applies action",
+    "wrist camera switching",
+    "no main content horizontal overflow",
+    "continuous async inference advances native time by 0.05s"
+  ],
+  "result": {
+    "physics": {
+      "engine": "4.0.1",
+      "liveSessions": 1,
+      "cachedModels": 1
+    },
+    "time": 1.5500000000000012,
+    "view": "wrist",
+    "canvas": true,
+    "viewport": [
+      1440,
+      1000
+    ]
+  },
+  "exceptions": [],
+  "continuous": {
+    "before": 1.5500000000000012,
+    "status": "COMPLETED",
+    "time": 1.6000000000000012,
+    "pixels": true
+  }
+}

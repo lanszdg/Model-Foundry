@@ -31,3 +31,7 @@ python tools/native-reference/reference-jepa-v17.py
 `node verify-v18.cjs --kernels-only` 生成三条组合计算的权重与输入快照；`python tools/native-reference/reference-composite-v18.py` 对照全部输出和完整梯度。`node tools/native-reference/probe-wan-v18.cjs` 与 `python tools/native-reference/reference-wan-v18.py` 独立核验视频 VAE 编码与解码。输出金值保存在 docs，日常回归不需要 Python。
 
 `node verify-v18-depth.cjs` 执行默认完整层数；`node verify-v18-worker.cjs` 对照实际内联 Worker。完整工程路线由 `node verify-v18.cjs` 验收。参考依赖与前述 v0.17 CPU 环境一致。
+
+## v0.19 原生动力学
+
+运行 `node verify-v19.cjs` 生成八个控制周期的 XML、完整初始状态与控制目标，再使用 `mujoco==4.0.1` 和 NumPy 运行 `python tools/native-reference/reference-mujoco-v19.py`。参考脚本使用原生官方 MuJoCo，独立步进后核验位置、速度与完整积分状态。HTML 本身不需要安装 Python；参考依赖不进入交付。
