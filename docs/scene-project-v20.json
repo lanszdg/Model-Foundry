@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "model": "groot-n1.7",
+  "stages": [
+    "data",
+    "sft",
+    "evaluate",
+    "export",
+    "deploy"
+  ],
+  "controlDt": 0.06,
+  "gear": 2,
+  "stroke": 0.06,
+  "observationDimensions": 8,
+  "workerEvaluation": true
+}

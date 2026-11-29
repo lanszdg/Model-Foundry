@@ -11,7 +11,7 @@
 [![HTML](https://img.shields.io/badge/HTML-单文件交付-c3ec92?style=flat-square&labelColor=14272b)](#快速开始)
 [![Runtime](https://img.shields.io/badge/Runtime-零外部依赖-c3ec92?style=flat-square&labelColor=14272b)](#快速开始)
 [![Storage](https://img.shields.io/badge/Storage-本地存档-c3ec92?style=flat-square&labelColor=14272b)](#你的工程会留下来)
-[![Version](https://img.shields.io/badge/Version-v0.19.1-d8bc7c?style=flat-square&labelColor=14272b)](#项目状态)
+[![Version](https://img.shields.io/badge/Version-v0.20.0-d8bc7c?style=flat-square&labelColor=14272b)](#项目状态)
 
 [项目价值](#让工程实践从算力门槛中释放出来) · [体验设计](#你是一名工程师进入现场开始工作) · [快速开始](#快速开始) · [工程结构](#工程结构) · [项目状态](#项目状态)
 
@@ -36,6 +36,12 @@
 | 降低环境门槛 | 用单个 HTML 承载可本地运行的工程世界 |
 
 ## 让模型走进有物理后果的世界
+
+![训练前的场景工程与物理控制](assets/native-scene-v20.png)
+
+**工程从数据之前开始：先定义世界，再亲手验证它如何工作。** v0.20 增加“场景与控制”工作台，编辑 XML 后直接操作位姿、夹爪和相机；修改设备顺序、行程、传动比和控制周期，会进入编译检查、实际运动及重新采集的数据。
+
+键盘与点动控制连接同一个官方物理内核，工具坐标和设备接口可以展开检查。预览与数据提交各有明确操作，错误场景不会覆盖已有预览。变体、实操和完整工程证据见 [场景工程验收](docs/场景接口与工程控制验收.md)。
 
 ![从策略到原生物理闭环](assets/native-physics-v19.svg)
 
@@ -412,7 +418,7 @@ Model Foundry 的核心是同一份持续存在的工程状态。
 
 ## 项目状态
 
-当前发布版本为 **v0.19.1**。当前覆盖设备与系统建设、数据治理、可执行脚本、预训练、SFT、DPO、实验比较、逐样本评测、产物转换和服务发布的可操作闭环。具体变更与验证范围见 [更新记录](CHANGELOG.md)。
+当前发布版本为 **v0.20.0**。当前覆盖设备与系统建设、数据治理、可执行脚本、预训练、SFT、DPO、实验比较、逐样本评测、产物转换和服务发布的可操作闭环。具体变更与验证范围见 [更新记录](CHANGELOG.md)。
 
 **工程仿真是项目定位；对全部真实软件和场景的 1∶1 覆盖是持续建设目标。** 当前版本不等同于完整 Linux、Python 或 CUDA 运行环境，也不会产生真正的 70B 模型权重。各版本的可用操作与验证范围以更新记录为准。
 

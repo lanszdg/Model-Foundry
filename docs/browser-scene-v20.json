@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "geometry": {
+    "panel": {
+      "x": 55,
+      "y": 142.6875,
+      "width": 1315,
+      "height": 618.6875,
+      "top": 142.6875,
+      "right": 1370,
+      "bottom": 761.375,
+      "left": 55
+    },
+    "content": {
+      "x": 35,
+      "y": 143,
+      "width": 1370,
+      "height": 748,
+      "top": 143,
+      "right": 1405,
+      "bottom": 891,
+      "left": 35
+    },
+    "canvas": "128"
+  },
+  "stale": "场景文件已修改。重新加载后继续操作，已有数据需要重新采集。",
+  "result": {
+    "period": 0.06,
+    "time": 0.06000000000000004,
+    "view": "wrist",
+    "focus": "robotJogCanvas"
+  },
+  "exceptions": []
+}

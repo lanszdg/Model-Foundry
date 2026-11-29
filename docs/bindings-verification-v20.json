@@ -1,0 +1,79 @@
+{
+  "engine": "4.0.1",
+  "cases": 18,
+  "passed": 18,
+  "results": [
+    {
+      "name": "free joint declaration order",
+      "passed": true
+    },
+    {
+      "name": "sensor declaration order",
+      "passed": true
+    },
+    {
+      "name": "unrelated actuator remains untouched",
+      "passed": true
+    },
+    {
+      "name": "stroke and gear mapping",
+      "passed": true
+    },
+    {
+      "name": "nonzero closed position",
+      "passed": true
+    },
+    {
+      "name": "tool site pose",
+      "passed": true
+    },
+    {
+      "name": "weld relative pose",
+      "passed": true
+    },
+    {
+      "name": "reject torque motor as position servo",
+      "passed": true
+    },
+    {
+      "name": "reject mismatched actuator joint",
+      "passed": true
+    },
+    {
+      "name": "reject clipped position targets",
+      "passed": true
+    },
+    {
+      "name": "reject missing physical weld",
+      "passed": true
+    },
+    {
+      "name": "reject invalid poses before native allocation",
+      "passed": true
+    },
+    {
+      "name": "XML reference poses initialize the scene",
+      "passed": true
+    },
+    {
+      "name": "XML control period and linear speed",
+      "passed": true
+    },
+    {
+      "name": "XML workspace limits tool targets",
+      "passed": true
+    },
+    {
+      "name": "reject incompatible control sampling",
+      "passed": true
+    },
+    {
+      "name": "reverse weld body order",
+      "passed": true
+    },
+    {
+      "name": "collected data follows the edited scene and clock",
+      "passed": true
+    }
+  ]
+}
