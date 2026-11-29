@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "historyRuns": 5,
+  "numbersPerField": 150000,
+  "archiveBytes": 14913727,
+  "cache": {
+    "entries": 2,
+    "bytes": 9743895,
+    "limit": 201326592
+  },
+  "checks": [
+    "caller input preserved during pre-clone compaction",
+    "all three numerical fields retain exact SHA256 through lazy loads",
+    "completed arrays omitted from cloned and serialized run metadata",
+    "bounded two-state working set",
+    "archive and deferred-file restore preserve lazy numerical state",
+    "Worker materialization includes exact numerical model",
+    "tampered runtime state rejected",
+    "actual two-version numerical training, release, rollback and requests pass with retained states enabled"
+  ],
+  "limits": [
+    "cache size tracks serialized state size, not total V8 heap",
+    "a single oversized state can exceed the cache target",
+    "active jobs, native runtimes and transient buffers still consume memory"
+  ]
+}
