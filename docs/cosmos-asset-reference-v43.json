@@ -1,0 +1,241 @@
+{
+  "passed": true,
+  "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+  "inventoryRevision": "45666784803b3a7ad577e0def405f9afcc3bddb2",
+  "inventoryDigest": "646cd734504f523ac0b208f10720efc0c4cb2dc6304eee6e3d03669c0aac02f8",
+  "torch": "2.15.0+cpu",
+  "sources": {
+    "vision_sft_nano.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/base/experiment/sft/vision_sft_nano.py",
+      "sha256": "bfa16218290decde92c769f35ab8e89474f3323d23aac5b175048824722ed36b"
+    },
+    "nano_model_config.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/base/experiment/sft/models/nano_model_config.py",
+      "sha256": "99689af3a46eacbd062edfa97dbf09416cc0e2180c42357653dd492123ef6ac9"
+    },
+    "unified_mot.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/model/generator/mot/unified_mot.py",
+      "sha256": "a3990430c87bef32ad295f205e7d4b6a5021550a4cec03d70d13dd5b4231ca2c"
+    },
+    "reasoner.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/base/defaults/reasoner.py",
+      "sha256": "14924ffa1b7e4069f40b5477329b6bb7ae18ed70ed9c884b8196c3bbcc4abf59"
+    },
+    "qwen-base.json": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/model/generator/reasoner/qwen3_vl/configs/Qwen3-VL-8B-Instruct.json",
+      "sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661"
+    },
+    "network.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/model/generator/mot/cosmos3_vfm_network.py",
+      "sha256": "94079f213e4cc3a74a46da0a29c897a2abc70479f66aa36563f60bcd35f151b9"
+    }
+  },
+  "facts": {
+    "externalVLM": null,
+    "soundTokenizer": null,
+    "videoTokenizer": "wan2pt2_tokenizer",
+    "actionGeneration": false,
+    "soundGeneration": false,
+    "visionGeneration": true,
+    "completeLanguageModelRetained": true,
+    "includeVisual": false,
+    "outerVLMMetadataTie": false,
+    "constructorOverrideTie": true,
+    "declaredTiedKeys": [
+      "lm_head.weight"
+    ],
+    "effectiveTieProbe": {
+      "wrapperAttribute": true,
+      "fullConfig": false,
+      "effectiveTextConfig": false,
+      "weightsDistinct": true,
+      "uniqueElements": 64,
+      "positiveControlShares": true,
+      "positiveUniqueElements": 32,
+      "transformers": "4.57.6",
+      "transformersSourceSha256": "bf1c6b2a43cf7c36fb79f37c981424dd6ae78eb863fcaa5d2a37e76c9828611d",
+      "scope": "Unmodified wrapper/config setter and HF tying methods, real HF configs and small CPU Torch fixture; router metadata dependencies stubbed, no complete MoT class execution"
+    }
+  },
+  "assets": {
+    "transformer": {
+      "tensors": 814,
+      "elements": 15173669120,
+      "sourceBytes": 30347338240
+    },
+    "vision_encoder": {
+      "tensors": 351,
+      "elements": 576388336,
+      "sourceBytes": 1152776672
+    },
+    "sound_tokenizer": {
+      "tensors": 249,
+      "elements": 496287362,
+      "sourceBytes": 1985149448
+    },
+    "vae": {
+      "tensors": 196,
+      "elements": 704688668,
+      "sourceBytes": 1409377336
+    }
+  },
+  "cases": [
+    {
+      "world": 2,
+      "ranks": [
+        {
+          "rank": 0,
+          "weights": 31721821624,
+          "gradients": 1573248,
+          "optimizer": 3146496,
+          "ema": 30312444288,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 1,
+          "weights": 31721821624,
+          "gradients": 1573248,
+          "optimizer": 3146496,
+          "ema": 30312444288,
+          "paddingBytes": 0
+        }
+      ]
+    },
+    {
+      "world": 3,
+      "ranks": [
+        {
+          "rank": 0,
+          "weights": 21623213104,
+          "gradients": 1048832,
+          "optimizer": 2097664,
+          "ema": 20213835768,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 1,
+          "weights": 21623213104,
+          "gradients": 1048832,
+          "optimizer": 2097664,
+          "ema": 20213835768,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 2,
+          "weights": 21623213104,
+          "gradients": 1048832,
+          "optimizer": 2097664,
+          "ema": 20213835768,
+          "paddingBytes": 16618728
+        }
+      ]
+    },
+    {
+      "world": 4,
+      "ranks": [
+        {
+          "rank": 0,
+          "weights": 16565599480,
+          "gradients": 786624,
+          "optimizer": 1573248,
+          "ema": 15156222144,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 1,
+          "weights": 16565599480,
+          "gradients": 786624,
+          "optimizer": 1573248,
+          "ema": 15156222144,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 2,
+          "weights": 16565599480,
+          "gradients": 786624,
+          "optimizer": 1573248,
+          "ema": 15156222144,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 3,
+          "weights": 16565599480,
+          "gradients": 786624,
+          "optimizer": 1573248,
+          "ema": 15156222144,
+          "paddingBytes": 0
+        }
+      ]
+    },
+    {
+      "world": 8,
+      "ranks": [
+        {
+          "rank": 0,
+          "weights": 8987488408,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7578111072,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 1,
+          "weights": 8987488408,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7578111072,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 2,
+          "weights": 8987488408,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7578111072,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 3,
+          "weights": 8987488408,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7578111072,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 4,
+          "weights": 8987488408,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7578111072,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 5,
+          "weights": 8987488408,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7578111072,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 6,
+          "weights": 8987488408,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7578111072,
+          "paddingBytes": 0
+        },
+        {
+          "rank": 7,
+          "weights": 8987488408,
+          "gradients": 393312,
+          "optimizer": 786624,
+          "ema": 7578111072,
+          "paddingBytes": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Pinned source AST facts and raw safetensors header paths; original row helper on CPU meta tensors, output-head optimizer specialization including retained frozen untied text head. No full native model load, source weight-value equality or CUDA peak claim."
+}

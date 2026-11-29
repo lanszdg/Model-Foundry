@@ -67,3 +67,10 @@ python tools/native-reference/reference-jepa-v17.py
 运行 `python tools/native-reference/reference-fsdp-shards-v42.py`，需要 CPU PyTorch。工具使用固定 PyTorch 2.10 源码的未修改切块和形状方法，输出不同形状、世界卡数、空片与补齐参考。首次运行按固定提交下载源码。研发 CPU PyTorch 版本记录在 JSON 中；这不替代原生 CUDA 测试，也不影响离线 HTML 使用。
 
 `verify-v42-resources.cjs` 对照已提交的完整源尺寸 CPU meta 账本。重新生成此账本时，把固定工程编译后的 `spec`、`recipe`、`tensors` 写入 `.test-artifacts/fsdp-source-inventory-v42.json` 后再运行上述 Python；阶段角色映射属于另一项审查，不由 meta 张量切分证明。源码摘要、范围和结果见 `docs/fsdp-shard-reference-v42.json`、`docs/fsdp-capacity-reference-v42.json`。
+
+
+## v43 阶段资产与有效绑权配置
+
+先运行 `node verify-v43-resources.cjs --export-headers` 导出固定原始张量头，再在研发用的 CPU PyTorch 环境安装 `transformers==4.57.6`，运行 `python tools/native-reference/reference-cosmos-assets-v43.py`。这些研发依赖不进入 HTML，使用者无需安装。
+
+参考按固定提交下载阶段配置、模型包装和基础 JSON；执行未修改的配置方法与 HF 绑权方法，使用真实 HF 配置、小尺寸 CPU 参数及正向对照。路由器元数据依赖为占位依赖，不执行完整 MoT。它区分包装属性、完整配置、有效 text config 和真实参数身份，输出源码 SHA256、资产路径统计与全源尺寸 meta 分片账本。`MF_REFERENCE_PROXY` 可选；结果见 `docs/cosmos-asset-reference-v43.json`。

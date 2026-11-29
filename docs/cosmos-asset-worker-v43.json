@@ -1,0 +1,342 @@
+{
+  "passed": true,
+  "scope": "Retained frozen text head with source asset binding; actual bundled Worker and foreground samples, all four official optimizer groups with/without recompute, real gather/prefetch/release arrays; not a CUDA overlap timing test",
+  "cases": [
+    {
+      "module": "moe_gen",
+      "recompute": true,
+      "loss": 2.5417655461845134,
+      "workerGradientExact": true,
+      "units": {
+        "fsdp.root": {
+          "name": "fsdp.root",
+          "unit": "root",
+          "elements": 20048,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.0": {
+          "name": "mot.layers.0",
+          "unit": "layer.0",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.1": {
+          "name": "mot.layers.1",
+          "unit": "layer.1",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.2": {
+          "name": "mot.layers.2",
+          "unit": "layer.2",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        }
+      },
+      "peakParameterElements": 60160,
+      "activeAtEnd": 0
+    },
+    {
+      "module": "moe_gen",
+      "recompute": false,
+      "loss": 2.5417655461845134,
+      "workerGradientExact": true,
+      "units": {
+        "fsdp.root": {
+          "name": "fsdp.root",
+          "unit": "root",
+          "elements": 20048,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.0": {
+          "name": "mot.layers.0",
+          "unit": "layer.0",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.1": {
+          "name": "mot.layers.1",
+          "unit": "layer.1",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.2": {
+          "name": "mot.layers.2",
+          "unit": "layer.2",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        }
+      },
+      "peakParameterElements": 60160,
+      "activeAtEnd": 0
+    },
+    {
+      "module": "time_embedder",
+      "recompute": true,
+      "loss": 2.5417655461845134,
+      "workerGradientExact": true,
+      "units": {
+        "fsdp.root": {
+          "name": "fsdp.root",
+          "unit": "root",
+          "elements": 20048,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.0": {
+          "name": "mot.layers.0",
+          "unit": "layer.0",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.1": {
+          "name": "mot.layers.1",
+          "unit": "layer.1",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.2": {
+          "name": "mot.layers.2",
+          "unit": "layer.2",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        }
+      },
+      "peakParameterElements": 60160,
+      "activeAtEnd": 0
+    },
+    {
+      "module": "time_embedder",
+      "recompute": false,
+      "loss": 2.5417655461845134,
+      "workerGradientExact": true,
+      "units": {
+        "fsdp.root": {
+          "name": "fsdp.root",
+          "unit": "root",
+          "elements": 20048,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.0": {
+          "name": "mot.layers.0",
+          "unit": "layer.0",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.1": {
+          "name": "mot.layers.1",
+          "unit": "layer.1",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.2": {
+          "name": "mot.layers.2",
+          "unit": "layer.2",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        }
+      },
+      "peakParameterElements": 60160,
+      "activeAtEnd": 0
+    },
+    {
+      "module": "vae2llm",
+      "recompute": true,
+      "loss": 2.5417655461845134,
+      "workerGradientExact": true,
+      "units": {
+        "fsdp.root": {
+          "name": "fsdp.root",
+          "unit": "root",
+          "elements": 20048,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.0": {
+          "name": "mot.layers.0",
+          "unit": "layer.0",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.1": {
+          "name": "mot.layers.1",
+          "unit": "layer.1",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.2": {
+          "name": "mot.layers.2",
+          "unit": "layer.2",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        }
+      },
+      "peakParameterElements": 60160,
+      "activeAtEnd": 0
+    },
+    {
+      "module": "vae2llm",
+      "recompute": false,
+      "loss": 2.5417655461845134,
+      "workerGradientExact": true,
+      "units": {
+        "fsdp.root": {
+          "name": "fsdp.root",
+          "unit": "root",
+          "elements": 20048,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.0": {
+          "name": "mot.layers.0",
+          "unit": "layer.0",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.1": {
+          "name": "mot.layers.1",
+          "unit": "layer.1",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        },
+        "mot.layers.2": {
+          "name": "mot.layers.2",
+          "unit": "layer.2",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 1,
+          "releases": 2
+        }
+      },
+      "peakParameterElements": 60160,
+      "activeAtEnd": 0
+    },
+    {
+      "module": "llm2vae",
+      "recompute": true,
+      "loss": 2.5417655461845134,
+      "workerGradientExact": true,
+      "units": {
+        "fsdp.root": {
+          "name": "fsdp.root",
+          "unit": "root",
+          "elements": 20048,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.0": {
+          "name": "mot.layers.0",
+          "unit": "layer.0",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.1": {
+          "name": "mot.layers.1",
+          "unit": "layer.1",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.2": {
+          "name": "mot.layers.2",
+          "unit": "layer.2",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        }
+      },
+      "peakParameterElements": 60160,
+      "activeAtEnd": 0
+    },
+    {
+      "module": "llm2vae",
+      "recompute": false,
+      "loss": 2.5417655461845134,
+      "workerGradientExact": true,
+      "units": {
+        "fsdp.root": {
+          "name": "fsdp.root",
+          "unit": "root",
+          "elements": 20048,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.0": {
+          "name": "mot.layers.0",
+          "unit": "layer.0",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.1": {
+          "name": "mot.layers.1",
+          "unit": "layer.1",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        },
+        "mot.layers.2": {
+          "name": "mot.layers.2",
+          "unit": "layer.2",
+          "elements": 20056,
+          "forwardGathers": 1,
+          "backwardGathers": 0,
+          "releases": 1
+        }
+      },
+      "peakParameterElements": 60160,
+      "activeAtEnd": 0
+    }
+  ]
+}
