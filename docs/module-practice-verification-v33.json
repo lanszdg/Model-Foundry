@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "tracking": {
+    "parameters": [
+      {
+        "key": "module.tune_llm",
+        "value": "false"
+      },
+      {
+        "key": "module.tune_visual",
+        "value": "false"
+      },
+      {
+        "key": "module.tune_projector",
+        "value": "true"
+      },
+      {
+        "key": "module.tune_diffusion_model",
+        "value": "true"
+      },
+      {
+        "key": "module.tune_vlln",
+        "value": "true"
+      },
+      {
+        "key": "module.tune_top_llm_layers",
+        "value": "1"
+      }
+    ],
+    "artifacts": [
+      "checkpoint.json",
+      "module-policy.json",
+      "module-inspection.json",
+      "source/train.py",
+      "initial-state.json",
+      "recipe.json"
+    ]
+  },
+  "first": {
+    "run": "run-1",
+    "trainable": 489520,
+    "gates": {
+      "prediction": true,
+      "execution": true,
+      "modules": true
+    },
+    "inspection": {
+      "version": "groot-tuning-v1",
+      "tuning": {
+        "tune_llm": false,
+        "tune_visual": false,
+        "tune_projector": true,
+        "tune_diffusion_model": true,
+        "tune_vlln": true,
+        "tune_top_llm_layers": 0
+      },
+      "precision": "bf16",
+      "groups": {
+        "language": {
+          "parameters": 46328,
+          "trainable": 0,
+          "digest": "578c43eb",
+          "frozenDigest": "578c43eb",
+          "before": "578c43eb",
+          "changed": false
+        },
+        "vision": {
+          "parameters": 323168,
+          "trainable": 0,
+          "digest": "6fcecb71",
+          "frozenDigest": "6fcecb71",
+          "before": "6fcecb71",
+          "changed": false
+        },
+        "projector": {
+          "parameters": 435328,
+          "trainable": 435328,
+          "digest": "b2a7b318",
+          "frozenDigest": "",
+          "before": "a47fb52b",
+          "changed": true
+        },
+        "diffusion": {
+          "parameters": 41424,
+          "trainable": 41424,
+          "digest": "df7205ed",
+          "frozenDigest": "",
+          "before": "d7c8bc99",
+          "changed": true
+        },
+        "vl-conditioning": {
+          "parameters": 12768,
+          "trainable": 12768,
+          "digest": "7e9706ed",
+          "frozenDigest": "",
+          "before": "63fdd76",
+          "changed": true
+        }
+      },
+      "trainable": 489520,
+      "frozenUnchanged": true,
+      "someTrainableChanged": true
+    }
+  },
+  "transfer": {
+    "run": "run-2",
+    "trainable": 508028,
+    "gates": {
+      "prediction": true,
+      "execution": true,
+      "modules": true
+    },
+    "inspection": {
+      "version": "groot-tuning-v1",
+      "tuning": {
+        "tune_llm": false,
+        "tune_visual": false,
+        "tune_projector": true,
+        "tune_diffusion_model": true,
+        "tune_vlln": true,
+        "tune_top_llm_layers": 1
+      },
+      "precision": "bf16",
+      "groups": {
+        "language": {
+          "parameters": 46328,
+          "trainable": 18508,
+          "digest": "f1a8756a",
+          "frozenDigest": "84feec12",
+          "before": "578c43eb",
+          "changed": true
+        },
+        "vision": {
+          "parameters": 323168,
+          "trainable": 0,
+          "digest": "6fcecb71",
+          "frozenDigest": "6fcecb71",
+          "before": "6fcecb71",
+          "changed": false
+        },
+        "projector": {
+          "parameters": 435328,
+          "trainable": 435328,
+          "digest": "b2a7b318",
+          "frozenDigest": "",
+          "before": "a47fb52b",
+          "changed": true
+        },
+        "diffusion": {
+          "parameters": 41424,
+          "trainable": 41424,
+          "digest": "df7205ed",
+          "frozenDigest": "",
+          "before": "d7c8bc99",
+          "changed": true
+        },
+        "vl-conditioning": {
+          "parameters": 12768,
+          "trainable": 12768,
+          "digest": "7e9706ed",
+          "frozenDigest": "",
+          "before": "63fdd76",
+          "changed": true
+        }
+      },
+      "trainable": 508028,
+      "frozenUnchanged": true,
+      "someTrainableChanged": true
+    }
+  },
+  "checks": [
+    "wrong numerical prediction fails",
+    "planner result alone does not satisfy execution",
+    "actual configuration and new SFT required",
+    "repeated scenario rejected as transfer",
+    "top-layer tuning changes only its allowed parameter range",
+    "partially frozen group retains frozen-member digest",
+    "open explanations remain unreviewed"
+  ]
+}

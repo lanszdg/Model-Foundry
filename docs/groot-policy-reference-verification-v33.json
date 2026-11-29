@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "revision": "708617f5716c63fc0a327391492ea2b91977ae90",
+  "cases": 96,
+  "parameterComparisons": 2304,
+  "sources": {
+    "backbone": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/708617f5716c63fc0a327391492ea2b91977ae90/gr00t/model/modules/qwen3_backbone.py",
+      "sha256": "e3902c8385d586fb9f079abf58d37795cbcefc55f2f506f761c4b78a5afbaf52",
+      "methods": [
+        "set_trainable_parameters",
+        "set_frozen_modules_to_eval_mode"
+      ]
+    },
+    "action": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/708617f5716c63fc0a327391492ea2b91977ae90/gr00t/model/gr00t_n1d7/gr00t_n1d7.py",
+      "sha256": "1bce76ec4594af1971e40bda91ec416ae1f06403905c0286333fdda1ece63f57",
+      "methods": [
+        "set_trainable_parameters",
+        "set_frozen_modules_to_eval_mode"
+      ]
+    }
+  },
+  "scope": "unmodified upstream tuning and frozen-eval methods on small structural PyTorch modules; not full-model output reference",
+  "unusedHead": {
+    "requiresGrad": true,
+    "gradient": null,
+    "updated": false,
+    "optimizerStateAllocated": false
+  },
+  "checks": [
+    "selected trainable tensors match unmodified upstream methods for every toggle combination",
+    "top-layer exceptions match source selection",
+    "frozen-module eval modes match source",
+    "unused output head has no gradient, update or optimizer state despite requires_grad flag"
+  ]
+}

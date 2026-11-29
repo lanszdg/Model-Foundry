@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "protocol": "file:",
+  "version": "3.18.0",
+  "allHttpBlocked": true,
+  "interceptorSentinelVerified": true,
+  "blockedAttempts": [
+    "https://example.invalid/model-foundry-offline-probe"
+  ],
+  "requests": [
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/3.0/mlflow/server-info",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/users/current",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/3.0/mlflow/assistant/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/3.0/mlflow/assistant/providers",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/experiments/get?experiment_id=1",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/graphql",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/gateway-proxy?gateway_path=api%2F2.0%2Fendpoints%2F",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/experiments/search-datasets",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/runs/search",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/logged-models/search",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/model-versions/search?filter=run_id%3D%27mf000000000000000000000000000001%27",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/graphql",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/runs/search",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/graphql",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow/artifacts/list?run_uuid=mf000000000000000000000000000001",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "software": "mlflow",
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow-artifacts/artifacts/0/mf000000000000000000000000000001/artifacts/transport.json",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "artifactFixture": {
+    "purpose": "file protocol artifact transport only",
+    "visible": true,
+    "run": "mf000000000000000000000000000001"
+  },
+  "originalTable": "No runs logged",
+  "exceptionMonitoring": "Runtime domain not enabled to avoid replaying large data-URI source descriptions"
+}

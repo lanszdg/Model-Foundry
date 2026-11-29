@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "protocol": "real Blob iframe, production bootstrap and postMessage byte transfers",
+  "requests": [
+    {
+      "url": "http://mlflow:5000/echo",
+      "method": "POST",
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": "{\"text\":\"模型\"}"
+    },
+    {
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow-artifacts/artifacts/1/run-bridge/artifacts/notes.txt",
+      "method": "GET",
+      "headers": {
+        "range": "bytes=2-3"
+      },
+      "body": null
+    },
+    {
+      "url": "http://mlflow:5000/ajax-api/2.0/mlflow-artifacts/artifacts/1/run-bridge/artifacts/notes.txt",
+      "method": "HEAD",
+      "headers": {},
+      "body": null
+    },
+    {
+      "url": "version",
+      "method": "GET",
+      "headers": {},
+      "body": null
+    },
+    {
+      "url": "ajax-api/2.0/mlflow-artifacts/artifacts/1/run-bridge/artifacts/notes.txt",
+      "method": "GET",
+      "headers": {},
+      "body": null
+    },
+    {
+      "url": "ajax-api/2.0/mlflow-artifacts/artifacts/1/run-bridge/artifacts/notes.txt",
+      "method": "GET",
+      "headers": {
+        "Range": "bytes=2-3"
+      },
+      "body": null
+    }
+  ],
+  "checks": [
+    "relative Request resolution",
+    "Request method, body and headers preserved",
+    "byte ranges remain exact across Unicode boundaries",
+    "HEAD metadata and empty body",
+    "Response URL metadata",
+    "XHR invalid JSON returns null",
+    "XHR Blob and ArrayBuffer retain bytes",
+    "standard XHR event fields available"
+  ]
+}

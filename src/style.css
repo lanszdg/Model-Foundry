@@ -41,3 +41,9 @@
 .project-release-card .grid2>section{min-width:0}.project-release-card label{display:grid;gap:6px;margin:12px 0}.project-release-card input{width:100%;min-width:0;background:#fff;color:#19383e;border:1px solid #b7c9cc}.project-release-card details{margin:10px 0}.project-release-card pre{overflow:auto;max-height:230px}.project-release-card td small{display:block}
 
 #projectPerformancePanel label{display:grid;gap:6px;margin:12px 0}#projectPerformancePanel input,#projectPerformancePanel select{width:100%;min-width:0;background:#fff;color:#19383e;border:1px solid #b7c9cc}#projectPerformancePanel pre{max-height:260px;overflow:auto}
+
+#grootTuningPanel input[type=checkbox]{width:auto;margin-right:7px}#grootTuningPanel label code{display:block;margin-left:24px;font-size:11px;color:#57736d}#grootTuningPanel .code-block{max-height:340px;overflow:auto}
+
+#grootTuningPanel #grootTopLayers{display:block;width:100%;max-width:220px;box-sizing:border-box;margin:6px 0;background:#fff;color:#203d43;border:1px solid #b9cbcf;padding:9px;border-radius:4px}#grootTuningPanel table{width:100%;border-collapse:collapse}#grootTuningPanel th,#grootTuningPanel td{padding:9px 12px;border-bottom:1px solid #dce5e6;text-align:left}#grootTuningPanel a{color:#2c635c;text-decoration:underline}
+
+#modelPlanningStage{display:block;background:#fff;color:#203d43;border:1px solid #b9cbcf;border-radius:4px;padding:9px;width:100%;max-width:360px;margin-top:7px}

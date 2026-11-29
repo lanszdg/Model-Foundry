@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "revision": "708617f5716c63fc0a327391492ea2b91977ae90",
+  "parameters": 859016,
+  "policy": {
+    "version": "groot-tuning-v1",
+    "tuning": {
+      "tune_llm": false,
+      "tune_visual": false,
+      "tune_projector": true,
+      "tune_diffusion_model": true,
+      "tune_vlln": true,
+      "tune_top_llm_layers": 0
+    },
+    "precision": "bf16",
+    "groups": {
+      "language": {
+        "parameters": 46328,
+        "trainable": 0,
+        "digest": "578c43eb",
+        "frozenDigest": "578c43eb",
+        "before": "578c43eb",
+        "changed": false
+      },
+      "vision": {
+        "parameters": 323168,
+        "trainable": 0,
+        "digest": "6fcecb71",
+        "frozenDigest": "6fcecb71",
+        "before": "6fcecb71",
+        "changed": false
+      },
+      "projector": {
+        "parameters": 435328,
+        "trainable": 435328,
+        "digest": "b2a7b318",
+        "frozenDigest": "",
+        "before": "a47fb52b",
+        "changed": true
+      },
+      "diffusion": {
+        "parameters": 41424,
+        "trainable": 41424,
+        "digest": "df7205ed",
+        "frozenDigest": "",
+        "before": "d7c8bc99",
+        "changed": true
+      },
+      "vl-conditioning": {
+        "parameters": 12768,
+        "trainable": 12768,
+        "digest": "7e9706ed",
+        "frozenDigest": "",
+        "before": "63fdd76",
+        "changed": true
+      }
+    },
+    "trainable": 489520,
+    "frozenUnchanged": true,
+    "someTrainableChanged": true
+  },
+  "rank0": {
+    "frozenBackbones": {
+      "weights": 3455180928,
+      "gradients": 3241031936,
+      "optimizer": 9723095808
+    },
+    "jointTuning": {
+      "weights": 3455180928,
+      "gradients": 6288032000,
+      "optimizer": 18864096000
+    }
+  },
+  "checks": [
+    "official default freezes language and vision",
+    "frozen values unchanged relative to loaded precision",
+    "trainable action tensors really change",
+    "rank gradient and optimizer ownership excludes frozen backbones",
+    "unfreezing grows gradient/optimizer bytes without adding weights",
+    "unused LM output head does not gain optimizer states",
+    "typed flags and empty-training rejection"
+  ]
+}
