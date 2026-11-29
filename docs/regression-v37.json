@@ -1,0 +1,231 @@
+{
+  "firstPart": "npm test passed all entries through verify-v19-bundle.cjs; old lifecycle fixture lacked World.state after persistent request identity change, fixture corrected",
+  "passed": true,
+  "remaining": [
+    {
+      "test": "verify-v19-lifecycle.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v19-world-restore.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v20-bindings.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v20-scene.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v20-project.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v21-learning.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v21-editor.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v22-supervision.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v23-environment.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v24-precision.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v24-worker.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v25-studio.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v26-demonstrations.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v27-mlflow.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v27-reference.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v28-context.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v29-experiment.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v29-search-reference.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v29-file-store.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v30-release.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v30-request-lifecycle.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v30-retained-state.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v30-bootstrap.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v31-performance.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v31-practice.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v31-links.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v31-script-order.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v31-container.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v31-metrics.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v32-files.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v33-reference.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v33-tuning.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v33-practice.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v33-frozen-mode.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v33-artifacts.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v34-file.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v34-ownership.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v35-identity.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v35-sync.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v36-reference.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v36-vision.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v36-adoption.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v37-environment.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v37-mlflow-null.cjs",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "verify-v2.cjs",
+      "status": 0,
+      "passed": true
+    }
+  ]
+}

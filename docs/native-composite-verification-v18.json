@@ -1,6 +1,6 @@
 {
   "version": "0.18.0",
-  "checks": 615,
+  "checks": 618,
   "cases": [
     {
       "model": "cosmos3-nano",

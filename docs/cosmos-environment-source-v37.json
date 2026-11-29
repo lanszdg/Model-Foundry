@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-11-30",
+  "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+  "source": "https://github.com/NVIDIA/cosmos-framework/tree/a3fb34690e157972a9d04244c11b16022c9d6479",
+  "pyprojectSha256": "caf646ace0c10e7bc2d8526a0020d4ffb340176182a4ae83e1e49e49160b9380",
+  "uvLockSha256": "d8ab7584cbd7794aacf70cd1d5ba7a198cd9925753ada7c292e6e109a8eb5286",
+  "exporter": "uv 0.11.29 export --frozen --no-dev --extra=train --group=<group> --no-hashes --no-emit-project",
+  "targetEnvironment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.13.0",
+    "os_name": "posix",
+    "platform_machine": "x86_64",
+    "platform_release": "11",
+    "platform_system": "Linux",
+    "platform_version": "10.0.26200",
+    "python_full_version": "3.13.0",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.13",
+    "sys_platform": "linux",
+    "extra": ""
+  },
+  "dependencyCoverage": "Full selected frozen-export package set and resolved graph; version validation covers direct framework constraints and captured Transformers base constraints, not all wheel metadata.",
+  "profiles": {
+    "cosmos-cu128-train": {
+      "group": "cu128-train",
+      "cuda": "12.8",
+      "python": "3.13",
+      "packages": 370,
+      "lockDigest": "99a2db0ea5569f5bf486bee22238a7a0d028f96c5f0c617c616473af0c5b146f",
+      "critical": {
+        "cosmos-framework": "1.2.2",
+        "torch": "2.10.0+cu128",
+        "transformers": "4.57.6",
+        "numpy": "2.2.6",
+        "uv": "0.11.29",
+        "transformer-engine": "2.12+cu128.torch210",
+        "triton": "3.6.0",
+        "torchao": "0.16.0+cu128",
+        "torchvision": "0.25.0+cu128",
+        "torchcodec": "0.10.0+cu128"
+      }
+    },
+    "cosmos-cu130-train": {
+      "group": "cu130-train",
+      "cuda": "13.0",
+      "python": "3.13",
+      "packages": 371,
+      "lockDigest": "f6a26b1189bc71073174e7ed735e6821cef662923576a373f85e297e1a5c69d6",
+      "critical": {
+        "cosmos-framework": "1.2.2",
+        "torch": "2.10.0+cu130",
+        "transformers": "4.57.6",
+        "numpy": "2.2.6",
+        "uv": "0.11.29",
+        "transformer-engine": "2.12+cu130.torch210",
+        "triton": "3.6.0",
+        "torchao": "0.16.0+cu130",
+        "torchvision": "0.25.0+cu130",
+        "torchcodec": "0.10.0+cu130"
+      }
+    }
+  }
+}

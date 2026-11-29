@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "reference": {
+    "python": "26.2",
+    "comparisons": 324,
+    "specifierCases": 252
+  },
+  "first": {
+    "gates": {
+      "prediction": true,
+      "environment": true,
+      "execution": true
+    },
+    "environment": {
+      "version": "cosmos-environment-v1",
+      "profile": "cosmos-cu128-train",
+      "group": "cu128-train",
+      "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "lockDigest": "99a2db0ea5569f5bf486bee22238a7a0d028f96c5f0c617c616473af0c5b146f",
+      "python": "3.13",
+      "platform": "linux-x86_64",
+      "cudaWheel": "12.8",
+      "packageCount": 370
+    }
+  },
+  "transfer": {
+    "gates": {
+      "prediction": true,
+      "environment": true,
+      "execution": true
+    },
+    "environment": {
+      "version": "cosmos-environment-v1",
+      "profile": "cosmos-cu130-train",
+      "group": "cu130-train",
+      "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "lockDigest": "f6a26b1189bc71073174e7ed735e6821cef662923576a373f85e297e1a5c69d6",
+      "python": "3.13",
+      "platform": "linux-x86_64",
+      "cudaWheel": "13.0",
+      "packageCount": 371
+    }
+  },
+  "selectionNotAppliedBlocksNewTraining": true,
+  "oldEnvironmentsPreserved": true,
+  "brokenEnvironmentGetsNewGeneration": true,
+  "originAndPythonTamperRejected": true,
+  "frozenReleaseMetadataRetained": true,
+  "explanations": "not-submitted",
+  "scope": "Full selected frozen-export package set and resolved graph; version validation covers direct framework constraints and captured Transformers base constraints, not all wheel metadata."
+}

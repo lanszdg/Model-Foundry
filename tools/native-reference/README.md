@@ -37,3 +37,10 @@ python tools/native-reference/reference-jepa-v17.py
 运行 `node verify-v19.cjs` 生成八个控制周期的 XML、完整初始状态与控制目标，再使用 `mujoco==4.0.1` 和 NumPy 运行 `python tools/native-reference/reference-mujoco-v19.py`。参考脚本使用原生官方 MuJoCo，独立步进后核验位置、速度与完整积分状态。HTML 本身不需要安装 Python；参考依赖不进入交付。
 
 大工程存档可运行 `node --max-old-space-size=8192 tools/native-reference/probe-archive-v191.cjs <export.foundry.gz>`：直接解码、构建 World，逐文件和逐运行参数核对 SHA-256，同时检查可变参数未共享。工具报告主机的实际耗时和内存，不把单次通过推定为所有模型与并行工程均可在相同内存运行。
+## v0.37：框架环境与原版实验筛选
+
+`capture-cosmos-environment-v37.py` 读取固定官方修订的 pyproject.toml、uv.lock，以及 uv 0.11.29 frozen export 的 cu128-train / cu130-train 文本，过滤到 CPython 3.13 / Linux x86_64，并保留轮子或 Git 来源。输入放在脚本注明的 `.test-artifacts` 路径；环境元数据进入 HTML，不在用户电脑安装 CUDA 软件包。
+
+`reference-pep440-v37.py` 使用 Python packaging 26.2 生成独立版本语义参考；`verify-v37-environment.cjs` 核对参考、实际新数值训练、独立迁移和冻结发布。上游 JavaScript 版本库与适配层分开保留，可用 `tools/native-vendor/build-pep440-v37.py --esbuild <固定0.28.2可执行文件>` 从校验的 npm 包重建。
+
+`reference-mlflow-null-v37.py` 需安装 mlflow==3.18.0，使用 SQLite / Flask 实际 HTTP 捕获原版界面的实验标签空值查询；`verify-v37-mlflow-null.cjs` 对照状态、命中集合与错误类别。此范围不代表全部 SQL 搜索语义。

@@ -8,11 +8,11 @@ function inspectArtifact(w,p,source){
  const text=w.state.files[artifact.path];need(typeof text==='string'&&C.hash(text)===artifact.digest,'导出资产摘要不匹配');const body=JSON.parse(text);
  need(body.project===p.id&&body.model===p.model&&body.stage==='export'&&body.package?.binding,'导出资产的工程、模型或发布约定无效');
  const rows=body.releaseSnapshot?.rows||run.rows;need(Array.isArray(rows)&&rows.length&&hash(rows)===body.datasetDigest,'导出时的数据快照缺失或已改变');
- const j={model:body.model,stage:'deploy',recipe:copy(body.recipe),rows:copy(rows),datasetDigest:body.datasetDigest,sourceDigest:body.sourceDigest,trainingSourceDigest:body.trainingSourceDigest||body.sourceDigest,trainingModules:copy(body.trainingModules||null),network:copy(body.network),transformer:copy(body.transformer),optimizer:copy(body.optimizer||{}),program:copy(body.program),budget:copy(body.resourcePlan),executionPlan:copy(body.executionPlan),executionContract:copy(body.releaseSnapshot?.executionContract||run.executionContract),environmentKey:body.environment?.key,environmentDigest:body.environment?.digest};
+ const j={model:body.model,stage:'deploy',recipe:copy(body.recipe),rows:copy(rows),datasetDigest:body.datasetDigest,sourceDigest:body.sourceDigest,trainingSourceDigest:body.trainingSourceDigest||body.sourceDigest,trainingModules:copy(body.trainingModules||null),network:copy(body.network),transformer:copy(body.transformer),optimizer:copy(body.optimizer||{}),program:copy(body.program),budget:copy(body.resourcePlan),executionPlan:copy(body.executionPlan),executionContract:copy(body.releaseSnapshot?.executionContract||run.executionContract),environmentKey:body.environment?.key,environmentDigest:body.environment?.digest,environmentProfile:copy(body.environment?.profile||null),environmentFingerprint:body.environment?.fingerprint||null};
  need(j.network||j.transformer,'导出资产没有可执行权重');need(j.budget?.specDigest===body.capacitySpecDigest&&j.budget.ranks?.length===j.recipe.gpus,'导出资源合同缺失或不一致');
  need(JSON.stringify(C.ModelLab.binding(j))===JSON.stringify(body.package.binding),'导出权重、处理器、数据或评估合同已改变');
  need(JSON.stringify(C.ModelProtocol.inferenceSpec(j))===JSON.stringify(body.package.inferenceContract),'导出输入协议与处理器不一致');
- if(j.environmentKey){const e=w.state.engineering.environments[j.environmentKey];need(e&&hash(e.packages)===j.environmentDigest,'导出依赖环境已改变；先恢复对应版本环境');}
+ C.CosmosEnvironment?.assertFrozen(w,j);if(j.environmentKey){const e=w.state.engineering.environments[j.environmentKey];need(e&&hash(e.packages)===j.environmentDigest,'导出依赖环境已改变；先恢复对应版本环境');}
  return{body,job:j};
 }
 function resolve(w,p,uri){

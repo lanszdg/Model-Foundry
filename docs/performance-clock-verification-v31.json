@@ -2,7 +2,7 @@
   "passed": true,
   "run": "run-1",
   "host": {
-    "operatorMs": 3967.8732999999993,
+    "operatorMs": 485.76980000000003,
     "preparationMs": 0,
     "roundtripMs": 0,
     "roundtripCalls": 0,
@@ -10,7 +10,7 @@
     "errors": 0,
     "kinds": {
       "project-sample": {
-        "operatorMs": 3967.8732999999993,
+        "operatorMs": 485.76980000000003,
         "calls": 2
       }
     }
@@ -46,8 +46,8 @@
   "workerTiming": {
     "schema": 1,
     "kind": "project-sample",
-    "preparationMs": 6714.316700000003,
-    "operatorMs": 1987.3695999999982
+    "preparationMs": 1150.0241000000005,
+    "operatorMs": 320.53970000000027
   },
   "checks": [
     "actual two-rank numerical update records host operator wall time",
