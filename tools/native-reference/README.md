@@ -48,3 +48,7 @@ python tools/native-reference/reference-jepa-v17.py
 ## v0.38：原生调度与优化器状态
 
 `reference-cosmos-schedule-v38.py` 从固定官方修订取得原始调度器与视觉 SFT TOML，直接执行未修改的调度类，并以 CPU Torch LambdaLR / AdamW 记录前四次学习率、主权重和两阶动量。`verify-v38-optimizer.cjs` 核对参考、逐卡状态、非有限值拒绝、实际训练、检查点恢复、理论迁移和注册来源。参考不代表 FusedAdam CUDA 位级输出对照。
+
+## v0.39：独立检查点上下文与 EMA 依据
+
+`verify-v39-checkpoint.cjs` 检查新检查点的独立环境/优化器来源、恢复前环境拒绝、旧形状上下文来源和项目名称。`reference-cosmos-ema-v39.py` 从固定上游提取并执行未修改的 EMA beta、DTensor 更新器和精度策略，用 CPU 张量记录不同 rate 的结果及导出默认值；这是下一轮实现参考，不代表原生 FSDP/EMA 已在 HTML 中接通。

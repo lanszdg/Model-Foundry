@@ -1,0 +1,249 @@
+{
+  "phase": "complete",
+  "preFix": {
+    "model": "glm-5.3",
+    "cosmosPanel": true,
+    "activeTab": null
+  },
+  "created": {
+    "id": "project-3",
+    "name": "GLM-5.3 (2)",
+    "model": "glm-5.3",
+    "tab": "pipeline",
+    "wrongPanel": false
+  },
+  "drafts": {
+    "surviveRerender": true,
+    "leaveDiskUnchanged": true,
+    "modelSpecificFileResetsOnOtherModel": true,
+    "surviveOtherProjectAndReload": true,
+    "conflictingSaveRejected": true,
+    "explicitMergeThenSave": true,
+    "originalFileRestored": true
+  },
+  "fileContext": {
+    "selected": "project-2",
+    "file": "/projects/project-1/cosmos-environment.json",
+    "topic": "模型框架与依赖兼容",
+    "facts": "当前工程 / 当前文件生效阶段Cosmos3-Nano / deployGPU / TP / PP / CP / DP8 / 4 / 1 / 1 / 2当前微批 / 累积1 / 1工程最近运行（不一定是当前查看项）run-14 · COMPLETED · 1 step"
+  },
+  "practice": {
+    "id": "practice-7",
+    "project": "project-1",
+    "model": "cosmos3-nano",
+    "topic": "framework-env",
+    "mode": "project",
+    "started": 119305.59999999174,
+    "datasetDigest": "c9e7181f",
+    "baseRecipe": {
+      "method": "full",
+      "executionProtocol": "model-execution-v1",
+      "tokenizer": "native",
+      "rank": 2,
+      "quantizationBits": 0,
+      "steps": 1,
+      "learningRate": 0.0001,
+      "dtype": "bf16",
+      "maxValidationLoss": 10,
+      "maxRolloutDistance": 0.5,
+      "stages": {
+        "sft": {
+          "learningRate": 0.0001,
+          "adamBeta1": 0.9,
+          "adamBeta2": 0.95,
+          "adamEps": 0.000001,
+          "weightDecay": 0,
+          "gradClip": 0.1,
+          "nativeForceFinite": true,
+          "gradientAccumulationSteps": 2,
+          "nativeSchedule": {
+            "type": "cosmos-lambda-cosine-v1",
+            "cycle_lengths": [
+              1000
+            ],
+            "f_max": [
+              1
+            ],
+            "f_min": [
+              0
+            ],
+            "f_start": [
+              0
+            ],
+            "verbosity_interval": 0,
+            "warm_up_steps": [
+              25
+            ]
+          },
+          "steps": 2
+        }
+      },
+      "gpus": 8,
+      "tp": 4,
+      "pp": 1,
+      "cp": 1,
+      "ep": 1,
+      "zeroStage": 3,
+      "microBatch": 1,
+      "gradientAccumulationSteps": 1,
+      "checkpointInterval": 10,
+      "seed": 42,
+      "shuffle": true,
+      "recompute": true,
+      "optimizerPolicy": "reset",
+      "offload": false,
+      "worldLoss": 0.1
+    },
+    "proposal": {
+      "method": "full",
+      "executionProtocol": "model-execution-v1",
+      "tokenizer": "native",
+      "rank": 2,
+      "quantizationBits": 0,
+      "steps": 1,
+      "learningRate": 0.0001,
+      "dtype": "bf16",
+      "maxValidationLoss": 10,
+      "maxRolloutDistance": 0.5,
+      "stages": {
+        "sft": {
+          "learningRate": 0.0001,
+          "adamBeta1": 0.9,
+          "adamBeta2": 0.95,
+          "adamEps": 0.000001,
+          "weightDecay": 0,
+          "gradClip": 0.1,
+          "nativeForceFinite": true,
+          "gradientAccumulationSteps": 2,
+          "nativeSchedule": {
+            "type": "cosmos-lambda-cosine-v1",
+            "cycle_lengths": [
+              1000
+            ],
+            "f_max": [
+              1
+            ],
+            "f_min": [
+              0
+            ],
+            "f_start": [
+              0
+            ],
+            "verbosity_interval": 0,
+            "warm_up_steps": [
+              25
+            ]
+          },
+          "steps": 2
+        }
+      },
+      "gpus": 8,
+      "tp": 4,
+      "pp": 1,
+      "cp": 1,
+      "ep": 1,
+      "zeroStage": 3,
+      "microBatch": 1,
+      "gradientAccumulationSteps": 1,
+      "checkpointInterval": 10,
+      "seed": 42,
+      "shuffle": true,
+      "recompute": true,
+      "optimizerPolicy": "reset",
+      "offload": false,
+      "worldLoss": 0.1
+    },
+    "predictions": [],
+    "evidence": [],
+    "gates": {},
+    "explanationReview": "not-submitted",
+    "frameworkEnvironment": {
+      "target": "cosmos-cu130-train",
+      "baselineSerial": 2,
+      "existingRuns": [
+        "run-14",
+        "run-13",
+        "run-12",
+        "run-11",
+        "run-10",
+        "run-9",
+        "run-8",
+        "run-7",
+        "run-6",
+        "run-5",
+        "run-4",
+        "run-3",
+        "run-2",
+        "run-1"
+      ],
+      "observations": []
+    },
+    "feedback": "先查官方版本约束、记录预测，再准备环境；已经存在的历史训练不能作为本次执行证据。"
+  },
+  "final": {
+    "projects": [
+      {
+        "id": "project-3",
+        "name": "GLM-5.3 (2)",
+        "model": "glm-5.3"
+      },
+      {
+        "id": "project-2",
+        "name": "GLM-5.3",
+        "model": "glm-5.3"
+      },
+      {
+        "id": "project-1",
+        "name": "Cosmos3-Nano",
+        "model": "cosmos3-nano"
+      }
+    ],
+    "runs": 14,
+    "retained": 14,
+    "service": "project-1/service-4",
+    "version": "2",
+    "request": "request-4",
+    "optimizerOrigin": "run-11",
+    "clock": false
+  },
+  "viewport": {
+    "width": 1600,
+    "height": 1100,
+    "overflow": false
+  },
+  "exceptions": {
+    "main": [],
+    "native": []
+  },
+  "passed": true,
+  "finalUI": {
+    "facts": "当前工程 / 当前文件生效阶段Cosmos3-Nano / sftGPU / TP / PP / CP / DP8 / 4 / 1 / 1 / 2当前微批 / 累积1 / 2工程最近运行（不一定是当前查看项）run-14 · COMPLETED · 1 step",
+    "utf8Boundary": {
+      "bytes": 5000001,
+      "characters": 1666667,
+      "rejected": true,
+      "draftAndDiskPreserved": true
+    },
+    "layouts": [
+      {
+        "width": 1280,
+        "height": 900,
+        "overflow": false
+      },
+      {
+        "width": 1600,
+        "height": 1100,
+        "overflow": false
+      }
+    ],
+    "screenshot": {
+      "width": 1600,
+      "height": 1100,
+      "toastHidden": true
+    },
+    "exceptions": {
+      "main": [],
+      "native": []
+    }
+  }
+}

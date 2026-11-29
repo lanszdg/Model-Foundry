@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checkpointMetadataIndependentOfLiveFields": true,
+  "environmentDriftRejectedBeforeStateMutation": true,
+  "metadataBindingMismatchRejected": true,
+  "legacyShape": {
+    "passed": true,
+    "source": "legacy-run-context",
+    "scope": "new checkpoint projected to the exact metadata-absent shape of versions 37/38; no claim of standalone metadata in the old file"
+  },
+  "resume": {
+    "run": "run-1",
+    "steps": 2,
+    "optimizerOrigin": "run-1"
+  },
+  "projectNames": [
+    "GLM-5.3",
+    "GLM-5.3 (2)"
+  ]
+}
