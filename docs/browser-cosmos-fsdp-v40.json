@@ -1,0 +1,297 @@
+{
+  "phase": "complete",
+  "before": {
+    "runs": 14,
+    "retained": 14,
+    "service": "project-1/service-4",
+    "version": "2",
+    "request": "request-4"
+  },
+  "firstPrediction": {
+    "weightsGiB": 29.457675836980343,
+    "momentsGiB": 0.0029304027557373047,
+    "extraMaster": "no",
+    "vae": "replicated"
+  },
+  "first": {
+    "run": {
+      "id": "run-15",
+      "status": "COMPLETED",
+      "stage": "sft",
+      "steps": 2,
+      "gpus": 2,
+      "storage": {
+        "version": "cosmos-fsdp-storage-v1",
+        "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+        "masterDtype": "fp32",
+        "reduceDtype": "fp32",
+        "tokenizerDtype": "bf16",
+        "ema": false
+      },
+      "modelDigest": "513d483",
+      "evidence": {
+        "version": "cosmos-fsdp-storage-v1",
+        "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+        "computeDtype": "bf16",
+        "persistentDtype": "fp32",
+        "reduceDtype": "fp32",
+        "masterAliasesParameter": true,
+        "tokenizerReplicated": true,
+        "ema": false,
+        "rows": [
+          {
+            "rank": 0,
+            "netFP32": 368712,
+            "tokenizerBF16": 101832,
+            "trainable": 1632,
+            "weightBytes": 1678512,
+            "gradientBytes": 6528,
+            "momentBytes": 13056,
+            "extraMasterBytes": 0
+          },
+          {
+            "rank": 1,
+            "netFP32": 368712,
+            "tokenizerBF16": 101832,
+            "trainable": 1632,
+            "weightBytes": 1678512,
+            "gradientBytes": 6528,
+            "momentBytes": 13056,
+            "extraMasterBytes": 0
+          }
+        ]
+      },
+      "host": {
+        "operatorMs": 47499.999999940395,
+        "preparationMs": 1612.5999999940395,
+        "roundtripMs": 178346.5000000298,
+        "roundtripCalls": 8,
+        "calls": 8,
+        "errors": 0,
+        "kinds": {
+          "project-sample": {
+            "operatorMs": 47499.999999940395,
+            "calls": 8
+          }
+        }
+      }
+    },
+    "attempt": {
+      "id": "practice-8",
+      "gates": {
+        "prediction": true,
+        "execution": true
+      },
+      "explanation": "not-submitted"
+    }
+  },
+  "correctedIssues": [
+    {
+      "issue": "Historical numerical getters loaded while filtering FSDP runs",
+      "fix": "Use frozen recipe metadata before accessing any numerical state",
+      "protectedHistoryTest": "cosmos-fsdp-ui-history-v40.json"
+    },
+    {
+      "issue": "TypeError: Cannot read properties of undefined (reading 'click')\n    at <anonymous>:1:115",
+      "fix": "Added fsdp-storage to the actual independent-transfer entry"
+    }
+  ],
+  "transferPrediction": {
+    "weights": 15.385130383074284,
+    "moments": 0.0014652013778686523
+  },
+  "transfer": {
+    "run": {
+      "id": "run-16",
+      "status": "COMPLETED",
+      "stage": "sft",
+      "steps": 2,
+      "gpus": 4,
+      "storage": {
+        "version": "cosmos-fsdp-storage-v1",
+        "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+        "masterDtype": "fp32",
+        "reduceDtype": "fp32",
+        "tokenizerDtype": "bf16",
+        "ema": false
+      },
+      "modelDigest": "361f1723",
+      "evidence": {
+        "version": "cosmos-fsdp-storage-v1",
+        "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+        "computeDtype": "bf16",
+        "persistentDtype": "fp32",
+        "reduceDtype": "fp32",
+        "masterAliasesParameter": true,
+        "tokenizerReplicated": true,
+        "ema": false,
+        "rows": [
+          {
+            "rank": 0,
+            "netFP32": 184428,
+            "tokenizerBF16": 101832,
+            "trainable": 816,
+            "weightBytes": 941376,
+            "gradientBytes": 3264,
+            "momentBytes": 6528,
+            "extraMasterBytes": 0
+          },
+          {
+            "rank": 1,
+            "netFP32": 184284,
+            "tokenizerBF16": 101832,
+            "trainable": 816,
+            "weightBytes": 940800,
+            "gradientBytes": 3264,
+            "momentBytes": 6528,
+            "extraMasterBytes": 0
+          },
+          {
+            "rank": 2,
+            "netFP32": 184428,
+            "tokenizerBF16": 101832,
+            "trainable": 816,
+            "weightBytes": 941376,
+            "gradientBytes": 3264,
+            "momentBytes": 6528,
+            "extraMasterBytes": 0
+          },
+          {
+            "rank": 3,
+            "netFP32": 184284,
+            "tokenizerBF16": 101832,
+            "trainable": 816,
+            "weightBytes": 940800,
+            "gradientBytes": 3264,
+            "momentBytes": 6528,
+            "extraMasterBytes": 0
+          }
+        ]
+      }
+    },
+    "attempt": {
+      "id": "practice-9",
+      "gates": {
+        "prediction": true,
+        "execution": true
+      },
+      "explanation": "not-submitted"
+    }
+  },
+  "evaluate": {
+    "id": "run-17",
+    "status": "COMPLETED",
+    "stage": "evaluate",
+    "steps": 1,
+    "gpus": 8,
+    "storage": "cosmos-fsdp-storage-v1",
+    "modelDigest": "361f1723"
+  },
+  "export": {
+    "id": "run-18",
+    "status": "COMPLETED",
+    "stage": "export",
+    "steps": 1,
+    "gpus": 8,
+    "storage": "cosmos-fsdp-storage-v1",
+    "modelDigest": "361f1723"
+  },
+  "request": {
+    "id": "request-5",
+    "status": "COMPLETED",
+    "type": "video-frame",
+    "version": "3"
+  },
+  "deploy": {
+    "id": "run-19",
+    "status": "COMPLETED",
+    "service": "project-1/service-5",
+    "version": "3"
+  },
+  "reopened": {
+    "runs": 19,
+    "retained": 19,
+    "latest": "run-19",
+    "profile": {
+      "version": "cosmos-fsdp-storage-v1",
+      "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "masterDtype": "fp32",
+      "reduceDtype": "fp32",
+      "tokenizerDtype": "bf16",
+      "ema": false
+    },
+    "service": "project-1/service-5",
+    "version": "3",
+    "oldService": true,
+    "clock": true
+  },
+  "layout": [
+    {
+      "width": 1280,
+      "height": 1100,
+      "bodyOverflow": false,
+      "storagePanel": true,
+      "theory": "计算精度、参数分片与冻结显存"
+    },
+    {
+      "width": 1600,
+      "height": 1100,
+      "bodyOverflow": false,
+      "storagePanel": true,
+      "theory": "计算精度、参数分片与冻结显存"
+    }
+  ],
+  "errors": {
+    "scope": "Full first-stage JS error listener coverage unavailable; completed jobs record no operator errors. See finalSmoke for explicitly captured interactions."
+  },
+  "passed": true,
+  "finalSmoke": {
+    "history": {
+      "protectedLegacyRuns": 6,
+      "numericalHistoryGetterReads": 0,
+      "renderMs": [
+        26.700000017881393,
+        11,
+        11,
+        12
+      ],
+      "theory": "计算精度、参数分片与冻结显存"
+    },
+    "request": {
+      "id": "request-6",
+      "status": "COMPLETED",
+      "type": "video-frame",
+      "version": "3"
+    },
+    "layout": [
+      {
+        "width": 1280,
+        "height": 1100,
+        "overflow": false,
+        "fieldBackground": "rgb(255, 255, 255)",
+        "tableCellPadding": "11px 10px"
+      },
+      {
+        "width": 1600,
+        "height": 1100,
+        "overflow": false,
+        "fieldBackground": "rgb(255, 255, 255)",
+        "tableCellPadding": "11px 10px"
+      }
+    ],
+    "errors": {
+      "observed": [],
+      "scope": "Error listeners installed after final document boot, before actual UI operations and an additional serving request; earlier load/JS errors were not fully instrumented"
+    },
+    "screenshot": {
+      "width": 1600,
+      "height": 1100,
+      "toastHidden": true
+    }
+  },
+  "preFixObservation": {
+    "firstHostOperatorMs": 5566.5999999940395,
+    "firstRoundtripMs": 71382.5,
+    "qaRecovery": "Stopped automated driver, paused the private QA render, saved and reloaded active run-15 at pendingBatch.next=4; no training run was deleted or marked completed by the driver"
+  }
+}

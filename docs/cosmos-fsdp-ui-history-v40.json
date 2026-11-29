@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "legacyCompletedRuns": 200,
+  "numericalHistoryGetterReads": 0,
+  "scope": "Actual optimization UI view executed with faulting lazy historical rank-state getters; final browser validation separately covers the live theory drawer"
+}

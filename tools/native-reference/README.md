@@ -52,3 +52,7 @@ python tools/native-reference/reference-jepa-v17.py
 ## v0.39：独立检查点上下文与 EMA 依据
 
 `verify-v39-checkpoint.cjs` 检查新检查点的独立环境/优化器来源、恢复前环境拒绝、旧形状上下文来源和项目名称。`reference-cosmos-ema-v39.py` 从固定上游提取并执行未修改的 EMA beta、DTensor 更新器和精度策略，用 CPU 张量记录不同 rate 的结果及导出默认值；这是下一轮实现参考，不代表原生 FSDP/EMA 已在 HTML 中接通。
+
+## v40 存储与计算视图
+
+运行 `python tools/native-reference/reference-fsdp-storage-v40.py`，需要 CPU PyTorch。输出 `docs/fsdp-storage-reference-v40.json`，以 CPU 参数、BF16 转换与 AdamW 展示主参数变化但计算视图不变；不等同于 CUDA FSDP/NCCL 测试。HTML 无需这些研发依赖。
