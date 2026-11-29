@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "issued": 35,
+  "first": "request-3",
+  "last": "request-37",
+  "retained": 30,
+  "afterRestore": {
+    "id": "request-38",
+    "status": "COMPLETED",
+    "service": "project-1/service-3",
+    "run": "run-12",
+    "version": "1"
+  },
+  "theoryReceipt": {
+    "schema": 1,
+    "project": "project-1",
+    "service": "project-1/service-2",
+    "run": "run-10",
+    "id": "request-1",
+    "index": 0,
+    "version": "2",
+    "outputDigest": "39a5c62e"
+  },
+  "scope": "actual numerical synchronous language inference on a trained/evaluated/exported registered model, >30 retention and World restoration"
+}
