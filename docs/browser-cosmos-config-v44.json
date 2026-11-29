@@ -1,0 +1,1031 @@
+{
+  "phase": "start",
+  "before": {
+    "runs": 38,
+    "service": "project-1/service-10",
+    "version": "7"
+  },
+  "wrongPredictionRejected": true,
+  "oldServiceRequest": {
+    "id": "request-21",
+    "status": "COMPLETED",
+    "version": "7",
+    "type": "video-frame"
+  },
+  "newSFT": {
+    "id": "run-39",
+    "status": "COMPLETED",
+    "nativeConfig": {
+      "version": "cosmos-config-projection-v1",
+      "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "file": "/projects/project-1/vision_sft_nano.toml",
+      "textDigest": "6496fa1f",
+      "extra": [
+        "optimizer.lr=2e-4",
+        "trainer.max_iter=2"
+      ],
+      "picked": [
+        {
+          "key": "optimizer.lr",
+          "field": "learningRate",
+          "value": 0.0002,
+          "origin": "cli"
+        },
+        {
+          "key": "optimizer.betas",
+          "field": "adamBetas",
+          "value": [
+            0.9,
+            0.95
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "optimizer.eps",
+          "field": "adamEps",
+          "value": 0.000001,
+          "origin": "toml"
+        },
+        {
+          "key": "optimizer.weight_decay",
+          "field": "weightDecay",
+          "value": 0,
+          "origin": "toml"
+        },
+        {
+          "key": "trainer.grad_accum_iter",
+          "field": "gradientAccumulationSteps",
+          "value": 2,
+          "origin": "toml"
+        },
+        {
+          "key": "trainer.max_iter",
+          "field": "steps",
+          "value": 2,
+          "origin": "cli"
+        },
+        {
+          "key": "trainer.callbacks.grad_clip.clip_norm",
+          "field": "gradClip",
+          "value": 0.1,
+          "origin": "toml"
+        },
+        {
+          "key": "trainer.callbacks.grad_clip.force_finite",
+          "field": "nativeForceFinite",
+          "value": true,
+          "origin": "toml"
+        },
+        {
+          "key": "model.config.precision",
+          "field": "dtype",
+          "value": "bfloat16",
+          "origin": "toml"
+        },
+        {
+          "key": "model.config.ema.enabled",
+          "field": "emaEnabled",
+          "value": true,
+          "origin": "toml"
+        },
+        {
+          "key": "model.config.ema.rate",
+          "field": "emaRate",
+          "value": 0.1,
+          "origin": "toml"
+        },
+        {
+          "key": "model.config.ema.iteration_shift",
+          "field": "emaShift",
+          "value": 0,
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.cycle_lengths",
+          "field": "schedule:cycle_lengths",
+          "value": [
+            1000
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.f_max",
+          "field": "schedule:f_max",
+          "value": [
+            1
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.f_min",
+          "field": "schedule:f_min",
+          "value": [
+            0
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.f_start",
+          "field": "schedule:f_start",
+          "value": [
+            0
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.verbosity_interval",
+          "field": "schedule:verbosity_interval",
+          "value": 0,
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.warm_up_steps",
+          "field": "schedule:warm_up_steps",
+          "value": [
+            50
+          ],
+          "origin": "toml"
+        }
+      ],
+      "fields": {
+        "learningRate": 0.0002,
+        "adamBeta1": 0.9,
+        "adamBeta2": 0.95,
+        "adamEps": 0.000001,
+        "weightDecay": 0,
+        "gradientAccumulationSteps": 2,
+        "steps": 2,
+        "gradClip": 0.1,
+        "nativeForceFinite": true,
+        "dtype": "bf16",
+        "nativeEMA": {
+          "protocol": "cosmos-power-ema-v1",
+          "rate": 0.1,
+          "iterationShift": 0
+        },
+        "nativeFSDP": {
+          "version": "cosmos-fsdp-units-v3",
+          "unitProtocol": "cosmos-native-fsdp-units-v1",
+          "torchRevision": "449b1768410104d3ed79d3bcfe4ba1d65c7f22c0",
+          "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+          "masterDtype": "fp32",
+          "reduceDtype": "fp32",
+          "tokenizerDtype": "bf16",
+          "ema": true
+        },
+        "nativeSchedule": {
+          "type": "cosmos-lambda-cosine-v1",
+          "cycle_lengths": [
+            1000
+          ],
+          "f_max": [
+            1
+          ],
+          "f_min": [
+            0
+          ],
+          "f_start": [
+            0
+          ],
+          "verbosity_interval": 0,
+          "warm_up_steps": [
+            50
+          ]
+        }
+      },
+      "notProjected": [
+        {
+          "path": "job.project",
+          "target": "job.project",
+          "value": "cosmos3"
+        },
+        {
+          "path": "job.group",
+          "target": "job.group",
+          "value": "sft"
+        },
+        {
+          "path": "job.name",
+          "target": "job.name",
+          "value": "vision_sft_nano"
+        },
+        {
+          "path": "job.wandb_mode",
+          "target": "job.wandb_mode",
+          "value": "disabled"
+        },
+        {
+          "path": "job.upload_reproducible_setup",
+          "target": "upload_reproducible_setup",
+          "value": false
+        },
+        {
+          "path": "model.max_num_tokens_after_packing",
+          "target": "model.config.max_num_tokens_after_packing",
+          "value": 45056
+        },
+        {
+          "path": "model.joint_attn_implementation",
+          "target": "model.config.joint_attn_implementation",
+          "value": "two_way"
+        },
+        {
+          "path": "model.parallelism.data_parallel_shard_degree",
+          "target": "model.config.parallelism.data_parallel_shard_degree",
+          "value": -1
+        },
+        {
+          "path": "model.parallelism.data_parallel_replicate_degree",
+          "target": "model.config.parallelism.data_parallel_replicate_degree",
+          "value": 1
+        },
+        {
+          "path": "model.compile.enabled",
+          "target": "model.config.compile.enabled",
+          "value": true
+        },
+        {
+          "path": "model.compile.compile_dynamic",
+          "target": "model.config.compile.compile_dynamic",
+          "value": true
+        },
+        {
+          "path": "model.activation_checkpointing.mode",
+          "target": "model.config.activation_checkpointing.mode",
+          "value": "full"
+        },
+        {
+          "path": "model.activation_checkpointing.save_ops_regex",
+          "target": "model.config.activation_checkpointing.save_ops_regex",
+          "value": [
+            "fmha"
+          ]
+        },
+        {
+          "path": "model.activation_checkpointing.preserve_rng_state",
+          "target": "model.config.activation_checkpointing.preserve_rng_state",
+          "value": true
+        },
+        {
+          "path": "model.activation_checkpointing.determinism_check",
+          "target": "model.config.activation_checkpointing.determinism_check",
+          "value": "default"
+        },
+        {
+          "path": "model.tokenizer.vae_path",
+          "target": "model.config.tokenizer.vae_path",
+          "value": "${oc.env:WAN_VAE_PATH}"
+        },
+        {
+          "path": "optimizer.fused",
+          "target": "optimizer.fused",
+          "value": true
+        },
+        {
+          "path": "optimizer.keys_to_select",
+          "target": "optimizer.keys_to_select",
+          "value": [
+            "moe_gen",
+            "time_embedder",
+            "vae2llm",
+            "llm2vae"
+          ]
+        },
+        {
+          "path": "trainer.distributed_parallelism",
+          "target": "trainer.distributed_parallelism",
+          "value": "fsdp"
+        },
+        {
+          "path": "trainer.logging_iter",
+          "target": "trainer.logging_iter",
+          "value": 1
+        },
+        {
+          "path": "trainer.callbacks.compile_tokenizer.compile_after_iterations",
+          "target": "trainer.callbacks.compile_tokenizer.compile_after_iterations",
+          "value": 3
+        },
+        {
+          "path": "trainer.callbacks.compile_tokenizer.enabled",
+          "target": "trainer.callbacks.compile_tokenizer.enabled",
+          "value": false
+        },
+        {
+          "path": "checkpoint.keys_to_skip_loading",
+          "target": "checkpoint.keys_to_skip_loading",
+          "value": [
+            "net_ema."
+          ]
+        },
+        {
+          "path": "checkpoint.load_path",
+          "target": "checkpoint.load_path",
+          "value": "${oc.env:BASE_CHECKPOINT_PATH}"
+        },
+        {
+          "path": "checkpoint.save_iter",
+          "target": "checkpoint.save_iter",
+          "value": 100
+        },
+        {
+          "path": "dataloader_train.max_sequence_length",
+          "target": "dataloader_train.max_sequence_length",
+          "value": 45056
+        },
+        {
+          "path": "dataloader_train.max_caption_tokens",
+          "target": "dataloader_train.dataloader.datasets.video.dataset.max_caption_tokens",
+          "value": 2048
+        }
+      ],
+      "appliedClock": 172765.59999999174
+    },
+    "rate": 0.0002,
+    "metrics": [
+      {
+        "step": 1,
+        "rate": 0
+      },
+      {
+        "step": 2,
+        "rate": 0.000004000000000000001
+      }
+    ],
+    "selected": null
+  },
+  "practice": {
+    "id": "config-2",
+    "mode": "project",
+    "run": "run-39",
+    "explanation": "not-submitted"
+  },
+  "transferSFT": {
+    "id": "run-40",
+    "status": "COMPLETED",
+    "nativeConfig": {
+      "version": "cosmos-config-projection-v1",
+      "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "file": "/projects/project-1/vision_sft_nano.toml",
+      "textDigest": "6496fa1f",
+      "extra": [
+        "optimizer.lr=2e-4",
+        "trainer.max_iter=2",
+        "scheduler.warm_up_steps=[25]"
+      ],
+      "picked": [
+        {
+          "key": "optimizer.lr",
+          "field": "learningRate",
+          "value": 0.0002,
+          "origin": "cli"
+        },
+        {
+          "key": "optimizer.betas",
+          "field": "adamBetas",
+          "value": [
+            0.9,
+            0.95
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "optimizer.eps",
+          "field": "adamEps",
+          "value": 0.000001,
+          "origin": "toml"
+        },
+        {
+          "key": "optimizer.weight_decay",
+          "field": "weightDecay",
+          "value": 0,
+          "origin": "toml"
+        },
+        {
+          "key": "trainer.grad_accum_iter",
+          "field": "gradientAccumulationSteps",
+          "value": 2,
+          "origin": "toml"
+        },
+        {
+          "key": "trainer.max_iter",
+          "field": "steps",
+          "value": 2,
+          "origin": "cli"
+        },
+        {
+          "key": "trainer.callbacks.grad_clip.clip_norm",
+          "field": "gradClip",
+          "value": 0.1,
+          "origin": "toml"
+        },
+        {
+          "key": "trainer.callbacks.grad_clip.force_finite",
+          "field": "nativeForceFinite",
+          "value": true,
+          "origin": "toml"
+        },
+        {
+          "key": "model.config.precision",
+          "field": "dtype",
+          "value": "bfloat16",
+          "origin": "toml"
+        },
+        {
+          "key": "model.config.ema.enabled",
+          "field": "emaEnabled",
+          "value": true,
+          "origin": "toml"
+        },
+        {
+          "key": "model.config.ema.rate",
+          "field": "emaRate",
+          "value": 0.1,
+          "origin": "toml"
+        },
+        {
+          "key": "model.config.ema.iteration_shift",
+          "field": "emaShift",
+          "value": 0,
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.cycle_lengths",
+          "field": "schedule:cycle_lengths",
+          "value": [
+            1000
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.f_max",
+          "field": "schedule:f_max",
+          "value": [
+            1
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.f_min",
+          "field": "schedule:f_min",
+          "value": [
+            0
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.f_start",
+          "field": "schedule:f_start",
+          "value": [
+            0
+          ],
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.verbosity_interval",
+          "field": "schedule:verbosity_interval",
+          "value": 0,
+          "origin": "toml"
+        },
+        {
+          "key": "scheduler.warm_up_steps",
+          "field": "schedule:warm_up_steps",
+          "value": [
+            25
+          ],
+          "origin": "cli"
+        }
+      ],
+      "fields": {
+        "learningRate": 0.0002,
+        "adamBeta1": 0.9,
+        "adamBeta2": 0.95,
+        "adamEps": 0.000001,
+        "weightDecay": 0,
+        "gradientAccumulationSteps": 2,
+        "steps": 2,
+        "gradClip": 0.1,
+        "nativeForceFinite": true,
+        "dtype": "bf16",
+        "nativeEMA": {
+          "protocol": "cosmos-power-ema-v1",
+          "rate": 0.1,
+          "iterationShift": 0
+        },
+        "nativeFSDP": {
+          "version": "cosmos-fsdp-units-v3",
+          "unitProtocol": "cosmos-native-fsdp-units-v1",
+          "torchRevision": "449b1768410104d3ed79d3bcfe4ba1d65c7f22c0",
+          "sourceRevision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+          "masterDtype": "fp32",
+          "reduceDtype": "fp32",
+          "tokenizerDtype": "bf16",
+          "ema": true
+        },
+        "nativeSchedule": {
+          "type": "cosmos-lambda-cosine-v1",
+          "cycle_lengths": [
+            1000
+          ],
+          "f_max": [
+            1
+          ],
+          "f_min": [
+            0
+          ],
+          "f_start": [
+            0
+          ],
+          "verbosity_interval": 0,
+          "warm_up_steps": [
+            25
+          ]
+        }
+      },
+      "notProjected": [
+        {
+          "path": "job.project",
+          "target": "job.project",
+          "value": "cosmos3"
+        },
+        {
+          "path": "job.group",
+          "target": "job.group",
+          "value": "sft"
+        },
+        {
+          "path": "job.name",
+          "target": "job.name",
+          "value": "vision_sft_nano"
+        },
+        {
+          "path": "job.wandb_mode",
+          "target": "job.wandb_mode",
+          "value": "disabled"
+        },
+        {
+          "path": "job.upload_reproducible_setup",
+          "target": "upload_reproducible_setup",
+          "value": false
+        },
+        {
+          "path": "model.max_num_tokens_after_packing",
+          "target": "model.config.max_num_tokens_after_packing",
+          "value": 45056
+        },
+        {
+          "path": "model.joint_attn_implementation",
+          "target": "model.config.joint_attn_implementation",
+          "value": "two_way"
+        },
+        {
+          "path": "model.parallelism.data_parallel_shard_degree",
+          "target": "model.config.parallelism.data_parallel_shard_degree",
+          "value": -1
+        },
+        {
+          "path": "model.parallelism.data_parallel_replicate_degree",
+          "target": "model.config.parallelism.data_parallel_replicate_degree",
+          "value": 1
+        },
+        {
+          "path": "model.compile.enabled",
+          "target": "model.config.compile.enabled",
+          "value": true
+        },
+        {
+          "path": "model.compile.compile_dynamic",
+          "target": "model.config.compile.compile_dynamic",
+          "value": true
+        },
+        {
+          "path": "model.activation_checkpointing.mode",
+          "target": "model.config.activation_checkpointing.mode",
+          "value": "full"
+        },
+        {
+          "path": "model.activation_checkpointing.save_ops_regex",
+          "target": "model.config.activation_checkpointing.save_ops_regex",
+          "value": [
+            "fmha"
+          ]
+        },
+        {
+          "path": "model.activation_checkpointing.preserve_rng_state",
+          "target": "model.config.activation_checkpointing.preserve_rng_state",
+          "value": true
+        },
+        {
+          "path": "model.activation_checkpointing.determinism_check",
+          "target": "model.config.activation_checkpointing.determinism_check",
+          "value": "default"
+        },
+        {
+          "path": "model.tokenizer.vae_path",
+          "target": "model.config.tokenizer.vae_path",
+          "value": "${oc.env:WAN_VAE_PATH}"
+        },
+        {
+          "path": "optimizer.fused",
+          "target": "optimizer.fused",
+          "value": true
+        },
+        {
+          "path": "optimizer.keys_to_select",
+          "target": "optimizer.keys_to_select",
+          "value": [
+            "moe_gen",
+            "time_embedder",
+            "vae2llm",
+            "llm2vae"
+          ]
+        },
+        {
+          "path": "trainer.distributed_parallelism",
+          "target": "trainer.distributed_parallelism",
+          "value": "fsdp"
+        },
+        {
+          "path": "trainer.logging_iter",
+          "target": "trainer.logging_iter",
+          "value": 1
+        },
+        {
+          "path": "trainer.callbacks.compile_tokenizer.compile_after_iterations",
+          "target": "trainer.callbacks.compile_tokenizer.compile_after_iterations",
+          "value": 3
+        },
+        {
+          "path": "trainer.callbacks.compile_tokenizer.enabled",
+          "target": "trainer.callbacks.compile_tokenizer.enabled",
+          "value": false
+        },
+        {
+          "path": "checkpoint.keys_to_skip_loading",
+          "target": "checkpoint.keys_to_skip_loading",
+          "value": [
+            "net_ema."
+          ]
+        },
+        {
+          "path": "checkpoint.load_path",
+          "target": "checkpoint.load_path",
+          "value": "${oc.env:BASE_CHECKPOINT_PATH}"
+        },
+        {
+          "path": "checkpoint.save_iter",
+          "target": "checkpoint.save_iter",
+          "value": 100
+        },
+        {
+          "path": "dataloader_train.max_sequence_length",
+          "target": "dataloader_train.max_sequence_length",
+          "value": 45056
+        },
+        {
+          "path": "dataloader_train.max_caption_tokens",
+          "target": "dataloader_train.dataloader.datasets.video.dataset.max_caption_tokens",
+          "value": 2048
+        }
+      ],
+      "appliedClock": 176965.59999999174
+    },
+    "rate": 0.0002,
+    "metrics": [
+      {
+        "step": 1,
+        "rate": 0
+      },
+      {
+        "step": 2,
+        "rate": 0.000008000000000000001
+      }
+    ],
+    "selected": null
+  },
+  "transfer": {
+    "id": "config-3",
+    "mode": "transfer",
+    "run": "run-40",
+    "explanation": "not-submitted"
+  },
+  "evaluation": {
+    "id": "run-41",
+    "status": "COMPLETED",
+    "rate": 0.0001,
+    "metrics": [],
+    "selected": {
+      "protocol": "cosmos-power-ema-v1",
+      "selectedWeights": "ema",
+      "step": 2,
+      "config": {
+        "protocol": "cosmos-power-ema-v1",
+        "rate": 0.1,
+        "iterationShift": 0
+      }
+    }
+  },
+  "export": {
+    "id": "run-42",
+    "status": "COMPLETED",
+    "rate": 0.0001,
+    "metrics": [],
+    "selected": {
+      "protocol": "cosmos-power-ema-v1",
+      "selectedWeights": "ema",
+      "step": 2,
+      "config": {
+        "protocol": "cosmos-power-ema-v1",
+        "rate": 0.1,
+        "iterationShift": 0
+      }
+    }
+  },
+  "initialFailure": {
+    "message": "QA timeout Runtime.evaluate",
+    "crash": {
+      "file": "4f5daca8-8ad9-4076-9696-9d746fa91293.dmp",
+      "localTime": "2026-11-30T07:05:38.313148",
+      "exception": "0xe0000008",
+      "meaning": "Chromium out-of-memory; exact allocation site unavailable",
+      "boundary": "export completed, version inspection before publication"
+    }
+  },
+  "retry": {
+    "recovery": {
+      "oldTarget": "DC07246EE9D16C12D06F8042A7B4701A",
+      "newTarget": "6F2B40C76FF67FEB7CC434B6989D4970",
+      "state": {
+        "projects": [
+          {
+            "id": "project-3",
+            "runs": 0,
+            "completed": {}
+          },
+          {
+            "id": "project-2",
+            "runs": 0,
+            "completed": {}
+          },
+          {
+            "id": "project-1",
+            "runs": 42,
+            "job": "run-42",
+            "status": "COMPLETED",
+            "completed": {
+              "data": "c9e7181f",
+              "sft": "run-40",
+              "evaluate": "run-41",
+              "export": "run-42"
+            }
+          }
+        ],
+        "heap": {
+          "cacheBytes": 0,
+          "cacheLimit": 67108864,
+          "coalescedBlocks": 13514,
+          "reusedCompressedCharacters": 946490152,
+          "weakChunkPool": true
+        }
+      },
+      "heap": {
+        "usedSize": 1704865724,
+        "totalSize": 1929289728,
+        "embedderHeapUsedSize": 4928104,
+        "backingStorageSize": 669523797
+      }
+    },
+    "beforeHeap": {
+      "usedSize": 1546522972,
+      "totalSize": 1995780096,
+      "embedderHeapUsedSize": 2883680,
+      "backingStorageSize": 418555106
+    },
+    "afterInspectionHeap": {
+      "usedSize": 1699455824,
+      "totalSize": 1805074432,
+      "embedderHeapUsedSize": 1941858944,
+      "backingStorageSize": 474664633
+    },
+    "harnessIssue": {
+      "message": "TypeError: Cannot read properties of undefined (reading 'at')\n    at <anonymous>:1:79",
+      "reason": "QA helper read .at on an absent new-service request history before sending its first request"
+    },
+    "afterHeap": {
+      "usedSize": 3318235492,
+      "totalSize": 3452555264,
+      "embedderHeapUsedSize": 1292569752,
+      "backingStorageSize": 522028700
+    }
+  },
+  "release": {
+    "status": "COMPLETED",
+    "run": "run-43",
+    "version": "8",
+    "sourceConfig": "6496fa1f"
+  },
+  "newServiceRequest": {
+    "id": "request-22",
+    "status": "COMPLETED",
+    "version": "8",
+    "type": "video-frame"
+  },
+  "reopenedRequest": {
+    "id": "request-23",
+    "status": "COMPLETED",
+    "version": "8",
+    "type": "video-frame"
+  },
+  "after": {
+    "runs": 43,
+    "reportRefs": 19,
+    "serviceRefs": 11,
+    "attempts": [
+      {
+        "id": "config-1",
+        "prediction": false,
+        "execution": false,
+        "explanation": "not-submitted"
+      },
+      {
+        "id": "config-2",
+        "prediction": true,
+        "execution": true,
+        "explanation": "not-submitted"
+      },
+      {
+        "id": "config-3",
+        "prediction": true,
+        "execution": true,
+        "explanation": "not-submitted"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "width": 1280,
+      "pageOverflow": false,
+      "table": 1121,
+      "viewport": 1121
+    },
+    {
+      "width": 1600,
+      "pageOverflow": false,
+      "table": 1441,
+      "viewport": 1441
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "crash": {
+    "time": "2026-11-30T07:19:36.212193",
+    "file": "a204c7b1-e93b-429c-80fc-ad30e49303ee.dmp",
+    "exception": "0xe0000008",
+    "boundary": "after reopened request-23 and screenshots, while final explicit save was being checked"
+  },
+  "failures": [
+    {
+      "record": "browser-cosmos-config-initial-v44.json",
+      "boundary": "version inspection",
+      "exception": "0xe0000008"
+    },
+    {
+      "record": "browser-cosmos-config-save-failure-v44.json",
+      "boundary": "final save after reopened request",
+      "exception": "0xe0000008"
+    }
+  ],
+  "finalMigration": {
+    "migration": {
+      "elapsedMs": 17959.79999998212,
+      "runs": 43,
+      "reportRefs": 19,
+      "serviceRefs": 11,
+      "migration": {
+        "schema": 1,
+        "tracking": {
+          "moved": 18,
+          "sourceCharacters": 346884296,
+          "storeCharacters": 545176
+        }
+      },
+      "storeCharacters": 545176
+    },
+    "write": {
+      "format": "model-foundry-storage-v3",
+      "files": 145,
+      "writtenAssets": 16,
+      "elapsedMs": 3293
+    },
+    "heap": {
+      "usedSize": 805222288,
+      "totalSize": 1047035904,
+      "embedderHeapUsedSize": 1751776,
+      "backingStorageSize": 135977649
+    }
+  },
+  "finalColdHeap": {
+    "usedSize": 773779724,
+    "totalSize": 879316992,
+    "embedderHeapUsedSize": 4585704,
+    "backingStorageSize": 143778236
+  },
+  "baseChain": [
+    {
+      "origin": "experiment",
+      "value": 0.0005,
+      "status": "overridden"
+    },
+    {
+      "origin": "toml",
+      "value": 0.0001,
+      "status": "overridden"
+    },
+    {
+      "origin": "cli",
+      "value": 0.0002,
+      "status": "effective"
+    }
+  ],
+  "editorOpenedNativeToml": true,
+  "historyGuard": {
+    "fields": 156,
+    "reads": 0,
+    "renderMs": [
+      12.700000017881393,
+      10.099999994039536,
+      10.299999982118607
+    ]
+  },
+  "finalRequest": {
+    "id": "request-24",
+    "status": "COMPLETED",
+    "version": "8",
+    "type": "video-frame"
+  },
+  "finalSave1": {
+    "format": "model-foundry-storage-v3",
+    "files": 145,
+    "writtenAssets": 0,
+    "elapsedMs": 2613.4000000059605
+  },
+  "finalReportDetail": {
+    "source": {
+      "schema": 1,
+      "project": "project-1",
+      "path": "/projects/project-1/checkpoints/report-run%3Arun-43.json",
+      "digest": "ae3fee21",
+      "summaryDigest": "b1f0d94d"
+    },
+    "exact": true,
+    "validationLoss": 2.9060401036139627,
+    "summaryLoss": 2.9060401036139627,
+    "before": {
+      "entries": 0,
+      "bytes": 0,
+      "limit": 50331648
+    },
+    "after": {
+      "entries": 1,
+      "bytes": 7543094,
+      "limit": 50331648
+    }
+  },
+  "finalHeap": {
+    "usedSize": 1915363904,
+    "totalSize": 2328834048,
+    "embedderHeapUsedSize": 493238824,
+    "backingStorageSize": 116835033
+  },
+  "finalSave2": {
+    "format": "model-foundry-storage-v3",
+    "files": 145,
+    "writtenAssets": 0,
+    "elapsedMs": 2479.0999999940395
+  },
+  "deliveredBuild": {
+    "runs": 43,
+    "request": "request-24",
+    "version": "8",
+    "reportFiles": 19,
+    "reportCache": {
+      "entries": 0,
+      "bytes": 0,
+      "limit": 50331648
+    },
+    "digestMatches": true,
+    "storeCharacters": 545176,
+    "heap": {
+      "usedSize": 1116026848,
+      "totalSize": 1470849024,
+      "embedderHeapUsedSize": 2394056,
+      "backingStorageSize": 418923688
+    },
+    "save": {
+      "format": "model-foundry-storage-v3",
+      "files": 145,
+      "writtenAssets": 0,
+      "elapsedMs": 2567.4000000059605
+    }
+  }
+}

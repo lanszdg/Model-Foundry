@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "canonicalTextIdentity": true,
+  "streamedChecksumMatchesCanonicalJSON": true,
+  "sourceRecordUnchanged": true,
+  "freshOwnedObjectPerRead": true,
+  "nestedReservedKeyPreserved": true,
+  "expectedDigestChecked": true,
+  "corruptionRejected": true,
+  "legacyTextSupported": true,
+  "allocationPath": "Compressed numeric blocks → fresh JSON object → checksum; token-stream checksum avoids full JSON text, JSON.parse and repeated deep-copy in release inspection",
+  "bytes": 5189778
+}

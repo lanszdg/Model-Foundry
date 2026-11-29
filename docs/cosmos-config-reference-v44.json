@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+  "pydantic": "2.10.6",
+  "baseProjection": {
+    "optimizer.lr": 0.0005,
+    "optimizer.betas": [
+      0.9,
+      0.95
+    ],
+    "optimizer.eps": 1e-06,
+    "optimizer.weight_decay": 0,
+    "trainer.grad_accum_iter": 2,
+    "trainer.max_iter": 500,
+    "trainer.callbacks.grad_clip.clip_norm": 0.1,
+    "trainer.callbacks.grad_clip.force_finite": true,
+    "model.config.precision": "bfloat16",
+    "model.config.ema.enabled": true,
+    "model.config.ema.rate": 0.1,
+    "model.config.ema.iteration_shift": 0,
+    "scheduler.cycle_lengths": [
+      1000
+    ],
+    "scheduler.f_max": [
+      1.0
+    ],
+    "scheduler.f_min": [
+      0.0
+    ],
+    "scheduler.f_start": [
+      0.0
+    ],
+    "scheduler.verbosity_interval": 0,
+    "scheduler.warm_up_steps": [
+      50
+    ]
+  },
+  "baseProjectionMethod": "Selected literal values from pinned experiment and Nano config AST; not full Hydra composition",
+  "sources": {
+    "cosmos_framework/configs/toml_config/sft_config.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/toml_config/sft_config.py",
+      "sha256": "b20b996b98d690de62211f6a22d558d2d4c1a70d4a018273200ef7c536dd9e04"
+    },
+    "cosmos_framework/configs/toml_config/toml_config_helper.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/toml_config/toml_config_helper.py",
+      "sha256": "88f263b5684ef73271729dc7629dbcd326c6d1e8a2005cac3014d445110d81fa"
+    },
+    "examples/toml/sft_config/vision_sft_nano.toml": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/examples/toml/sft_config/vision_sft_nano.toml",
+      "sha256": "9ceb01ca940fd475a7d911452bebee7fa47853795e1f80d591696e013188ef18"
+    },
+    "cosmos_framework/configs/base/experiment/sft/vision_sft_nano.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/base/experiment/sft/vision_sft_nano.py",
+      "sha256": "bfa16218290decde92c769f35ab8e89474f3323d23aac5b175048824722ed36b"
+    },
+    "cosmos_framework/configs/base/experiment/sft/models/nano_model_config.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/base/experiment/sft/models/nano_model_config.py",
+      "sha256": "99689af3a46eacbd062edfa97dbf09416cc0e2180c42357653dd492123ef6ac9"
+    }
+  },
+  "officialOverrides": [
+    "--",
+    "experiment=vision_sft_nano",
+    "job.project=cosmos3",
+    "job.group=sft",
+    "job.name=vision_sft_nano",
+    "job.wandb_mode=disabled",
+    "upload_reproducible_setup=false",
+    "model.config.max_num_tokens_after_packing=45056",
+    "model.config.joint_attn_implementation=two_way",
+    "model.config.precision=bfloat16",
+    "model.config.ema.enabled=true",
+    "model.config.ema.rate=0.1",
+    "model.config.ema.iteration_shift=0",
+    "model.config.parallelism.data_parallel_shard_degree=-1",
+    "model.config.parallelism.data_parallel_replicate_degree=1",
+    "model.config.compile.enabled=true",
+    "model.config.compile.compile_dynamic=true",
+    "model.config.activation_checkpointing.mode=full",
+    "model.config.activation_checkpointing.save_ops_regex=['fmha']",
+    "model.config.activation_checkpointing.preserve_rng_state=true",
+    "model.config.activation_checkpointing.determinism_check=default",
+    "model.config.tokenizer.vae_path=${oc.env:WAN_VAE_PATH}",
+    "optimizer.betas=[0.9,0.95]",
+    "optimizer.eps=1e-06",
+    "optimizer.fused=true",
+    "optimizer.keys_to_select=['moe_gen','time_embedder','vae2llm','llm2vae']",
+    "optimizer.lr=0.0001",
+    "optimizer.weight_decay=0",
+    "scheduler.cycle_lengths=[1000]",
+    "scheduler.f_max=[1.0]",
+    "scheduler.f_min=[0.0]",
+    "scheduler.f_start=[0.0]",
+    "scheduler.verbosity_interval=0",
+    "scheduler.warm_up_steps=[50]",
+    "trainer.distributed_parallelism=fsdp",
+    "trainer.grad_accum_iter=2",
+    "trainer.logging_iter=1",
+    "trainer.max_iter=500",
+    "trainer.callbacks.compile_tokenizer.compile_after_iterations=3",
+    "trainer.callbacks.compile_tokenizer.enabled=false",
+    "trainer.callbacks.grad_clip.clip_norm=0.1",
+    "trainer.callbacks.grad_clip.force_finite=true",
+    "checkpoint.keys_to_skip_loading=['net_ema.']",
+    "checkpoint.load_path=${oc.env:BASE_CHECKPOINT_PATH}",
+    "checkpoint.save_iter=100",
+    "dataloader_train.max_sequence_length=45056",
+    "dataloader_train.dataloader.datasets.video.dataset.max_caption_tokens=2048"
+  ],
+  "loaderBoundary": {
+    "baseConfig": "cosmos_framework/configs/base/config.py",
+    "overrides": [
+      "--",
+      "experiment=vision_sft_nano",
+      "job.project=cosmos3",
+      "job.group=sft",
+      "job.name=vision_sft_nano",
+      "job.wandb_mode=disabled",
+      "upload_reproducible_setup=false",
+      "model.config.max_num_tokens_after_packing=45056",
+      "model.config.joint_attn_implementation=two_way",
+      "model.config.precision=bfloat16",
+      "model.config.ema.enabled=true",
+      "model.config.ema.rate=0.1",
+      "model.config.ema.iteration_shift=0",
+      "model.config.parallelism.data_parallel_shard_degree=-1",
+      "model.config.parallelism.data_parallel_replicate_degree=1",
+      "model.config.compile.enabled=true",
+      "model.config.compile.compile_dynamic=true",
+      "model.config.activation_checkpointing.mode=full",
+      "model.config.activation_checkpointing.save_ops_regex=['fmha']",
+      "model.config.activation_checkpointing.preserve_rng_state=true",
+      "model.config.activation_checkpointing.determinism_check=default",
+      "model.config.tokenizer.vae_path=${oc.env:WAN_VAE_PATH}",
+      "optimizer.betas=[0.9,0.95]",
+      "optimizer.eps=1e-06",
+      "optimizer.fused=true",
+      "optimizer.keys_to_select=['moe_gen','time_embedder','vae2llm','llm2vae']",
+      "optimizer.lr=0.0001",
+      "optimizer.weight_decay=0",
+      "scheduler.cycle_lengths=[1000]",
+      "scheduler.f_max=[1.0]",
+      "scheduler.f_min=[0.0]",
+      "scheduler.f_start=[0.0]",
+      "scheduler.verbosity_interval=0",
+      "scheduler.warm_up_steps=[50]",
+      "trainer.distributed_parallelism=fsdp",
+      "trainer.grad_accum_iter=2",
+      "trainer.logging_iter=1",
+      "trainer.max_iter=500",
+      "trainer.callbacks.compile_tokenizer.compile_after_iterations=3",
+      "trainer.callbacks.compile_tokenizer.enabled=false",
+      "trainer.callbacks.grad_clip.clip_norm=0.1",
+      "trainer.callbacks.grad_clip.force_finite=true",
+      "checkpoint.keys_to_skip_loading=['net_ema.']",
+      "checkpoint.load_path=${oc.env:BASE_CHECKPOINT_PATH}",
+      "checkpoint.save_iter=100",
+      "dataloader_train.max_sequence_length=45056",
+      "dataloader_train.dataloader.datasets.video.dataset.max_caption_tokens=2048",
+      "optimizer.lr=2e-4",
+      "trainer.max_iter=2"
+    ]
+  },
+  "omittedSeedStaysOmitted": true,
+  "schemaDefaultUploadInjected": true,
+  "cliAppendedAfterToml": true,
+  "pydanticStringCoercionAccepted": true,
+  "browserStrictSubsetRejectsCoercion": true,
+  "scope": "Unmodified schema, helper and load_experiment_from_toml; final heavy Hydra load_config replaced only to capture ordered boundary arguments. No full Hydra composition, environment asset loading, CUDA process or training claimed."
+}

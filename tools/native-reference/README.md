@@ -1,5 +1,13 @@
 # 原生骨干独立参考
 
+## v44 配置加载顺序与数值投影
+
+`node verify-v44-json.cjs` 检查直接物化、流式摘要与源对象所有权；`node verify-v44-reports.cjs` 检查完整报告、轻量摘要、原始 tracking 字节、缺失／篡改拦截和恢复。它们不将保留运行或通过操作检查等同于使用者已经掌握。
+
+运行 `python tools/native-reference/reference-cosmos-config-v44.py`，需要 Pydantic 2（本轮参考为 2.10.6）及含 tomllib 的 Python。工具下载固定 Cosmos schema、helper 和官方 TOML，不下载模型权重。它执行未修改的加载器并捕获最终 composer 入参；不会把这个边界检查算成完整 Hydra compose。传 `--write-assets` 可重新导出 schema 与路由。
+
+重建 HTML 内的解析器／校验器：将 `@ltd/j-toml@1.38.0`、`ajv@8.20.0`、`esbuild` 安装到 `.test-artifacts/v44-node`，再运行 `node tools/native-reference/build-config-v44.cjs`、`node build.mjs`。可用 `MF_CONFIG_VENDOR_ROOT` 指向另一隔离 node_modules。`node verify-v44-config.cjs` 验证新 SFT、覆盖值、旧记录与迁移；先按下方既有参考说明准备基础测试存档。
+
 这些工具从仓库根目录运行，需完整仓库。交付 HTML 本身不需要 Python、PyTorch 或网络。
 
 1. 先运行 `npm test`，生成基础设施与工程测试存档。
