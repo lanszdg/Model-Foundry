@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "version": "0.31.0",
+  "passed": [
+    "verify-v31-performance.cjs",
+    "verify-v31-practice.cjs",
+    "verify-v31-links.cjs",
+    "verify-v31-script-order.cjs",
+    "verify-v31-container.cjs",
+    "verify-v31-metrics.cjs",
+    "verify-archive-v17.cjs",
+    "verify-v29-file-store.cjs",
+    "verify-v30-retained-state.cjs",
+    "verify-v30-bootstrap.cjs",
+    "verify-v17-async.cjs",
+    "verify-v30-request-lifecycle.cjs"
+  ],
+  "browserEvidence": [
+    "browser-resource-practice-v31.json",
+    "browser-container-save-v31.json",
+    "browser-hardware-guard-v31.json",
+    "browser-mlflow-offline-v31.json"
+  ],
+  "build": "all inline scripts and numerical Workers parsed; root/dist HTML byte-identical",
+  "limits": [
+    "target cluster link events are analytical, distinct from measured host operator milliseconds",
+    "new UI and archive contracts verified; no inference of full product coverage from checks",
+    "repeated compression of unchanged history still incurs large save latency"
+  ]
+}

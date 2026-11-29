@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "run": "run-1",
+  "host": {
+    "operatorMs": 3967.8732999999993,
+    "preparationMs": 0,
+    "roundtripMs": 0,
+    "roundtripCalls": 0,
+    "calls": 2,
+    "errors": 0,
+    "kinds": {
+      "project-sample": {
+        "operatorMs": 3967.8732999999993,
+        "calls": 2
+      }
+    }
+  },
+  "transport": [
+    {
+      "phase": "prefetch",
+      "seconds": 19.82340194144,
+      "events": 2
+    },
+    {
+      "phase": "micro",
+      "seconds": 6.607800561813334,
+      "events": 2
+    },
+    {
+      "phase": "commit",
+      "seconds": 0,
+      "events": 0
+    }
+  ],
+  "reference": {
+    "bytes": 17841048247296,
+    "latency": 0.000015,
+    "bandwidthGBps": 450,
+    "manualSeconds": 19.82340194144
+  },
+  "replay": {
+    "same": 19.823401941440004,
+    "halfNVLink": 39.64678888288,
+    "halfIB": 19.823401941440004
+  },
+  "workerTiming": {
+    "schema": 1,
+    "kind": "project-sample",
+    "preparationMs": 6714.316700000003,
+    "operatorMs": 1987.3695999999982
+  },
+  "checks": [
+    "actual two-rank numerical update records host operator wall time",
+    "transport totals come from actual target-link events",
+    "recorded geometry matches independent bytes/bandwidth plus latency arithmetic",
+    "same-profile replay reproduces elapsed transport",
+    "halving the used NVLink changes transfer time, halving unused IB does not",
+    "replay does not mutate frozen run evidence",
+    "timings persist in completed artifact",
+    "actual inline Worker reports preparation and numerical operator time separately"
+  ],
+  "limits": [
+    "fixture hardware capacity is enlarged for the numerical test; this is not an H100 benchmark",
+    "browser operator time is not target GPU compute time",
+    "transport events do not by themselves provide complete step throughput or MFU"
+  ]
+}

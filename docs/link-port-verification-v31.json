@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "bytesPerRank": 1000000000,
+  "latencySeconds": 0.000005,
+  "v2Seconds": 0.002227222222222222,
+  "legacyV1Seconds": 0.004449444444444444,
+  "disjointPortsSeconds": 0.002227222222222222,
+  "sharedSwitchSeconds": 0.008893888888888889,
+  "nicSeconds": 0.020005000000000002,
+  "sharedNicSeconds": 0.040005,
+  "pcieSeconds": 0.01563,
+  "checks": [
+    "per-GPU one-way NVLink ports checked against bytes/rate arithmetic",
+    "old v1 checkpoint transport keeps its former timing",
+    "disjoint ports retain capacity on a fully provisioned switch",
+    "optional shared-switch capacity produces real contention",
+    "cross-job contention is retained and blocks incomplete what-if replay",
+    "node IB uses shared NIC capacity and correct bit-to-byte conversion",
+    "host PCIe remains a shared capacity",
+    "watchdog failure records partial traffic and final lifecycle event"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "hostEvents": 300,
+  "retainedEventWindow": 256,
+  "metrics": 300,
+  "last": {
+    "key": "host_operator_ms",
+    "value": 300,
+    "step": 300,
+    "timestamp": 1300000
+  },
+  "checks": [
+    "window truncation keeps monotonically increasing event sequences",
+    "periodic synchronization preserves 300 distinct observations",
+    "repeat synchronization is idempotent"
+  ]
+}

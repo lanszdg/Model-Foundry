@@ -1,0 +1,30 @@
+{
+  "crash": {
+    "time": "2026-11-29T14:08:22.834Z",
+    "code": "0xe0000008",
+    "thread": "DedicatedWorker thread",
+    "exceptionThread": 29748,
+    "compression": "gzip",
+    "originalCrashFile": "08aab5b4-1925-4a8c-97de-e9c2b273ea77.dmp"
+  },
+  "savedCheckpoint": {
+    "fileRecordBytes": 466607235,
+    "files": 37,
+    "largest": [
+      {
+        "path": "/projects/project-1/checkpoints/run-12/u1-a1-s0.json",
+        "size": 18320469
+      },
+      {
+        "path": "/projects/project-1/checkpoints/run-12/completed-state.json",
+        "size": 18315566
+      },
+      {
+        "path": "/projects/project-1/checkpoints/run-1/u2-a2-s0.json",
+        "size": 15816343
+      }
+    ],
+    "runs": 12
+  },
+  "scope": "isolated QA Chrome; the latest deployment was not durable before the crash; no user browser profile was modified"
+}
