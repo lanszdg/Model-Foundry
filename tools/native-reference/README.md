@@ -35,3 +35,5 @@ python tools/native-reference/reference-jepa-v17.py
 ## v0.19 原生动力学
 
 运行 `node verify-v19.cjs` 生成八个控制周期的 XML、完整初始状态与控制目标，再使用 `mujoco==4.0.1` 和 NumPy 运行 `python tools/native-reference/reference-mujoco-v19.py`。参考脚本使用原生官方 MuJoCo，独立步进后核验位置、速度与完整积分状态。HTML 本身不需要安装 Python；参考依赖不进入交付。
+
+大工程存档可运行 `node --max-old-space-size=8192 tools/native-reference/probe-archive-v191.cjs <export.foundry.gz>`：直接解码、构建 World，逐文件和逐运行参数核对 SHA-256，同时检查可变参数未共享。工具报告主机的实际耗时和内存，不把单次通过推定为所有模型与并行工程均可在相同内存运行。

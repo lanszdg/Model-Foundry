@@ -1,0 +1,15 @@
+{
+  "model": "groot-n1.7",
+  "executionProfile": "v0.18 small() / one optimizer step / two dataset records / four completed runs",
+  "runParameterElements": 859176,
+  "projectFiles": 19,
+  "projectFileCharacters": 319021250,
+  "compressedBytes": 16367228,
+  "encodeDecodeMs": 37872,
+  "codecRoundTrip": true,
+  "worldRestoreBefore": {"passed": false, "error": "RangeError: Invalid string length in JSON.stringify while cloning saved World"},
+  "worldRestoreAfter": {"passed": true, "ms": 22649, "heapUsed": 1483399624, "runs": 4},
+  "independentArchiveProbe": {"passed": true, "verifiedFilesSHA256": 430, "verifiedRunParameterArraysSHA256": 4, "ms": 21214, "heapUsed": 1334014832},
+  "browserEvidence": "browser-large-archive-v191.json",
+  "scope": "Actual short training pipeline and full retained history; does not establish all default model depths or multi-project memory limits. Times and memory are observations on the test host."
+}

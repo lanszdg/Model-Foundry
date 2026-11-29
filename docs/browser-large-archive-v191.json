@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "import": "native file input to compressed archive, persistence, reload and World construction",
+  "ms": 97232,
+  "report": {
+    "runs": [
+      {
+        "id": "run-4",
+        "stage": "deploy",
+        "status": "COMPLETED",
+        "parameters": 859176
+      },
+      {
+        "id": "run-3",
+        "stage": "export",
+        "status": "COMPLETED",
+        "parameters": 859176
+      },
+      {
+        "id": "run-2",
+        "stage": "evaluate",
+        "status": "COMPLETED",
+        "parameters": 859176
+      },
+      {
+        "id": "run-1",
+        "stage": "sft",
+        "status": "COMPLETED",
+        "parameters": 859176
+      }
+    ],
+    "files": 430,
+    "clock": 69805.59999999174,
+    "robotTime": 1.5500000000000012
+  },
+  "exceptions": []
+}

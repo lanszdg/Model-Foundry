@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "geometry": {
+    "renderSize": "128",
+    "panel": {
+      "x": 61.64998245239258,
+      "y": 376.6528015136719,
+      "width": 1301.8499755859375,
+      "height": 514.800048828125,
+      "top": 376.6528015136719,
+      "right": 1363.49995803833,
+      "bottom": 891.4528503417969,
+      "left": 61.64998245239258
+    },
+    "content": {
+      "x": 41.849979400634766,
+      "y": 156.77999877929688,
+      "width": 1356.300048828125,
+      "height": 740.52001953125,
+      "top": 156.77999877929688,
+      "right": 1398.1500282287598,
+      "bottom": 897.3000183105469,
+      "left": 41.849979400634766
+    },
+    "sessions": 0,
+    "horizontal": true
+  },
+  "stopped": {
+    "a": {
+      "ok": true,
+      "text": "Inference queued in background worker"
+    },
+    "b": {
+      "ok": true,
+      "text": "Project service stopped; GPU allocation released"
+    }
+  },
+  "control": {
+    "before": 1.5500000000000012,
+    "time": 1.5500000000000012,
+    "status": [
+      "FAILED",
+      "FAILED"
+    ]
+  },
+  "exceptions": []
+}

@@ -11,7 +11,7 @@
 [![HTML](https://img.shields.io/badge/HTML-单文件交付-c3ec92?style=flat-square&labelColor=14272b)](#快速开始)
 [![Runtime](https://img.shields.io/badge/Runtime-零外部依赖-c3ec92?style=flat-square&labelColor=14272b)](#快速开始)
 [![Storage](https://img.shields.io/badge/Storage-本地存档-c3ec92?style=flat-square&labelColor=14272b)](#你的工程会留下来)
-[![Version](https://img.shields.io/badge/Version-v0.19.0-d8bc7c?style=flat-square&labelColor=14272b)](#项目状态)
+[![Version](https://img.shields.io/badge/Version-v0.19.1-d8bc7c?style=flat-square&labelColor=14272b)](#项目状态)
 
 [项目价值](#让工程实践从算力门槛中释放出来) · [体验设计](#你是一名工程师进入现场开始工作) · [快速开始](#快速开始) · [工程结构](#工程结构) · [项目状态](#项目状态)
 
@@ -43,7 +43,11 @@
 
 从编辑场景 XML、采集轨迹，到训练策略、运行物理评测、部署连续操作，数据与状态沿同一条链路流动。存档保留原生积分状态，恢复后继续动力学；不需要安装 Python 或配置服务器。
 
+v0.19.1 继续打通“大工程也能重新打开”：保留四次运行与约 3.19 亿字符工程文件的项目，压缩为约 16.4 MB，并在 Chrome 完成导入、持久化和重载。服务切换会丢弃排队旧动作，场景画布与控件按屏幕高度协调显示。实际规模、内存与验证边界见 [持续审查](docs/真实性审查与持续优化.md)。
+
 官方桌面版与 WASM 版独立运行 200 个物理步，完整状态最大差异约 10⁻¹³。场景、控制协议与验收范围见 [原生物理与具身闭环](docs/原生物理与具身闭环验收.md)。
+
+![恢复后的完整工程与原生物理控制](assets/native-physics-v191.png)
 
 ## 从生成视频，到执行机器人动作
 
@@ -408,7 +412,7 @@ Model Foundry 的核心是同一份持续存在的工程状态。
 
 ## 项目状态
 
-当前发布版本为 **v0.19.0**。当前覆盖设备与系统建设、数据治理、可执行脚本、预训练、SFT、DPO、实验比较、逐样本评测、产物转换和服务发布的可操作闭环。具体变更与验证范围见 [更新记录](CHANGELOG.md)。
+当前发布版本为 **v0.19.1**。当前覆盖设备与系统建设、数据治理、可执行脚本、预训练、SFT、DPO、实验比较、逐样本评测、产物转换和服务发布的可操作闭环。具体变更与验证范围见 [更新记录](CHANGELOG.md)。
 
 **工程仿真是项目定位；对全部真实软件和场景的 1∶1 覆盖是持续建设目标。** 当前版本不等同于完整 Linux、Python 或 CUDA 运行环境，也不会产生真正的 70B 模型权重。各版本的可用操作与验证范围以更新记录为准。
 

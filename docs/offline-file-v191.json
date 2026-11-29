@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "network": "all HTTP/HTTPS requests blocked for this target",
+  "result": {
+    "protocol": "file:",
+    "secureContext": true,
+    "physics": "4.0.1",
+    "before": [
+      0.7,
+      0.7,
+      0.25,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "after": [
+      0.7119160835485885,
+      0.7,
+      0.24993870731850043,
+      0,
+      0.0024020416179833647,
+      0,
+      0.9999971150938713,
+      1
+    ],
+    "records": 10,
+    "stateDimensions": 8,
+    "httpResources": 0
+  },
+  "exceptions": []
+}
