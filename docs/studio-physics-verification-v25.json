@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "assets": {
+    "files": 32,
+    "bytes": 32185586
+  },
+  "physics": [
+    {
+      "mode": "project",
+      "prediction": {
+        "deltaX": 0.00625,
+        "substeps": 25,
+        "leftCtrl": 0.01
+      },
+      "evidence": {
+        "targetDeltaX": 0.006249999999999978,
+        "observedDeltaX": 0.005958041812459736,
+        "substeps": 25,
+        "leftCtrl": 0.01,
+        "fingerQpos": [
+          0.00740294442305375,
+          0.00740294442305375
+        ],
+        "contacts": [
+          {
+            "geoms": [
+              1,
+              12
+            ],
+            "distance": -0.0004302785273472068,
+            "position": [
+              0.375,
+              0.375,
+              0.0497848607363264
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "force": [
+              0.1014493043376823,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "geoms": [
+              1,
+              12
+            ],
+            "distance": -0.0004302785273472068,
+            "position": [
+              0.32499999999999996,
+              0.375,
+              0.0497848607363264
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "force": [
+              0.1014493043376823,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "geoms": [
+              1,
+              12
+            ],
+            "distance": -0.0004302785273472068,
+            "position": [
+              0.32499999999999996,
+              0.32499999999999996,
+              0.0497848607363264
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "force": [
+              0.1014493043376823,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "geoms": [
+              1,
+              12
+            ],
+            "distance": -0.0004302785273472068,
+            "position": [
+              0.375,
+              0.32499999999999996,
+              0.0497848607363264
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "force": [
+              0.1014493043376823,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "mode": "transfer",
+      "prediction": {
+        "deltaX": 0.006999999999999999,
+        "substeps": 40,
+        "leftCtrl": 0.03
+      },
+      "evidence": {
+        "targetDeltaX": 0.007000000000000006,
+        "observedDeltaX": 0.006959364998826989,
+        "substeps": 40,
+        "leftCtrl": 0.03,
+        "fingerQpos": [
+          0.0300407528673023,
+          0.0300407528673023
+        ],
+        "contacts": [
+          {
+            "geoms": [
+              1,
+              12
+            ],
+            "distance": -0.0000493181799996259,
+            "position": [
+              0.375,
+              0.375,
+              0.04997534091000019
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "force": [
+              0.11949132306996002,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "geoms": [
+              1,
+              12
+            ],
+            "distance": -0.0000493181799996259,
+            "position": [
+              0.32499999999999996,
+              0.375,
+              0.04997534091000019
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "force": [
+              0.11949132306996002,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "geoms": [
+              1,
+              12
+            ],
+            "distance": -0.0000493181799996259,
+            "position": [
+              0.32499999999999996,
+              0.32499999999999996,
+              0.04997534091000019
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "force": [
+              0.11949132306996002,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "geoms": [
+              1,
+              12
+            ],
+            "distance": -0.0000493181799996259,
+            "position": [
+              0.375,
+              0.32499999999999996,
+              0.04997534091000019
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "force": [
+              0.11949132306996002,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "checks": [
+    "empty and incorrect predictions blocked",
+    "real dynamics differs from target",
+    "execution cannot be repeated as new evidence",
+    "different control period compiled and executed",
+    "changed candidate and stale source blocked",
+    "invalid interface cannot replace project",
+    "backup saved",
+    "scene preview invalidated",
+    "native keyframe qpos and ctrl restored",
+    "keyframe not labelled exact warm-state checkpoint",
+    "practice state retained"
+  ]
+}

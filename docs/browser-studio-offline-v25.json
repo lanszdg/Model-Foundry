@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "first": {
+    "ready": true,
+    "status": "已载入工程场景",
+    "iframes": 1
+  },
+  "reopen": true,
+  "protocol": "file:",
+  "allHttpBlocked": true,
+  "parser": {
+    "rejected": 4
+  },
+  "exceptions": []
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "operations": [
+    "original Inspector Controls slider",
+    "native Run and Pause",
+    "original Ctrl+C",
+    "project candidate",
+    "compile and apply",
+    "native keyframe initialization"
+  ],
+  "key": {
+    "id": "studio-2",
+    "keyName": "foundry_studio_2",
+    "ctrl": "0.03 0",
+    "qpos": "0.7 0.7 0.249916 1 -0.000631261 -8.11174e-61 9.43373e-60 0.0300015 -5.97042e-07 0.35 0.35 0.0749915 1 0 0 0"
+  },
+  "restored": {
+    "keyframe": {
+      "name": "foundry_studio_2",
+      "index": 1,
+      "kind": "initial-condition",
+      "warmStart": false
+    },
+    "ctrl": [
+      0.03,
+      0
+    ]
+  },
+  "exceptions": []
+}

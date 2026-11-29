@@ -17,3 +17,14 @@ Tokenizer data and chat templates retain their model repositories, pinned revisi
 Canonical JSON serialization is used to pack tokenizer assets. Exported JSON preserves the upstream configuration and vocabulary; whitespace formatting differs from the original files. The HTML does not bundle pretrained model weights.
 
 The v0.17 numerical operator implementations follow pinned DeepSeek inference, Hugging Face Transformers, SGLang and V-JEPA 2.1 source structures. No pretrained model weights are bundled. The Engram folding map and PCG64 multiplier data are derived from the pinned DeepSeek tokenizer/normalization procedure. Source URLs, revisions and SHA256 hashes are recorded in [the backbone source manifest](../docs/native-backbone-sources-v17.json). Optional independent reference tools fetch/use upstream source under its original notices; cached source and Python installations are excluded from the HTML and delivery archive.
+
+## MuJoCo Live / C++ Studio (v0.25)
+
+Official deployed single-thread Studio assets are packed unchanged after gzip decompression. Original URLs, byte lengths and SHA256 values are recorded in [the asset manifest](../docs/studio-live-assets-v25.json). The source revision is the identifier declared by the official Live page footer, **not** a reproducible-build attestation. The integrated iframe bootstrap, message bridge, project files, candidate handling and theory checks are Model Foundry code.
+
+- MuJoCo / Studio: Apache-2.0, [license](mujoco-LICENSE), [declared source revision](https://github.com/google-deepmind/mujoco/tree/4ed093a9f06b170bd1564942fa37e1bb907d93e3).
+- Studio transitive components: [complete upstream third-party notices](mujoco-studio-third-party.md), sourced from the official `mujoco_studio_wasm 4.0.1` wheel's `LICENSES_THIRD_PARTY.md`. This notice set includes Dear ImGui, Filament, Font Awesome 4.7.0, SDL2 and other dependencies; it is not a claim that the deployed binary has a complete independently reproduced SBOM.
+- Atkinson Hyperlegible Next and Next Mono: SIL Open Font License 1.1, [Next license](atkinson-next-OFL.txt), [Mono license](atkinson-mono-OFL.txt). Official font repositories: [Next](https://github.com/googlefonts/atkinson-hyperlegible-next/tree/5d633f80fc654ef5fffa7cfc257528685158dcef), [Mono](https://github.com/googlefonts/atkinson-hyperlegible-next-mono/tree/154d50362016cc3e873eb21d242cd0772384c8f9).
+- Emscripten runtime: [MIT / NCSA notices](emscripten-LICENSE); bundled libc: [musl copyright and licenses](musl-COPYRIGHT).
+
+No upstream endorsement or permission to use upstream trademarks is implied.
