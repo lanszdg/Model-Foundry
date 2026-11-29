@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "baselineCommit": "59107a441537be2ed8a56231c471ae636861a2bb",
+  "baseline": "Full preceding regression recorded in regression-v37.json",
+  "checks": [
+    {
+      "command": "python tools/native-reference/reference-cosmos-schedule-v38.py",
+      "passed": true
+    },
+    {
+      "command": "node verify-v38-optimizer.cjs",
+      "passed": true
+    },
+    {
+      "command": "node -r ./.test-artifacts/preload-native-schedule-v38.cjs verify-v36-vision.cjs",
+      "passed": true
+    },
+    {
+      "command": "node -r ./.test-artifacts/preload-native-schedule-v38.cjs verify-v24-precision.cjs",
+      "passed": true
+    },
+    {
+      "command": "node verify-v31-script-order.cjs",
+      "passed": true
+    },
+    {
+      "command": "node verify-v30-release.cjs",
+      "passed": true
+    },
+    {
+      "command": "npm run build",
+      "passed": true
+    }
+  ],
+  "browser": "browser-cosmos-optimizer-v38.json",
+  "scope": "Focused new numerical path, CPU reference, native-schedule-loaded legacy vision and AMP, frozen release and production HTML; not another full rerun of all prior tests"
+}

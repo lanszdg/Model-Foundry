@@ -44,3 +44,7 @@ python tools/native-reference/reference-jepa-v17.py
 `reference-pep440-v37.py` 使用 Python packaging 26.2 生成独立版本语义参考；`verify-v37-environment.cjs` 核对参考、实际新数值训练、独立迁移和冻结发布。上游 JavaScript 版本库与适配层分开保留，可用 `tools/native-vendor/build-pep440-v37.py --esbuild <固定0.28.2可执行文件>` 从校验的 npm 包重建。
 
 `reference-mlflow-null-v37.py` 需安装 mlflow==3.18.0，使用 SQLite / Flask 实际 HTTP 捕获原版界面的实验标签空值查询；`verify-v37-mlflow-null.cjs` 对照状态、命中集合与错误类别。此范围不代表全部 SQL 搜索语义。
+
+## v0.38：原生调度与优化器状态
+
+`reference-cosmos-schedule-v38.py` 从固定官方修订取得原始调度器与视觉 SFT TOML，直接执行未修改的调度类，并以 CPU Torch LambdaLR / AdamW 记录前四次学习率、主权重和两阶动量。`verify-v38-optimizer.cjs` 核对参考、逐卡状态、非有限值拒绝、实际训练、检查点恢复、理论迁移和注册来源。参考不代表 FusedAdam CUDA 位级输出对照。
