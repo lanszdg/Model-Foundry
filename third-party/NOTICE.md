@@ -28,3 +28,6 @@ Official deployed single-thread Studio assets are packed unchanged after gzip de
 - Emscripten runtime: [MIT / NCSA notices](emscripten-LICENSE); bundled libc: [musl copyright and licenses](musl-COPYRIGHT).
 
 No upstream endorsement or permission to use upstream trademarks is implied.
+
+
+fflate 0.8.3：MIT，来自 https://registry.npmjs.org/fflate/-/fflate-0.8.3.tgz ，原始 UMD SHA256 462ef8041fc970e3615a20a9dd2b2e3047a073b2da729ef4f02b634bba8b7b83，完整许可证见 fflate-LICENSE。用于内部文件压缩，原版软件资源保留各自来源。

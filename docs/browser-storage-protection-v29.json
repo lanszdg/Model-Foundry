@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "flush confirms its captured write while newer writes remain pending",
+    "older compressed state cannot clear newer acknowledged recovery",
+    "decode failure enters protected mode",
+    "autosave and checkpoint refuse overwrite",
+    "original corrupted bytes remain unchanged",
+    "explicit replacement releases protection",
+    "replacement can reopen"
+  ]
+}

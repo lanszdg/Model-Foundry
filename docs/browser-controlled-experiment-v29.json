@@ -1,0 +1,402 @@
+{
+  "passed": true,
+  "originalCheckboxAndCompare": true,
+  "source": "MLflow 3.18.0 official comparison route",
+  "progress": {
+    "attempt": "practice-1",
+    "plan": {
+      "schema": 1,
+      "registered": 73293.59999999174,
+      "existingRuns": [
+        "run-1"
+      ],
+      "baseline": "run-1",
+      "initializer": {
+        "path": "/projects/project-1/checkpoints/run-1/initial.json",
+        "digest": "772955d9"
+      },
+      "stage": "sft",
+      "datasetDigest": "9a2fc02",
+      "programSource": "# This callback scales the measured loss and gradient.\ndef loss_weight(step):\n    return 1.0\n",
+      "architectureText": "{\"schema\":4,\"native\":\"composite-v1\",\"model\":\"groot-n1.7\",\"hidden\":32,\"heads\":16,\"kvHeads\":8,\"headDim\":6,\"intermediate\":96,\"textLayers\":2,\"theta\":5000000,\"deepstack\":[],\"vision\":{\"family\":\"qwen3vl\",\"layers\":2,\"hidden\":64,\"heads\":16,\"intermediate\":256,\"patch\":2,\"tubelet\":2,\"grid\":2,\"merge\":2,\"positions\":2304,\"theta\":10000},\"actionLayers\":2,\"actionHidden\":32,\"actionHeads\":32,\"actionOutput\":16,\"vlSelfLayers\":1,\"vlSelfHeads\":32,\"worldEncoderLayers\":2,\"worldHidden\":96,\"worldHeads\":16,\"worldLayers\":0,\"worldPredictorHidden\":48,\"worldPredictorHeads\":8,\"worldGrid\":2,\"patch\":2,\"tubelet\":2,\"image\":4,\"frames\":1,\"chunk\":40,\"actionDimensions\":132,\"stateDimensions\":132,\"vaeBase\":2,\"dropout\":0,\"stateDropout\":0,\"encoderLayers\":2,\"tokens\":1,\"patchWidth\":12,\"logicalActionCanvas\":[40,132],\"sourceTopology\":{\"vision\":24,\"text\":16,\"vlSelf\":4,\"action\":32,\"actionCanvas\":[40,132]}}",
+      "sceneText": "<mujoco model=\"Foundry Cartesian Gripper\">\n <compiler angle=\"radian\" autolimits=\"true\"/><option timestep=\"0.002\" integrator=\"implicitfast\" solver=\"Newton\" iterations=\"50\" tolerance=\"1e-10\" cone=\"elliptic\" gravity=\"0 0 -9.81\"/>\n <default><joint damping=\"2\" armature=\"0.001\"/><geom friction=\"1 .005 .0001\" condim=\"4\" solref=\".008 1\" solimp=\".95 .99 .001\"/></default>\n <custom><numeric name=\"foundry_workspace\" data=\".04 .96 .04 .96 .07 .65\"/><numeric name=\"foundry_linear_speed\" data=\".25\"/><numeric name=\"foundry_control_period\" data=\".05\"/></custom>\n <worldbody><light pos=\"0 -1 3\"/><geom name=\"floor\" type=\"plane\" size=\"2 2 .1\" rgba=\".10 .14 .16 1\"/>\n  <geom name=\"table\" type=\"box\" pos=\".5 .5 .025\" size=\".48 .48 .025\" rgba=\".24 .29 .28 1\"/>\n  <geom name=\"obstacle\" type=\"box\" pos=\".5 .5 .15\" size=\".06 .06 .1\" rgba=\".32 .39 .43 1\"/>\n  <body name=\"control\" mocap=\"true\" pos=\".7 .7 .25\"><geom type=\"sphere\" size=\".01\" group=\"5\" contype=\"0\" conaffinity=\"0\" rgba=\"1 1 1 .2\"/></body>\n  <body name=\"goal\" mocap=\"true\" pos=\".25 .3 .2\"><geom name=\"goal_x\" type=\"capsule\" fromto=\"0 0 0 .06 0 0\" size=\".004\" group=\"3\" contype=\"0\" conaffinity=\"0\" rgba=\"1 .35 .3 1\"/><geom name=\"goal_y\" type=\"capsule\" fromto=\"0 0 0 0 .06 0\" size=\".004\" group=\"3\" contype=\"0\" conaffinity=\"0\" rgba=\".4 1 .4 1\"/><geom name=\"goal_z\" type=\"capsule\" fromto=\"0 0 0 0 0 .06\" size=\".004\" group=\"3\" contype=\"0\" conaffinity=\"0\" rgba=\".3 .6 1 1\"/></body>\n  <body name=\"hand\" pos=\".7 .7 .25\"><freejoint name=\"hand_free\"/><geom name=\"palm\" type=\"box\" pos=\"0 0 .06\" size=\".04 .055 .012\" mass=\".2\" rgba=\".76 .81 .78 1\"/><site name=\"eef\" size=\".005\" rgba=\".4 .8 1 1\"/>\n   <body name=\"left\" pos=\"0 .025 0\"><joint name=\"left_slide\" type=\"slide\" axis=\"0 1 0\" range=\"0 .04\"/><geom name=\"left_tip\" type=\"box\" size=\".025 .008 .012\" mass=\".05\" rgba=\".35 .65 .73 1\"/><geom type=\"capsule\" fromto=\"0 0 .012 0 0 .05\" size=\".006\" mass=\".01\" rgba=\".6 .7 .7 1\"/><site name=\"left_pad\" type=\"box\" pos=\"0 -.008 0\" size=\".025 .002 .012\"/></body>\n   <body name=\"right\" pos=\"0 -.025 0\"><joint name=\"right_slide\" type=\"slide\" axis=\"0 -1 0\" range=\"0 .04\"/><geom name=\"right_tip\" type=\"box\" size=\".025 .008 .012\" mass=\".05\" rgba=\".35 .65 .73 1\"/><geom type=\"capsule\" fromto=\"0 0 .012 0 0 .05\" size=\".006\" mass=\".01\" rgba=\".6 .7 .7 1\"/><site name=\"right_pad\" type=\"box\" pos=\"0 .008 0\" size=\".025 .002 .012\"/></body>\n  </body><body name=\"object\" pos=\".35 .35 .08\"><freejoint name=\"object_free\"/><geom name=\"object_geom\" type=\"box\" size=\".025 .025 .025\" mass=\".05\" rgba=\".88 .22 .12 1\"/></body>\n </worldbody><equality><weld body1=\"control\" body2=\"hand\" solref=\".01 1\"/></equality>\n <actuator><position name=\"left_grip\" joint=\"left_slide\" kp=\"500\" kv=\"5\" ctrlrange=\"0 .04\" forcerange=\"-20 20\"/><position name=\"right_grip\" joint=\"right_slide\" kp=\"500\" kv=\"5\" ctrlrange=\"0 .04\" forcerange=\"-20 20\"/></actuator>\n <sensor><touch name=\"left_touch\" site=\"left_pad\"/><touch name=\"right_touch\" site=\"right_pad\"/><framepos name=\"tool_position\" objtype=\"site\" objname=\"eef\"/><framequat name=\"tool_orientation\" objtype=\"body\" objname=\"hand\"/></sensor>\n</mujoco>",
+      "variable": "learningRate",
+      "recipe": {
+        "method": "full",
+        "executionProtocol": "model-execution-v1",
+        "tokenizer": "native",
+        "rank": 2,
+        "quantizationBits": 0,
+        "steps": 2,
+        "learningRate": 0.0002,
+        "dtype": "bf16",
+        "maxValidationLoss": 100,
+        "maxRolloutDistance": 2,
+        "gpus": 1,
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "zeroStage": 3,
+        "microBatch": 1,
+        "gradientAccumulationSteps": 1,
+        "checkpointInterval": 1,
+        "seed": 42,
+        "shuffle": false,
+        "recompute": true,
+        "optimizerPolicy": "reset",
+        "offload": false,
+        "worldLoss": 0.1
+      },
+      "prediction": "lower",
+      "reason": "在相同示教、初始化和两步预算下，提高更新幅度可能降低最后一步训练损失；仍需独立闭环验证。",
+      "appliedDigest": "88006294",
+      "target": "run-2",
+      "submitted": 73413.59999999174
+    },
+    "run": {
+      "id": "run-2",
+      "status": "COMPLETED",
+      "steps": 2,
+      "metrics": [
+        {
+          "step": 1,
+          "loss": 1.576264722847655
+        },
+        {
+          "step": 2,
+          "loss": 1.8382369539001244
+        }
+      ],
+      "initialState": {
+        "schema": 1,
+        "parentDigest": null,
+        "parameters": "88a368e2",
+        "adapter": null,
+        "optimizerDigest": "84d991ec",
+        "rng": 1396269626
+      }
+    },
+    "exceptions": {
+      "main": [],
+      "native": []
+    }
+  },
+  "selection": {
+    "software": "mlflow",
+    "hash": "#/compare-runs?runs=[%22modela0459e150000000000000000000%22,%22model9d45995c0000000000000000000%22]&experiments=[%221%22]",
+    "tab": "Parallel Coordinates Plot",
+    "kind": "comparison",
+    "project": "project-1",
+    "run": null,
+    "trackingRun": null,
+    "version": null,
+    "topic": "evaluation",
+    "comparisons": [
+      {
+        "project": "project-1",
+        "run": "run-1",
+        "trackingRun": "modela0459e150000000000000000000"
+      },
+      {
+        "project": "project-1",
+        "run": "run-2",
+        "trackingRun": "model9d45995c0000000000000000000"
+      }
+    ],
+    "unresolved": []
+  },
+  "verified": {
+    "comparison": {
+      "kind": "prospective",
+      "variable": "learningRate",
+      "changed": [
+        "learningRate"
+      ],
+      "excludedInactiveFields": [
+        "stages"
+      ],
+      "values": [
+        {
+          "run": "run-1",
+          "steps": 2,
+          "trainingLoss": 1.8400430805532497,
+          "validationLoss": null,
+          "consumedSamples": 2,
+          "activation": {
+            "replayedBlocks": 8,
+            "savedNodeBytes": 857984
+          }
+        },
+        {
+          "run": "run-2",
+          "steps": 2,
+          "trainingLoss": 1.8382369539001244,
+          "validationLoss": null,
+          "consumedSamples": 2,
+          "activation": {
+            "replayedBlocks": 8,
+            "savedNodeBytes": 857984
+          }
+        }
+      ],
+      "informative": true,
+      "initialConditions": "full-submission-state",
+      "prediction": {
+        "registered": 73293.59999999174,
+        "expected": "lower",
+        "observed": "lower",
+        "matched": true,
+        "reason": "在相同示教、初始化和两步预算下，提高更新幅度可能降低最后一步训练损失；仍需独立闭环验证。"
+      }
+    },
+    "gates": {
+      "prediction": true,
+      "comparison": true,
+      "prospectiveExperiment": true
+    },
+    "explanation": "not-submitted",
+    "evidence": [
+      {
+        "kind": "native-comparison-selection",
+        "hash": "#/compare-runs?runs=[%22modela0459e150000000000000000000%22,%22model9d45995c0000000000000000000%22]&experiments=[%221%22]",
+        "runs": [
+          {
+            "project": "project-1",
+            "run": "run-1",
+            "trackingRun": "modela0459e150000000000000000000"
+          },
+          {
+            "project": "project-1",
+            "run": "run-2",
+            "trackingRun": "model9d45995c0000000000000000000"
+          }
+        ],
+        "time": 76473.59999999174
+      }
+    ],
+    "channel": "1",
+    "hash": "#/compare-runs?runs=[%22modela0459e150000000000000000000%22,%22model9d45995c0000000000000000000%22]&experiments=[%221%22]",
+    "bootSnapshotReleased": true,
+    "heap": 1039538682,
+    "requests": [
+      {
+        "software": "mlflow",
+        "url": "ajax-api/3.0/mlflow/server-info",
+        "method": "GET",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "graphql",
+        "method": "POST",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/users/current",
+        "method": "GET",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/3.0/mlflow/assistant/config",
+        "method": "GET",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/3.0/mlflow/assistant/providers",
+        "method": "GET",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/experiments/search-datasets",
+        "method": "POST",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/gateway-proxy?gateway_path=api%2F2.0%2Fendpoints%2F",
+        "method": "GET",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/logged-models/search",
+        "method": "POST",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/runs/search",
+        "method": "POST",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/runs/search",
+        "method": "POST",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/experiments/get?experiment_id=1",
+        "method": "GET",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/runs/search",
+        "method": "POST",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/artifacts/list?run_uuid=modela0459e150000000000000000000",
+        "method": "GET",
+        "status": 200
+      },
+      {
+        "software": "mlflow",
+        "url": "ajax-api/2.0/mlflow/artifacts/list?run_uuid=model9d45995c0000000000000000000",
+        "method": "GET",
+        "status": 200
+      }
+    ]
+  },
+  "exceptions": {
+    "main": [],
+    "native": []
+  },
+  "limits": [
+    "only this actual GR00T experiment and two-step comparison are browser-verified",
+    "training loss does not certify independent task success",
+    "historical initial state uses recorded weights, reset policy and parent rather than full new metadata"
+  ],
+  "reopened": {
+    "mode": "IndexedDB",
+    "files": 8,
+    "comparison": "prospective",
+    "plan": {
+      "baseline": "run-1",
+      "target": "run-2"
+    },
+    "initials": [
+      {
+        "run": "run-2",
+        "initial": {
+          "schema": 1,
+          "parentDigest": null,
+          "parameters": "88a368e2",
+          "adapter": null,
+          "optimizerDigest": "84d991ec",
+          "rng": 1396269626
+        },
+        "from": {
+          "baseline": "run-1",
+          "path": "/projects/project-1/checkpoints/run-1/initial.json",
+          "digest": "772955d9"
+        }
+      },
+      {
+        "run": "run-1",
+        "initial": {
+          "schema": 1,
+          "parentDigest": null,
+          "parameters": "88a368e2",
+          "adapter": null,
+          "optimizerDigest": "84d991ec",
+          "rng": 1396269626
+        }
+      }
+    ],
+    "cache": {
+      "cacheBytes": 0,
+      "cacheLimit": 67108864
+    },
+    "bootSnapshotReleased": true,
+    "heap": 793227344
+  },
+  "explanationProof": {
+    "comparison": {
+      "kind": "prospective",
+      "variable": "learningRate",
+      "changed": [
+        "learningRate"
+      ],
+      "excludedInactiveFields": [
+        "stages"
+      ],
+      "budget": {
+        "type": "fixed-optimizer-updates",
+        "sameSteps": true,
+        "sameConsumedSamples": true
+      },
+      "values": [
+        {
+          "run": "run-1",
+          "steps": 2,
+          "trainingLoss": 1.8400430805532497,
+          "validationLoss": null,
+          "consumedSamples": 2,
+          "activation": {
+            "replayedBlocks": 8,
+            "savedNodeBytes": 857984
+          }
+        },
+        {
+          "run": "run-2",
+          "steps": 2,
+          "trainingLoss": 1.8382369539001244,
+          "validationLoss": null,
+          "consumedSamples": 2,
+          "activation": {
+            "replayedBlocks": 8,
+            "savedNodeBytes": 857984
+          }
+        }
+      ],
+      "informative": true,
+      "initialConditions": "full-submission-state",
+      "prediction": {
+        "registered": 73293.59999999174,
+        "expected": "lower",
+        "observed": "lower",
+        "matched": true,
+        "reason": "在相同示教、初始化和两步预算下，提高更新幅度可能降低最后一步训练损失；仍需独立闭环验证。"
+      }
+    },
+    "evidenceKinds": [
+      "experiment-recipe-applied",
+      "prospective-run-submitted",
+      "retrospective",
+      "native-comparison-selection",
+      "prospective",
+      "controlled-runs",
+      "native-comparison-selection",
+      "prospective-comparison"
+    ],
+    "review": "pending",
+    "explanation": {
+      "observation": "run-1：2 次更新，末步损失 1.8400430805532497；run-2：2 次更新，末步损失 1.8382369539001244",
+      "mechanism": "数据、程序、结构和初始化检查点相同；仅改变本阶段学习率，更新幅度随之改变。",
+      "boundary": "两步训练不能证明泛化。还需同一验证集、更多随机条件和独立闭环任务；工程时长也不是 H100 性能测量。",
+      "evidenceCount": 8,
+      "time": 162813.59999999174
+    },
+    "frameChannel": "1"
+  },
+  "saveWhileClockRunning": {
+    "before": 162813.59999999174,
+    "clock": 166413.59999999174,
+    "paused": false,
+    "toast": "工程进度已保存",
+    "mode": "IndexedDB"
+  },
+  "exceptionsFinal": {
+    "main": [],
+    "native": []
+  }
+}

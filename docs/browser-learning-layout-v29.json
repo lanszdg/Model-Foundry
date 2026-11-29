@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "before": {
+    "top": 2270,
+    "pre": 120,
+    "left": "run-1",
+    "right": "run-2",
+    "details": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "clock": 166893.59999999174
+  },
+  "after": {
+    "top": 2270,
+    "pre": 120,
+    "left": "run-1",
+    "right": "run-2",
+    "details": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "clock": 167193.59999999174
+  },
+  "exceptions": {
+    "main": [],
+    "native": []
+  },
+  "checks": [
+    "drawer scroll preserved while engineering clock advances",
+    "nested evidence scroll preserved",
+    "manual run selectors retained",
+    "expanded sections retained"
+  ]
+}
