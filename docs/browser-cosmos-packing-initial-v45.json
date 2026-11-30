@@ -1,0 +1,9 @@
+{
+  "phase": "start",
+  "before": {
+    "runs": 43,
+    "request": "request-24"
+  },
+  "wrongPredictionRejected": true,
+  "failure": "预测已记录。采用同一配置，完成新 SFT，再核对真实批次。"
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "directVerifiedOwnedJSON": true,
+  "repeatedFieldReadsUseSameWorkingSet": true,
+  "immutableSourcePreserved": true,
+  "cachedSourceChangeRejected": true,
+  "fullCanonicalTextUnnecessary": true
+}

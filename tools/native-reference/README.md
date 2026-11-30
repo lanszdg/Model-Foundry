@@ -1,5 +1,15 @@
 # 原生骨干独立参考
 
+## v45 数据计价、采样、预处理与损失
+
+`reference-cosmos-packing-v45.py` 执行固定 SampleTokenCounter、装包循环、原生丢弃字段与 fit 方法；`reference-cosmos-sampler-v45.py` 在真实 Torch 的 0/2/4 Worker 下执行固定元数据迭代器，准备样本决策替代视频 IO。`node verify-v45-packing.cjs`、`node verify-v45-source.cjs` 对照计价、边界、RNG、顺序和预取恢复。
+
+`node verify-v45-preprocess.cjs` 生成已解码帧案例，再调用 `reference-cosmos-preprocess-v45.py` 执行未修改的官方 process/tokenize 方法和 HF fast tokenizer；需要下方 CPU 环境及既有 tokenizer 缓存。FFmpeg/S3 为输入适配，不能据此宣称完成解码或插值复刻。`node verify-v45-loss.cjs` 将实际 HTML 数值图的预测交给官方 loss 函数，核对分母、遮罩和梯度比例；参考使用单位时间权重，尚不覆盖 Waver。
+
+`node verify-v45-data.cjs` 验证实际新 SFT、不等大小包、本地平均、中途恢复、前台/Worker、迁移、评估、导出和服务。先 `node build.mjs`，并按下方说明准备基础存档。脚本不把数值通过等同于学习者掌握；详见[验收与范围](../../docs/数据打包与训练消费验收.md)。
+
+`node verify-v45-compact.cjs`、`node verify-v45-storage.cjs` 和 `node verify-v45-run-state.cjs` 分别验证 v2 结构压缩、持久化 SHA/分段存档，以及完成状态的直接读取；这些不需要 Python。
+
 ## v44 配置加载顺序与数值投影
 
 `node verify-v44-json.cjs` 检查直接物化、流式摘要与源对象所有权；`node verify-v44-reports.cjs` 检查完整报告、轻量摘要、原始 tracking 字节、缺失／篡改拦截和恢复。它们不将保留运行或通过操作检查等同于使用者已经掌握。

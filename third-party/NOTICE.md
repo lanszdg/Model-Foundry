@@ -6,6 +6,7 @@ Model Foundry is independent of the projects listed below. Their names identify 
 | --- | --- | --- |
 | @ltd/j-toml / Ajv standalone validator | 1.38.0 / 8.20.0 | [Bundled licenses](native-toml-LICENSE); [parser](https://github.com/LongTengDao/j-toml), [Ajv](https://github.com/ajv-validator/ajv) |
 | Cosmos structured TOML / JSON schema derived from upstream Pydantic models | a3fb34690e157972a9d04244c11b16022c9d6479 | Copyright 2026 NVIDIA; [OpenMDW-1.1](cosmos-config-OpenMDW-LICENSE), [source](https://github.com/NVIDIA/cosmos-framework/tree/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/configs/toml_config) |
+| Cosmos vision SFT data decisions, packing and flow loss reference | a3fb34690e157972a9d04244c11b16022c9d6479 | Copyright 2026 NVIDIA; [OpenMDW-1.1](cosmos-config-OpenMDW-LICENSE), [data source](https://github.com/NVIDIA/cosmos-framework/tree/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/data/generator); ports and reference scope in v45 documentation |
 | Hugging Face Tokenizers.js | 0.2.0 | Apache-2.0; [license](hf-tokenizers-LICENSE), [source](https://github.com/huggingface/tokenizers.js) |
 | Hugging Face Jinja | 0.5.13 | MIT; [license](hf-jinja-LICENSE), [source](https://github.com/huggingface/huggingface.js/tree/main/packages/jinja) |
 | GraphQL.js | 17.0.2 | MIT; [license](graphql-LICENSE), [source](https://github.com/graphql/graphql-js) |

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+  "nativeCostFixtures": 5,
+  "nativePackingCases": 6,
+  "pythonRandomStatesExact": true,
+  "isolatedTorchLoaderSeedsExact": true,
+  "lookaheadAndStrictCeiling": true,
+  "carryAndCursorContinuationExact": true,
+  "scope": "Packing and RNG primitives only; training, dataset processing, worker interleave and checkpoint integration are not asserted by this check"
+}

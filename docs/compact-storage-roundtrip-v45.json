@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "format": "foundry-file-blocks-v2",
+  "metadataUTF8Bytes": 1452971,
+  "compressedStructureBase64Characters": 45532,
+  "persistentSHAIdentityExact": true,
+  "unchangedRestoreWritesZeroAssets": true,
+  "segmentedArchiveRoundtripExact": true,
+  "sourceDigest": "5925c7b4"
+}
