@@ -1,0 +1,538 @@
+{
+  "passed": true,
+  "scope": "Two-layer Cosmos numerical SFT in shared backend fixture; virtual hardware admission limits relaxed",
+  "cases": [
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "--sft-toml",
+        "/projects/project-1/vision_sft_nano.toml",
+        "--",
+        "optimizer.lr=2e-4",
+        "trainer.max_iter=2"
+      ],
+      "result": {
+        "ok": true,
+        "version": "cosmos-launch-v1",
+        "launch": {
+          "nnodes": "1:1",
+          "nproc": "2",
+          "standalone": true,
+          "backend": "static",
+          "endpoint": "",
+          "masterAddr": "127.0.0.1",
+          "masterPort": "29500",
+          "nodeRank": "0",
+          "maxRestarts": "0",
+          "module": true
+        },
+        "train": {
+          "file": "/projects/project-1/vision_sft_nano.toml",
+          "dryrun": false,
+          "deterministic": false,
+          "debugger": false,
+          "extra": [
+            "--",
+            "optimizer.lr=2e-4",
+            "trainer.max_iter=2"
+          ]
+        },
+        "args": [
+          "--standalone",
+          "--nproc-per-node=2",
+          "-m",
+          "cosmos_framework.scripts.train",
+          "--sft-toml",
+          "/projects/project-1/vision_sft_nano.toml",
+          "--",
+          "optimizer.lr=2e-4",
+          "trainer.max_iter=2"
+        ]
+      }
+    },
+    {
+      "args": [
+        "--nproc_per_node",
+        "2",
+        "--module",
+        "cosmos_framework.scripts.train",
+        "--dryrun",
+        "--sft-toml=/projects/project-1/vision_sft_nano.toml"
+      ],
+      "result": {
+        "ok": true,
+        "version": "cosmos-launch-v1",
+        "launch": {
+          "nnodes": "1:1",
+          "nproc": "2",
+          "standalone": false,
+          "backend": "static",
+          "endpoint": "",
+          "masterAddr": "127.0.0.1",
+          "masterPort": "29500",
+          "nodeRank": "0",
+          "maxRestarts": "0",
+          "module": true
+        },
+        "train": {
+          "file": "/projects/project-1/vision_sft_nano.toml",
+          "dryrun": true,
+          "deterministic": false,
+          "debugger": false,
+          "extra": []
+        },
+        "args": [
+          "--nproc_per_node",
+          "2",
+          "--module",
+          "cosmos_framework.scripts.train",
+          "--dryrun",
+          "--sft-toml=/projects/project-1/vision_sft_nano.toml"
+        ]
+      }
+    },
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "--sft-toml",
+        "/projects/project-1/vision_sft_nano.toml",
+        "--deterministic"
+      ],
+      "result": {
+        "ok": true,
+        "version": "cosmos-launch-v1",
+        "launch": {
+          "nnodes": "1:1",
+          "nproc": "2",
+          "standalone": true,
+          "backend": "static",
+          "endpoint": "",
+          "masterAddr": "127.0.0.1",
+          "masterPort": "29500",
+          "nodeRank": "0",
+          "maxRestarts": "0",
+          "module": true
+        },
+        "train": {
+          "file": "/projects/project-1/vision_sft_nano.toml",
+          "dryrun": false,
+          "deterministic": true,
+          "debugger": false,
+          "extra": []
+        },
+        "args": [
+          "--standalone",
+          "--nproc-per-node=2",
+          "-m",
+          "cosmos_framework.scripts.train",
+          "--sft-toml",
+          "/projects/project-1/vision_sft_nano.toml",
+          "--deterministic"
+        ]
+      }
+    },
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "--sft-toml",
+        "/projects/project-1/vision_sft_nano.toml",
+        "--attach_vscode_debugger"
+      ],
+      "result": {
+        "ok": true,
+        "version": "cosmos-launch-v1",
+        "launch": {
+          "nnodes": "1:1",
+          "nproc": "2",
+          "standalone": true,
+          "backend": "static",
+          "endpoint": "",
+          "masterAddr": "127.0.0.1",
+          "masterPort": "29500",
+          "nodeRank": "0",
+          "maxRestarts": "0",
+          "module": true
+        },
+        "train": {
+          "file": "/projects/project-1/vision_sft_nano.toml",
+          "dryrun": false,
+          "deterministic": false,
+          "debugger": true,
+          "extra": []
+        },
+        "args": [
+          "--standalone",
+          "--nproc-per-node=2",
+          "-m",
+          "cosmos_framework.scripts.train",
+          "--sft-toml",
+          "/projects/project-1/vision_sft_nano.toml",
+          "--attach_vscode_debugger"
+        ]
+      }
+    },
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "--sft-toml",
+        "/projects/project-1/vision_sft_nano.toml",
+        "optimizer.lr=2e-4",
+        "--dryrun"
+      ],
+      "result": {
+        "ok": true,
+        "version": "cosmos-launch-v1",
+        "launch": {
+          "nnodes": "1:1",
+          "nproc": "2",
+          "standalone": true,
+          "backend": "static",
+          "endpoint": "",
+          "masterAddr": "127.0.0.1",
+          "masterPort": "29500",
+          "nodeRank": "0",
+          "maxRestarts": "0",
+          "module": true
+        },
+        "train": {
+          "file": "/projects/project-1/vision_sft_nano.toml",
+          "dryrun": false,
+          "deterministic": false,
+          "debugger": false,
+          "extra": [
+            "optimizer.lr=2e-4",
+            "--dryrun"
+          ]
+        },
+        "args": [
+          "--standalone",
+          "--nproc-per-node=2",
+          "-m",
+          "cosmos_framework.scripts.train",
+          "--sft-toml",
+          "/projects/project-1/vision_sft_nano.toml",
+          "optimizer.lr=2e-4",
+          "--dryrun"
+        ]
+      }
+    },
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "--sft-toml",
+        "/projects/project-1/vision_sft_nano.toml",
+        "--",
+        "--deterministic"
+      ],
+      "result": {
+        "ok": true,
+        "version": "cosmos-launch-v1",
+        "launch": {
+          "nnodes": "1:1",
+          "nproc": "2",
+          "standalone": true,
+          "backend": "static",
+          "endpoint": "",
+          "masterAddr": "127.0.0.1",
+          "masterPort": "29500",
+          "nodeRank": "0",
+          "maxRestarts": "0",
+          "module": true
+        },
+        "train": {
+          "file": "/projects/project-1/vision_sft_nano.toml",
+          "dryrun": false,
+          "deterministic": false,
+          "debugger": false,
+          "extra": [
+            "--",
+            "--deterministic"
+          ]
+        },
+        "args": [
+          "--standalone",
+          "--nproc-per-node=2",
+          "-m",
+          "cosmos_framework.scripts.train",
+          "--sft-toml",
+          "/projects/project-1/vision_sft_nano.toml",
+          "--",
+          "--deterministic"
+        ]
+      }
+    },
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "optimizer.lr=2e-4",
+        "--sft-toml",
+        "/projects/project-1/vision_sft_nano.toml"
+      ],
+      "result": {
+        "ok": false,
+        "error": "train.py: the following arguments are required: --sft-toml"
+      }
+    },
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "--sft-toml"
+      ],
+      "result": {
+        "ok": false,
+        "error": "--sft-toml requires a value"
+      }
+    },
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "--dryrun"
+      ],
+      "result": {
+        "ok": false,
+        "error": "train.py: the following arguments are required: --sft-toml"
+      }
+    },
+    {
+      "args": [
+        "--standalone",
+        "--nproc-per-node=2",
+        "-m",
+        "cosmos_framework.scripts.train",
+        "--sft-toml",
+        "/projects/project-1/vision_sft_nano.toml",
+        "--unknown"
+      ],
+      "result": {
+        "ok": false,
+        "error": "train.py: unrecognized argument --unknown"
+      }
+    }
+  ],
+  "first": {
+    "run": "run-1",
+    "launch": {
+      "version": "cosmos-launch-v1",
+      "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "torch": "2.10.0",
+      "signature": "f9aa69f9",
+      "conditionSignature": "5d61ebca",
+      "transferSignature": "3ca45c6",
+      "predictionConditions": {
+        "worldSize": 2,
+        "globalBatch": 4,
+        "dp": 2,
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "microBatch": 1,
+        "gradientAccumulationSteps": 2
+      },
+      "parsed": {
+        "version": "cosmos-launch-v1",
+        "launch": {
+          "nnodes": "1:1",
+          "nproc": "2",
+          "standalone": true,
+          "backend": "static",
+          "endpoint": "",
+          "masterAddr": "127.0.0.1",
+          "masterPort": "29500",
+          "nodeRank": "0",
+          "maxRestarts": "0",
+          "module": true
+        },
+        "train": {
+          "file": "/projects/project-1/vision_sft_nano.toml",
+          "dryrun": false,
+          "deterministic": false,
+          "debugger": false,
+          "extra": [
+            "--",
+            "optimizer.lr=2e-4",
+            "trainer.max_iter=2",
+            "dataloader_train.max_samples_per_batch=2",
+            "dataloader_train.max_sequence_length=350"
+          ]
+        },
+        "args": [
+          "--standalone",
+          "--nproc-per-node=2",
+          "-m",
+          "cosmos_framework.scripts.train",
+          "--sft-toml",
+          "/projects/project-1/vision_sft_nano.toml",
+          "--",
+          "optimizer.lr=2e-4",
+          "trainer.max_iter=2",
+          "dataloader_train.max_samples_per_batch=2",
+          "dataloader_train.max_sequence_length=350"
+        ]
+      },
+      "worldSize": 2,
+      "globalBatch": 4,
+      "submittedHost": "workstation",
+      "submittedClock": 69805.59999999174,
+      "environmentKey": "workstation:/projects/project-1/.venv-cosmos-cu128-train-py313",
+      "shell": {
+        "OMP_NUM_THREADS": "1"
+      },
+      "sources": {
+        "train": "https://github.com/NVIDIA/cosmos-framework/blob/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/scripts/train.py",
+        "torchrun": "https://github.com/pytorch/pytorch/blob/v2.10.0/torch/distributed/run.py"
+      }
+    },
+    "processes": {
+      "agent": 21001,
+      "generation": 0,
+      "ranks": [
+        {
+          "pid": 21002,
+          "ppid": 21001,
+          "rank": 0,
+          "localRank": 0,
+          "env": {
+            "OMP_NUM_THREADS": "1",
+            "RANK": "0",
+            "LOCAL_RANK": "0",
+            "WORLD_SIZE": "2",
+            "LOCAL_WORLD_SIZE": "2",
+            "GROUP_RANK": "0",
+            "TORCHELASTIC_RESTART_COUNT": "0"
+          },
+          "node": "gpu-01",
+          "gpu": 0
+        },
+        {
+          "pid": 21003,
+          "ppid": 21001,
+          "rank": 1,
+          "localRank": 1,
+          "env": {
+            "OMP_NUM_THREADS": "1",
+            "RANK": "1",
+            "LOCAL_RANK": "1",
+            "WORLD_SIZE": "2",
+            "LOCAL_WORLD_SIZE": "2",
+            "GROUP_RANK": "0",
+            "TORCHELASTIC_RESTART_COUNT": "0"
+          },
+          "node": "gpu-01",
+          "gpu": 1
+        }
+      ]
+    }
+  },
+  "transfer": {
+    "run": "run-2",
+    "launch": {
+      "version": "cosmos-launch-v1",
+      "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+      "torch": "2.10.0",
+      "signature": "3c302ea9",
+      "conditionSignature": "227d48ca",
+      "transferSignature": "df34ba75",
+      "predictionConditions": {
+        "worldSize": 2,
+        "globalBatch": 6,
+        "dp": 2,
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "microBatch": 1,
+        "gradientAccumulationSteps": 3
+      },
+      "parsed": {
+        "version": "cosmos-launch-v1",
+        "launch": {
+          "nnodes": "1:1",
+          "nproc": "2",
+          "standalone": true,
+          "backend": "static",
+          "endpoint": "",
+          "masterAddr": "127.0.0.1",
+          "masterPort": "29500",
+          "nodeRank": "0",
+          "maxRestarts": "0",
+          "module": true
+        },
+        "train": {
+          "file": "/projects/project-1/vision_sft_nano.toml",
+          "dryrun": false,
+          "deterministic": false,
+          "debugger": false,
+          "extra": [
+            "--",
+            "optimizer.lr=3e-4",
+            "trainer.grad_accum_iter=3",
+            "trainer.max_iter=2",
+            "dataloader_train.max_samples_per_batch=2",
+            "dataloader_train.max_sequence_length=350"
+          ]
+        },
+        "args": [
+          "--standalone",
+          "--nproc-per-node=2",
+          "-m",
+          "cosmos_framework.scripts.train",
+          "--sft-toml",
+          "/projects/project-1/vision_sft_nano.toml",
+          "--",
+          "optimizer.lr=3e-4",
+          "trainer.grad_accum_iter=3",
+          "trainer.max_iter=2",
+          "dataloader_train.max_samples_per_batch=2",
+          "dataloader_train.max_sequence_length=350"
+        ]
+      },
+      "worldSize": 2,
+      "globalBatch": 6,
+      "submittedHost": "workstation",
+      "submittedClock": 69808.3999999919,
+      "environmentKey": "workstation:/projects/project-1/.venv-cosmos-cu128-train-py313",
+      "shell": {
+        "OMP_NUM_THREADS": "1"
+      },
+      "sources": {
+        "train": "https://github.com/NVIDIA/cosmos-framework/blob/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/scripts/train.py",
+        "torchrun": "https://github.com/pytorch/pytorch/blob/v2.10.0/torch/distributed/run.py"
+      }
+    }
+  },
+  "singleNodeAllocation": true,
+  "newRunRequired": true,
+  "unsupportedFlagsLeaveProjectUnchanged": true,
+  "commandReorderingIsNotTransfer": true,
+  "learningRateOnlyIsNotRankTransfer": true,
+  "checkpointMetadataV2": true,
+  "checkpointLaunchTamperRejected": true,
+  "saveReopenResumeExact": true,
+  "resumeUsesNewProcesses": true,
+  "explanationReview": "pending, not automatically understood"
+}

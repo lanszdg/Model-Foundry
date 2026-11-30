@@ -1,5 +1,9 @@
 # 原生骨干独立参考
 
+## v47 原生启动参数
+
+先运行 `node verify-v47-launch.cjs` 生成输入，再运行 `python tools/native-reference/reference-cosmos-launch-v47.py` 与 `node verify-v47-launch-parser.cjs`。参考工具只需 Python 标准库；首次按固定官方版本下载源码，执行未修改解析声明、actions 与枚举。输出源码摘要和参数结果，不启动 Cosmos、Torch 分布式系统或 GPU；不覆盖全部 CLI 缩写与环境默认值。HTML 无需这些研发工具。
+
 ## v45 数据计价、采样、预处理与损失
 
 `reference-cosmos-packing-v45.py` 执行固定 SampleTokenCounter、装包循环、原生丢弃字段与 fit 方法；`reference-cosmos-sampler-v45.py` 在真实 Torch 的 0/2/4 Worker 下执行固定元数据迭代器，准备样本决策替代视频 IO。`node verify-v45-packing.cjs`、`node verify-v45-source.cjs` 对照计价、边界、RNG、顺序和预取恢复。

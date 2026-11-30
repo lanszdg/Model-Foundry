@@ -1,0 +1,184 @@
+{
+  "passed": true,
+  "revision": "a3fb34690e157972a9d04244c11b16022c9d6479",
+  "torchSourceTag": "v2.10.0",
+  "scope": "Pinned parser declarations and torchrun get_args_parser AST unchanged; pinned argparse_util supplies parser actions; no model/distributed execution, environment-default overrides or abbreviation coverage",
+  "sources": {
+    "train.py": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/cosmos-framework/a3fb34690e157972a9d04244c11b16022c9d6479/cosmos_framework/scripts/train.py",
+      "sha256": "0fc2d760d12e7dc1c5e89895fc108b12eef57b1c66c4fa9ed515e92582f45e2d"
+    },
+    "torchrun.py": {
+      "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/torch/distributed/run.py",
+      "sha256": "bf3b92b0b54d48615c3d39e0ef09dd1457b666bb1e95d8c808f2b4a98f13960c"
+    },
+    "argparse_util.py": {
+      "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/torch/distributed/argparse_util.py",
+      "sha256": "58168711bd14391608edb555c3aeffb3bd086a4f973a3357cf0d506b1f177dd7"
+    },
+    "binding.py": {
+      "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/torch/numa/binding.py",
+      "sha256": "cea84d9224e15a17d0c291d0786db4b022c0e4cde3a720b454846c28110338ad"
+    }
+  },
+  "cases": [
+    {
+      "ok": true,
+      "launch": {
+        "nnodes": "1:1",
+        "nproc": "2",
+        "standalone": true,
+        "backend": "static",
+        "endpoint": "",
+        "masterAddr": "127.0.0.1",
+        "masterPort": "29500",
+        "nodeRank": "0",
+        "maxRestarts": "0",
+        "module": true
+      },
+      "train": {
+        "file": "/projects/project-1/vision_sft_nano.toml",
+        "dryrun": false,
+        "deterministic": false,
+        "debugger": false,
+        "extra": [
+          "--",
+          "optimizer.lr=2e-4",
+          "trainer.max_iter=2"
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "launch": {
+        "nnodes": "1:1",
+        "nproc": "2",
+        "standalone": false,
+        "backend": "static",
+        "endpoint": "",
+        "masterAddr": "127.0.0.1",
+        "masterPort": "29500",
+        "nodeRank": "0",
+        "maxRestarts": "0",
+        "module": true
+      },
+      "train": {
+        "file": "/projects/project-1/vision_sft_nano.toml",
+        "dryrun": true,
+        "deterministic": false,
+        "debugger": false,
+        "extra": []
+      }
+    },
+    {
+      "ok": true,
+      "launch": {
+        "nnodes": "1:1",
+        "nproc": "2",
+        "standalone": true,
+        "backend": "static",
+        "endpoint": "",
+        "masterAddr": "127.0.0.1",
+        "masterPort": "29500",
+        "nodeRank": "0",
+        "maxRestarts": "0",
+        "module": true
+      },
+      "train": {
+        "file": "/projects/project-1/vision_sft_nano.toml",
+        "dryrun": false,
+        "deterministic": true,
+        "debugger": false,
+        "extra": []
+      }
+    },
+    {
+      "ok": true,
+      "launch": {
+        "nnodes": "1:1",
+        "nproc": "2",
+        "standalone": true,
+        "backend": "static",
+        "endpoint": "",
+        "masterAddr": "127.0.0.1",
+        "masterPort": "29500",
+        "nodeRank": "0",
+        "maxRestarts": "0",
+        "module": true
+      },
+      "train": {
+        "file": "/projects/project-1/vision_sft_nano.toml",
+        "dryrun": false,
+        "deterministic": false,
+        "debugger": true,
+        "extra": []
+      }
+    },
+    {
+      "ok": true,
+      "launch": {
+        "nnodes": "1:1",
+        "nproc": "2",
+        "standalone": true,
+        "backend": "static",
+        "endpoint": "",
+        "masterAddr": "127.0.0.1",
+        "masterPort": "29500",
+        "nodeRank": "0",
+        "maxRestarts": "0",
+        "module": true
+      },
+      "train": {
+        "file": "/projects/project-1/vision_sft_nano.toml",
+        "dryrun": false,
+        "deterministic": false,
+        "debugger": false,
+        "extra": [
+          "optimizer.lr=2e-4",
+          "--dryrun"
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "launch": {
+        "nnodes": "1:1",
+        "nproc": "2",
+        "standalone": true,
+        "backend": "static",
+        "endpoint": "",
+        "masterAddr": "127.0.0.1",
+        "masterPort": "29500",
+        "nodeRank": "0",
+        "maxRestarts": "0",
+        "module": true
+      },
+      "train": {
+        "file": "/projects/project-1/vision_sft_nano.toml",
+        "dryrun": false,
+        "deterministic": false,
+        "debugger": false,
+        "extra": [
+          "--",
+          "--deterministic"
+        ]
+      }
+    },
+    {
+      "ok": false,
+      "exitCode": 2
+    },
+    {
+      "ok": false,
+      "exitCode": 2
+    },
+    {
+      "ok": false,
+      "exitCode": 2
+    },
+    {
+      "ok": false,
+      "exitCode": 2
+    }
+  ]
+}
