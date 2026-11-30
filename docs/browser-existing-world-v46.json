@@ -1,0 +1,27 @@
+{
+  "profile": "Existing full 36-layer Cosmos engineering world, preserved from v45",
+  "before": {
+    "runs": 48,
+    "request": "request-28",
+    "version": "9"
+  },
+  "coldHeap": {
+    "usedSize": 1123217960,
+    "totalSize": 1224744960,
+    "embedderHeapUsedSize": 2137504,
+    "backingStorageSize": 336412001
+  },
+  "request": {
+    "id": "request-29",
+    "status": "COMPLETED",
+    "version": "9"
+  },
+  "save": {
+    "format": "model-foundry-storage-v3",
+    "files": 162,
+    "writtenAssets": 0,
+    "elapsedMs": 11409.59999999404
+  },
+  "errors": [],
+  "passed": true
+}

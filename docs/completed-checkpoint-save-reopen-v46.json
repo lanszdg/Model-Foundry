@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "run": "run-1",
+  "checkpoint": "/projects/project-1/checkpoints/run-1/u0-a0-s1.json",
+  "originalSnapshot": "/projects/project-1/checkpoints/run-1/completed-state.json",
+  "restoredStep": 0,
+  "pendingSamples": 1,
+  "restoredModelDigest": "8b196571",
+  "finalModelDigest": "e09f4424",
+  "frozenToActiveOwnership": true,
+  "persistentFilesRoundtrip": true,
+  "newWorldReopen": true,
+  "pendingBatchExact": true,
+  "finalParametersAndMetricsExact": true,
+  "originalNumericalAssetIntact": true,
+  "refrozen": true
+}

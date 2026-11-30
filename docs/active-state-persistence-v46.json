@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "restoredActiveFieldsPersist": true,
+  "persistentRoundtripExact": true,
+  "originalCompletedSnapshotUnchanged": true,
+  "refreezeUsesDifferentImmutablePath": true,
+  "completedAssignmentRejected": true,
+  "materializationDecodesOnce": true,
+  "oversizeAccountingNotCached": true,
+  "oversizeScope": "Synthetic metadata size exercises accounting boundary without allocating a 193 MiB fixture",
+  "legacyOwnFieldsPreserved": true,
+  "defaultCompactionDoesNotMutateSource": true
+}
