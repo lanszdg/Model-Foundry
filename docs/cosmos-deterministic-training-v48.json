@@ -1,0 +1,258 @@
+{
+  "passed": true,
+  "scope": "Two-layer Cosmos SFT, fixed reduced starting model and browser software numerical RNG; shared fixture relaxes virtual hardware admission",
+  "sourceReceipt": {
+    "version": "cosmos-determinism-v1",
+    "revision": "d41909aea0d36da07fed55755cda326150bc526f",
+    "trainerSeed": 42,
+    "rankSeeds": [
+      42,
+      43
+    ],
+    "workers": 0,
+    "prefetch": null,
+    "reseedBeforeIterator": true,
+    "projectionDigest": "fc1404da"
+  },
+  "first": {
+    "run": "run-1",
+    "initial": "6fba9042",
+    "model": "9c0844b2",
+    "rankRng": [
+      2443477728,
+      3755667362
+    ],
+    "metrics": [
+      {
+        "step": 1,
+        "loss": 2.1945045549996176,
+        "samples": 6
+      },
+      {
+        "step": 2,
+        "loss": 2.060933041216111,
+        "samples": 5
+      }
+    ]
+  },
+  "repeat": {
+    "run": "run-2",
+    "model": "9c0844b2"
+  },
+  "changedSeed": {
+    "run": "run-3",
+    "initial": "6fba9042",
+    "model": "91250529",
+    "rankSeeds": [
+      7,
+      8
+    ]
+  },
+  "foregroundWorkerExact": true,
+  "persistentSaveReopenMidBatchExact": true,
+  "checkpointRngTamperRejected": true,
+  "normalModeRestored": true,
+  "parentShellUnchanged": true,
+  "emaPreserved": true,
+  "reproPractice": {
+    "newRunPairsRequired": true,
+    "zeroVs42TransferRejected": true,
+    "oldRunRejected": true,
+    "firstPair": {
+      "context": {
+        "datasetDigest": "29e8739e",
+        "architectureDigest": "6fba4eee",
+        "programDigest": "2114c2be",
+        "environmentFingerprint": "5c7db611",
+        "processEnvironment": {
+          "FLASH_ATTENTION_DETERMINISTIC": "1",
+          "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "receipts": [
+        {
+          "version": "cosmos-determinism-v1",
+          "revision": "d41909aea0d36da07fed55755cda326150bc526f",
+          "trainerSeed": 42,
+          "rankSeeds": [
+            42,
+            43
+          ],
+          "workers": 0,
+          "prefetch": null,
+          "reseedBeforeIterator": true,
+          "projectionDigest": "fc1404da"
+        },
+        {
+          "version": "cosmos-determinism-v1",
+          "revision": "d41909aea0d36da07fed55755cda326150bc526f",
+          "trainerSeed": 42,
+          "rankSeeds": [
+            42,
+            43
+          ],
+          "workers": 0,
+          "prefetch": null,
+          "reseedBeforeIterator": true,
+          "projectionDigest": "fc1404da"
+        }
+      ],
+      "runs": [
+        {
+          "id": "run-1",
+          "artifact": {
+            "id": "run-1",
+            "path": "/projects/project-1/artifacts/run-1.json",
+            "digest": "716ae61d",
+            "stage": "sft",
+            "step": 2
+          },
+          "checkpoint": {
+            "path": "/projects/project-1/checkpoints/run-1/u2-a2-s0.json",
+            "digest": "1404c003",
+            "run": "run-1",
+            "step": 2,
+            "pendingSamples": 0,
+            "clock": 69808.19999999189
+          },
+          "proof": {
+            "initial": "6fba9042",
+            "model": "9c0844b2",
+            "optimizer": "aa57b033",
+            "dataRng": "15865da8",
+            "numericRng": "586276b9",
+            "metrics": "7b1827e3",
+            "counters": "16dcadfc"
+          }
+        },
+        {
+          "id": "run-2",
+          "artifact": {
+            "id": "run-2",
+            "path": "/projects/project-1/artifacts/run-2.json",
+            "digest": "ce38e232",
+            "stage": "sft",
+            "step": 2
+          },
+          "checkpoint": {
+            "path": "/projects/project-1/checkpoints/run-2/u2-a2-s0.json",
+            "digest": "ce68e4ae",
+            "run": "run-2",
+            "step": 2,
+            "pendingSamples": 0,
+            "clock": 69810.79999999204
+          },
+          "proof": {
+            "initial": "6fba9042",
+            "model": "9c0844b2",
+            "optimizer": "aa57b033",
+            "dataRng": "15865da8",
+            "numericRng": "586276b9",
+            "metrics": "7b1827e3",
+            "counters": "16dcadfc"
+          }
+        }
+      ]
+    },
+    "transferPair": {
+      "context": {
+        "datasetDigest": "29e8739e",
+        "architectureDigest": "6fba4eee",
+        "programDigest": "2114c2be",
+        "environmentFingerprint": "5c7db611",
+        "processEnvironment": {
+          "FLASH_ATTENTION_DETERMINISTIC": "1",
+          "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "receipts": [
+        {
+          "version": "cosmos-determinism-v1",
+          "revision": "d41909aea0d36da07fed55755cda326150bc526f",
+          "trainerSeed": 7,
+          "rankSeeds": [
+            7,
+            8
+          ],
+          "workers": 0,
+          "prefetch": null,
+          "reseedBeforeIterator": true,
+          "projectionDigest": "f5aff08d"
+        },
+        {
+          "version": "cosmos-determinism-v1",
+          "revision": "d41909aea0d36da07fed55755cda326150bc526f",
+          "trainerSeed": 7,
+          "rankSeeds": [
+            7,
+            8
+          ],
+          "workers": 0,
+          "prefetch": null,
+          "reseedBeforeIterator": true,
+          "projectionDigest": "f5aff08d"
+        }
+      ],
+      "runs": [
+        {
+          "id": "run-3",
+          "artifact": {
+            "id": "run-3",
+            "path": "/projects/project-1/artifacts/run-3.json",
+            "digest": "7db31093",
+            "stage": "sft",
+            "step": 2
+          },
+          "checkpoint": {
+            "path": "/projects/project-1/checkpoints/run-3/u2-a2-s0.json",
+            "digest": "1b792514",
+            "run": "run-3",
+            "step": 2,
+            "pendingSamples": 0,
+            "clock": 69813.79999999222
+          },
+          "proof": {
+            "initial": "6fba9042",
+            "model": "91250529",
+            "optimizer": "ddeeeee",
+            "dataRng": "ad70d7d7",
+            "numericRng": "5f03e9d9",
+            "metrics": "58babd2b",
+            "counters": "13d6179a"
+          }
+        },
+        {
+          "id": "run-4",
+          "artifact": {
+            "id": "run-4",
+            "path": "/projects/project-1/artifacts/run-4.json",
+            "digest": "9ce32e3",
+            "stage": "sft",
+            "step": 2
+          },
+          "checkpoint": {
+            "path": "/projects/project-1/checkpoints/run-4/u2-a2-s0.json",
+            "digest": "4ade8f4e",
+            "run": "run-4",
+            "step": 2,
+            "pendingSamples": 0,
+            "clock": 69816.79999999239
+          },
+          "proof": {
+            "initial": "6fba9042",
+            "model": "91250529",
+            "optimizer": "ddeeeee",
+            "dataRng": "ad70d7d7",
+            "numericRng": "5f03e9d9",
+            "metrics": "58babd2b",
+            "counters": "13d6179a"
+          }
+        }
+      ]
+    },
+    "explanationReview": "pending"
+  },
+  "cudaRngEquivalenceClaimed": false
+}

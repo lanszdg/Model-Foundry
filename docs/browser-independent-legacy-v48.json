@@ -1,0 +1,114 @@
+{
+  "scope": "Independent pre-existing native-project.json backup: Qwen3.8 five-run engineering world, actual import/save/reopen; does not replace the unavailable 48-run fixture evidence",
+  "expected": {
+    "model": "qwen3.8-27b",
+    "runs": [
+      "run-5",
+      "run-4",
+      "run-3",
+      "run-2",
+      "run-1"
+    ],
+    "artifacts": [
+      {
+        "id": "run-1",
+        "digest": "3bd8211"
+      },
+      {
+        "id": "run-2",
+        "digest": "d9ddf501"
+      },
+      {
+        "id": "run-3",
+        "digest": "d29d16e1"
+      },
+      {
+        "id": "run-4",
+        "digest": "36bf2545"
+      },
+      {
+        "id": "run-5",
+        "digest": "2a48499d"
+      }
+    ],
+    "request": "request-1"
+  },
+  "harnessIssue": "Controller now waits for globalThis.engine after the asynchronous import startup",
+  "imported": {
+    "model": "qwen3.8-27b",
+    "runs": [
+      "run-5",
+      "run-4",
+      "run-3",
+      "run-2",
+      "run-1"
+    ],
+    "artifacts": [
+      {
+        "id": "run-1",
+        "digest": "3bd8211"
+      },
+      {
+        "id": "run-2",
+        "digest": "d9ddf501"
+      },
+      {
+        "id": "run-3",
+        "digest": "d29d16e1"
+      },
+      {
+        "id": "run-4",
+        "digest": "36bf2545"
+      },
+      {
+        "id": "run-5",
+        "digest": "2a48499d"
+      }
+    ],
+    "request": "request-1",
+    "modelDigest": "dc9f4bad"
+  },
+  "save": {
+    "format": "model-foundry-storage-v3",
+    "files": 12,
+    "writtenAssets": 0,
+    "elapsedMs": 1860.2000000476837
+  },
+  "reopened": {
+    "model": "qwen3.8-27b",
+    "runs": [
+      "run-5",
+      "run-4",
+      "run-3",
+      "run-2",
+      "run-1"
+    ],
+    "artifacts": [
+      {
+        "id": "run-1",
+        "digest": "3bd8211"
+      },
+      {
+        "id": "run-2",
+        "digest": "d9ddf501"
+      },
+      {
+        "id": "run-3",
+        "digest": "d29d16e1"
+      },
+      {
+        "id": "run-4",
+        "digest": "36bf2545"
+      },
+      {
+        "id": "run-5",
+        "digest": "2a48499d"
+      }
+    ],
+    "request": "request-1",
+    "modelDigest": "dc9f4bad",
+    "readOnly": false
+  },
+  "passed": true,
+  "controllerLoggingIssue": "Post-verification console logging referenced a removed local p variable; all import/save/reopen assertions had already passed."
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "browser": "Chrome real IndexedDB",
+  "timings": {
+    "firstMs": 204.9000000357628,
+    "repeatedMs": 0.9000000357627869
+  },
+  "initialAssetPuts": 2,
+  "repeatedAssetPuts": 0,
+  "changedAssetPuts": 1,
+  "checks": [
+    "v2 gzip container migrates to v3 metadata with immutable assets",
+    "unchanged file content is not written again",
+    "changed file writes one new asset",
+    "failed atomic commit preserves metadata and rolls back assets",
+    "flush confirms its captured write without future requests",
+    "older write cannot remove newer acknowledged recovery",
+    "checkpoint started before replacement cannot resurrect old state",
+    "close immediately starts a metadata recovery when file assets are known",
+    "new unhashed files use synchronous legacy recovery on close",
+    "missing asset protects original manifest and blocks overwrites",
+    "diagnostic backup retains original references and available files",
+    "explicit replacement clears unused assets and reopens"
+  ]
+}

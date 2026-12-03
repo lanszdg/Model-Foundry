@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "browser": "Chrome real IndexedDB",
+  "emptyAutoSaveBlocked": true,
+  "missingRunCheckpointBlocked": true,
+  "emptyCloseRecoveryBlocked": true,
+  "queuedStateMutationBlocked": true,
+  "portableBackupExact": true,
+  "reopenKeepsConfirmedHistory": true,
+  "unchangedAssetWrites": 0,
+  "explicitReplacementAllowed": true,
+  "firstAssets": 1
+}

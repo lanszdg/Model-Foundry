@@ -1,0 +1,38 @@
+{
+  "scope": "Independent pre-existing native-project.json backup: Qwen3.8 five-run engineering world, actual import/save/reopen; does not replace the unavailable 48-run fixture evidence",
+  "expected": {
+    "model": "qwen3.8-27b",
+    "runs": [
+      "run-5",
+      "run-4",
+      "run-3",
+      "run-2",
+      "run-1"
+    ],
+    "artifacts": [
+      {
+        "id": "run-1",
+        "digest": "3bd8211"
+      },
+      {
+        "id": "run-2",
+        "digest": "d9ddf501"
+      },
+      {
+        "id": "run-3",
+        "digest": "d29d16e1"
+      },
+      {
+        "id": "run-4",
+        "digest": "36bf2545"
+      },
+      {
+        "id": "run-5",
+        "digest": "2a48499d"
+      }
+    ],
+    "request": "request-1"
+  },
+  "failure": "ReferenceError: engine is not defined\n    at <anonymous>:1:77",
+  "harnessIssue": "Initial controller referenced engine during the asynchronous startup window after a successful import reload. Continue after waiting for globalThis.engine; no data or history is cleared."
+}

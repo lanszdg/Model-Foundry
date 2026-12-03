@@ -1,5 +1,11 @@
 # 原生骨干独立参考
 
+## v48 确定性入口与 rank 随机流
+
+运行 `node verify-v48-determinism.cjs` 生成输入，再运行 `python tools/native-reference/reference-cosmos-determinism-v48.py` 和 `node verify-v48-reference.cjs`。研发参考需要 CPU PyTorch、NumPy 和 OmegaConf 2.3.0，版本记录在输出中；交付 HTML 不需要安装。
+
+工具执行固定官方入口和随机种子方法的未修改 AST，使用真实 OmegaConf、CPU DataLoader 和无 Worker 迭代器；Torch 后端标志用记录适配，媒体/S3 用样本 ID 适配。核对 1440 次 rank 数据决策，不证明完整上游模型或 CUDA RNG 等价。源码及范围见 `docs/cosmos-determinism-reference-v48.json`。
+
 ## v47 原生启动参数
 
 先运行 `node verify-v47-launch.cjs` 生成输入，再运行 `python tools/native-reference/reference-cosmos-launch-v47.py` 与 `node verify-v47-launch-parser.cjs`。参考工具只需 Python 标准库；首次按固定官方版本下载源码，执行未修改解析声明、actions 与枚举。输出源码摘要和参数结果，不启动 Cosmos、Torch 分布式系统或 GPU；不覆盖全部 CLI 缩写与环境默认值。HTML 无需这些研发工具。
