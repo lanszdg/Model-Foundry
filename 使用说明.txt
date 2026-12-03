@@ -1,4 +1,4 @@
-MODEL FOUNDRY v0.49.1
+MODEL FOUNDRY v0.49.2
 
 打开 index.html 即可开始。页面内嵌运行代码、样式与场景资产，无需安装 Python、CUDA 或训练框架。
 
