@@ -20,10 +20,12 @@
 !/docs/使用指南.md
 
 /assets/*
-!/assets/hero.svg
-!/assets/lifecycle.svg
-!/assets/start-practice.svg
-!/assets/read-guide.svg
+!/assets/cover.png
+!/assets/engineering-journey.png
+!/assets/learning-loop.png
+!/assets/cover-mobile.png
+!/assets/engineering-journey-mobile.png
+!/assets/learning-loop-mobile.png
 !/assets/training-launch.png
 !/assets/training-practice.png
 !/assets/robotics-studio.png
