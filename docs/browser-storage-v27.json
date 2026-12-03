@@ -1,9 +1,0 @@
-{
-  "passed": true,
-  "checks": [
-    "newer acknowledged checkpoint beats earlier compressed snapshot",
-    "explicit replacement clears recovery",
-    "storage failure rejects checkpoint",
-    "successful checkpoint survives database reopen"
-  ]
-}

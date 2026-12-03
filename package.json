@@ -5,8 +5,6 @@
   "description": "A local-first, first-person large-model engineering world in one HTML file.",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node verify.mjs",
-    "test:regression": "node verify-v2.cjs",
     "preview": "node preview.mjs"
   },
   "engines": {

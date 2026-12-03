@@ -1,9 +1,0 @@
-{
-  "passed": true,
-  "protectedOldRuns": 200,
-  "oldReads": 0,
-  "firstRenderCurrentReads": 2,
-  "repeatedRenders": 12,
-  "additionalCurrentReads": 0,
-  "scope": "Actual unit UI view with counted lazy numerical getters; frozen evidence remains cached across redraws"
-}
