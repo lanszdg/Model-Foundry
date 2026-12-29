@@ -1,0 +1,10 @@
+{
+  "package": "@renovatebot/pep440",
+  "version": "6.0.1",
+  "url": "https://registry.npmjs.org/@renovatebot/pep440/-/pep440-6.0.1.tgz",
+  "integrity": "sha512-+pt8ngwl68ZqsTp5nhNwx3XxgfD+BIL+0tsH9vkEEFzrF5X0B//O7Vd1VInhwmcCjwOMNptjaL9HBA84++ZPrw==",
+  "gitHead": null,
+  "bundleSha256": "144ec41bb8ad51ca47073c524ef568a3b9f02ac2680eb0d976bd898669b90609",
+  "compiler": "existing pinned esbuild 0.28.2",
+  "license": "Apache-2.0"
+}
